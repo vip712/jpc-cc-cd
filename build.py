@@ -158,7 +158,7 @@ section{padding:64px 0}h2{font-size:30px;margin-bottom:12px}
 .form input,.form select,.form textarea{width:100%;padding:12px;border:none;border-radius:6px;font-size:15px}
 .form button{margin-top:22px;background:var(--accent);color:#fff;border:none;padding:14px 34px;border-radius:6px;font-size:16px;font-weight:700;cursor:pointer}
 footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-size:14px}
-@media(max-width:640px){.hero h1{font-size:30px}.nav a:not(.cta):not(.lang){display:none}section{padding:44px 0}}
+@media(max-width:640px){.hero h1{font-size:30px}.nav{height:auto;padding:10px 0;flex-wrap:wrap;gap:6px}.nav a{margin-left:12px;font-size:14px}.logo{font-size:17px}section{padding:44px 0}}
 """
 
 
@@ -185,8 +185,8 @@ def render(code):
 <title>{t['title']}</title>
 <meta name="description" content="{t['lead'][:110]}">
 <style>{CSS}</style></head><body>
-<header><div class="wrap nav"><div class="logo">{brand_html}</div>
-<nav><a href="#modes">{t['modes_h']}</a><a href="#projects">{t['proj_h']}</a><a href="#process">{t['proc_h']}</a><a href="#faq">{t['faq_h']}</a><a class="cta" href="#inquiry">{t['cta1']}</a></nav></div></header>
+<header><div class="wrap nav"><a class="logo" href="index.html" style="text-decoration:none;color:var(--ink)">{brand_html}</a>
+<nav><a href="index.html">首頁</a><a href="#modes">{t['modes_h']}</a><a href="#projects">{t['proj_h']}</a><a href="#process">{t['proc_h']}</a><a href="#faq">{t['faq_h']}</a><a class="cta" href="#inquiry">{t['cta1']}</a></nav></div></header>
 <div class="hero"><div class="wrap"><div class="kicker">{t['kicker']}</div>
 <h1>{t['h1']}</h1><p>{t['lead']}</p>
 <div class="btns"><a class="btn primary" href="#inquiry">{t['cta1']}</a><a class="btn ghost" href="#projects">{t['cta2']}</a></div>
@@ -204,7 +204,7 @@ def render(code):
 <label>{t['f_budget']}</label><select>{budgets}</select>
 <label>{t['f_pref']}</label><textarea rows="3"></textarea>
 <button type="submit">{t['submit']}</button></form></div></div></section>
-<footer><div class="wrap">{t['footer']}</div></footer>
+<footer><div class="wrap"><p style="margin-bottom:14px"><a href="index.html">首頁</a> · <a href="#modes">{t['modes_h']}</a> · <a href="#projects">{t['proj_h']}</a> · <a href="#process">{t['proc_h']}</a> · <a href="#faq">{t['faq_h']}</a> · <a href="#inquiry">{t['cta1']}</a></p>{t['footer']}</div></footer>
 </body></html>"""
 
 if __name__ == "__main__":
