@@ -249,6 +249,11 @@ def tw(x): return x.translate(_TW).replace("日元", "日圓")
 FILTER_JS = "<script>\n(function(){\n  var DAY=86400000, now=Date.now();\n  var cards=[].slice.call(document.querySelectorAll('.proj'));\n  // 上架滿90天自動下架\n  cards.forEach(function(c){\n    var d=Date.parse(c.dataset.date+'T00:00:00+09:00');\n    if(!isNaN(d) && now-d>90*DAY){ c.remove(); }\n  });\n  cards=[].slice.call(document.querySelectorAll('.proj'));\n  var count=document.getElementById('pcount');\n  function show(cat){\n    var n=0;\n    cards.forEach(function(c){\n      var ok=(cat==='all'||c.dataset.cat===cat);\n      c.style.display=ok?'':'none'; if(ok)n++;\n    });\n    if(count)count.textContent='共 '+n+' 個專案';\n  }\n  document.querySelectorAll('.fbtn').forEach(function(b){\n    b.addEventListener('click',function(){\n      document.querySelectorAll('.fbtn').forEach(function(x){x.classList.remove('on')});\n      b.classList.add('on'); show(b.dataset.f);\n    });\n  });\n  show('all');\n})();\n</script>\n"
 
 
+# 表單接通（Tony 2026-12-23 已驗證：POST /api/inquiry → email + Telegram 機器人）
+# 此腳本原由 VPS 側注入，現烘焙進生成器，更新網站不得移除/改名欄位順序
+# （name/contact/budget/preference 按表單 input 順序取）。dataset.jpcWired 防重複綁定。
+INQUIRY_JS = '<script>(function(){var f=document.querySelector("#inquiry form");if(!f||f.dataset.jpcWired)return;var os=f.getAttribute("onsubmit")||"";if(f.getAttribute("action")||os.indexOf("return false")===-1)return;f.dataset.jpcWired="1";f.addEventListener("submit",function(ev){ev.preventDefault();var inputs=f.querySelectorAll("input,select,textarea");var fd=new FormData();fd.append("name",inputs[0]?inputs[0].value:"");fd.append("contact",inputs[1]?inputs[1].value:"");fd.append("budget",inputs[2]?inputs[2].value:"");fd.append("preference",inputs[3]?inputs[3].value:"");var btn=f.querySelector("button[type=submit]");var msg=f.querySelector(".jpc-msg");if(!msg){msg=document.createElement("p");msg.className="jpc-msg";msg.style.marginTop="12px";f.appendChild(msg);}if(btn)btn.disabled=true;msg.textContent="提交中…";fetch("/api/inquiry",{method:"POST",body:fd}).then(function(r){return r.json();}).then(function(d){if(d.status==="success"){msg.textContent="登記已收到，我們會按您的預算與偏好聯絡您。";f.reset();}else{msg.textContent=d.message||"提交失敗，請稍後再試。";}}).catch(function(){msg.textContent="提交失敗，請稍後再試。";}).finally(function(){if(btn)btn.disabled=false;});});})();</script>'
+
 GROUPS = {"建設服務":"建設・不動產","建設諮詢":"建設・不動產","不動產服務":"建設・不動產","檢查檢測":"建設・不動產","住宅建築":"建設・不動產",
  "人材服務":"人材・教育","教育培訓":"人材・教育",
  "遊戲開發":"IT・內容","內容製作":"IT・內容",
@@ -302,7 +307,7 @@ def render(code):
 <label>{t['f_pref']}</label><textarea rows="3"></textarea>
 <button type="submit">{t['submit']}</button></form></div></div></section>
 <footer><div class="wrap"><p style="margin-bottom:14px"><a href="index.html">首頁</a> · <a href="#modes">{t['modes_h']}</a> · <a href="#projects">{t['proj_h']}</a> · <a href="#process">{t['proc_h']}</a> · <a href="#faq">{t['faq_h']}</a> · <a href="#inquiry">{t['cta1']}</a></p>{t['footer']}</div></footer>
-{FILTER_JS}
+{FILTER_JS}{INQUIRY_JS}
 </body></html>"""
 
 if __name__ == "__main__":

@@ -207,5 +207,5 @@ footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-s
   show('all');
 })();
 </script>
-
+<script>(function(){var f=document.querySelector("#inquiry form");if(!f||f.dataset.jpcWired)return;var os=f.getAttribute("onsubmit")||"";if(f.getAttribute("action")||os.indexOf("return false")===-1)return;f.dataset.jpcWired="1";f.addEventListener("submit",function(ev){ev.preventDefault();var inputs=f.querySelectorAll("input,select,textarea");var fd=new FormData();fd.append("name",inputs[0]?inputs[0].value:"");fd.append("contact",inputs[1]?inputs[1].value:"");fd.append("budget",inputs[2]?inputs[2].value:"");fd.append("preference",inputs[3]?inputs[3].value:"");var btn=f.querySelector("button[type=submit]");var msg=f.querySelector(".jpc-msg");if(!msg){msg=document.createElement("p");msg.className="jpc-msg";msg.style.marginTop="12px";f.appendChild(msg);}if(btn)btn.disabled=true;msg.textContent="提交中…";fetch("/api/inquiry",{method:"POST",body:fd}).then(function(r){return r.json();}).then(function(d){if(d.status==="success"){msg.textContent="登記已收到，我們會按您的預算與偏好聯絡您。";f.reset();}else{msg.textContent=d.message||"提交失敗，請稍後再試。";}}).catch(function(){msg.textContent="提交失敗，請稍後再試。";}).finally(function(){if(btn)btn.disabled=false;});});})();</script>
 </body></html>
