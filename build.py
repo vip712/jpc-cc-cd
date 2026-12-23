@@ -1,0 +1,208 @@
+#!/usr/bin/env python3
+"""扶桑投资并购平台静态站生成器：改 projects 数据后运行，生成 index.html（简）与 tw.html（繁）。"""
+import json, html
+
+# 项目数据：匿名概要，财务为卖方申报口径。字段：id, 行业, 地区, 年收, 利益, 价格, 亮点（简/繁）
+PROJECTS = [
+ dict(id="P01", ind=("建设服务","建設服務"), region=("东京","東京"),
+      title=("建设外包事业","建設外包事業"), rev="约4亿日元", profit="调整后营业利益约4,000万日元",
+      price="2亿日元以上", note=("向大型建材、住宅设备企业及总包持续接单，多技能人才机动配置，净现金约2,000万日元。后继无人转让。",
+                               "向大型建材、住宅設備企業及總承包商持續接單，多技能人才機動配置，淨現金約2,000萬日圓。後繼無人轉讓。")),
+ dict(id="P02", ind=("人材服务","人材服務"), region=("东京","東京"),
+      title=("人材外包与创作者支援","人材外包與創作者支援"), rev="约2.5亿日元", profit="营业利益3,200万日元以上",
+      price="约1.2亿日元", note=("呼叫中心、活动与客服人材外包为主业，兼营主播选角与影视音乐制作，生成AI培训扩张中。",
+                               "客服中心、活動與客服人材外包為主業，兼營主播選角與影視音樂製作，生成AI培訓擴張中。")),
+ dict(id="P03", ind=("人材服务","人材服務"), region=("关东/关西","關東/關西"),
+      title=("年轻人材介绍与后台支援（2社）","年輕人材介紹與後台支援（2社）"), rev="预计约2亿日元", profit="实态营业利益预计约3,600万日元",
+      price="1.5亿日元", note=("即战力专业人材支援与招聘代行，实质无借金，主要役员可继续任职或顾问2年。",
+                               "即戰力專業人材支援與招聘代行，實質無借金，主要役員可繼續任職或顧問2年。")),
+ dict(id="P04", ind=("游戏开发","遊戲開發"), region=("东京","東京"),
+      title=("游戏开发公司","遊戲開發公司"), rev="2亿–3亿日元", profit="营业利益2,000万–5,000万日元",
+      price="1亿日元", note=("企划到开发一站式，大型游戏厂商为主要客户，员工20–49名。后继无人，寻求资本与海外展开。",
+                               "企劃到開發一站式，大型遊戲廠商為主要客戶，員工20–49名。後繼無人，尋求資本與海外展開。")),
+ dict(id="P05", ind=("建设咨询","建設諮詢"), region=("北海道","北海道"),
+      title=("建设咨询公司","建設諮詢公司"), rev="约1.1亿日元", profit="修正后营业利益约3,000万日元",
+      price="2亿日元以上", note=("营收100%来自官公厅，年约20件持续受注，技术士与一级建筑士在籍，时价纯资产约1.7亿日元。",
+                               "營收100%來自官公廳，年約20件持續受注，技術士與一級建築士在籍，時價淨資產約1.7億日圓。")),
+ dict(id="P06", ind=("不动产服务","不動產服務"), region=("关西","關西"),
+      title=("面向中国留学生的租赁仲介","面向中國留學生的租賃仲介"), rev="约6,200万日元（增长中）", profit="营业利益约1,300万日元",
+      price="5,000万日元", note=("中国SNS集客、广告费近乎为零，中国员工在籍，物件拍摄到成约一贯对应。与中国渠道协同性强。",
+                               "中國SNS集客、廣告費近乎為零，中國員工在籍，物件拍攝到成約一貫對應。與中國渠道協同性強。")),
+ dict(id="P07", ind=("检查检测","檢查檢測"), region=("关东","關東"),
+      title=("建筑设备检查企业","建築設備檢查企業"), rev="2亿–3亿日元", profit="营业利益2,000万–5,000万日元",
+      price="1.9亿日元", note=("建筑设备定期检查与特殊建筑物调查，法定点检刚性需求，员工以30–40代为主，业历20年以上。",
+                               "建築設備定期檢查與特殊建築物調查，法定點檢剛性需求，員工以30–40代為主，業歷20年以上。")),
+ dict(id="P08", ind=("内容制作","內容製作"), region=("关东","關東"),
+      title=("映像与CG内容制作公司","映像與CG內容製作公司"), rev="10亿–20亿日元", profit="营业利益2,000万–5,000万日元",
+      price="1.7亿日元", note=("长期为主要电视台制作节目，员工50–99名，企划到交付一贯体制，Web视频与企业映像扩张中。",
+                               "長期為主要電視台製作節目，員工50–99名，企劃到交付一貫體制，Web影片與企業映像擴張中。")),
+ dict(id="P09", ind=("物流运输","物流運輸"), region=("京都","京都"),
+      title=("运输公司","運輸公司"), rev="1亿–1.5亿日元", profit="营业利益1,000万–2,000万日元",
+      price="1.2亿日元", note=("一般货物汽车运输许可，关西主要区域通达性好，车型多样，纯资产5,000万–1亿日元。后继无人。",
+                               "一般貨物汽車運輸許可，關西主要區域通達性好，車型多樣，淨資產5,000萬–1億日圓。後繼無人。")),
+ dict(id="P10", ind=("医疗健康","醫療健康"), region=("大阪","大阪"),
+      title=("整形外科与康复诊所","整形外科與復健診所"), rev="约6,000万日元", profit="实态利益约800万日元",
+      price="3,500万日元", note=("无借金经营，日均患者约60名，车站步行圈立地，电子病历与诊疗设备已更新。",
+                               "無借金經營，日均患者約60名，車站步行圈立地，電子病歷與診療設備已更新。")),
+ dict(id="P11", ind=("教育培训","教育培訓"), region=("大阪","大阪"),
+      title=("美容资格学校（全国FC展开）","美容資格學校（全國FC展開）"), rev="1亿–2亿日元", profit="无借金经营",
+      price="1.5亿日元", note=("美容系资格学校运营公司，全国加盟展开中，品牌与课程体系可复制。",
+                               "美容系資格學校運營公司，全國加盟展開中，品牌與課程體系可複製。")),
+ dict(id="P12", ind=("食品制造","食品製造"), region=("山口","山口"),
+      title=("蛋糕与洋菓子制造销售","蛋糕與洋菓子製造銷售"), rev="1亿–2亿日元", profit="业历20年以上",
+      price="6,000万日元", note=("自社店铺，车站步行5分，地方知名度与稳定客群。",
+                               "自社店鋪，車站步行5分，地方知名度與穩定客群。")),
+ dict(id="P13", ind=("物流仓储","物流倉儲"), region=("关东","關東"),
+      title=("保税仓储与出口货运包装","保稅倉儲與出口貨運包裝"), rev="2亿–3亿日元", profit="调整空间大",
+      price="3,000万日元", note=("保税仓库许可门槛高，与跨境贸易直接相关，适合有中国货源与渠道的投资家接手改善。",
+                               "保稅倉庫許可門檻高，與跨境貿易直接相關，適合有中國貨源與渠道的投資家接手改善。")),
+ dict(id="P14", ind=("汽车租赁","汽車租賃"), region=("冲绳/东海","沖繩/東海"),
+      title=("租车事业","租車事業"), rev="1亿–2亿日元", profit="营业利益2,000万–5,000万日元",
+      price="1.2亿日元", note=("财务健康，旅游与商务租赁需求稳定，可与入境旅游业务协同。",
+                               "財務健康，旅遊與商務租賃需求穩定，可與入境旅遊業務協同。")),
+]
+
+T = {
+ "zh": dict(lang="zh-CN", brand="扶桑投资并购平台", other=("繁體版","tw.html"),
+   title="扶桑投资并购平台｜日本投资标的与企业项目",
+   kicker="日本企业项目 · 海外资本对接",
+   h1="日本优质企业项目，<br>向海外资本开放",
+   lead="扶桑投资并购平台立足东京，汇集日本正常运营、收益稳定、寻求资本与后继者的企业项目。收购、增资入股、业务合作、合资经营、代管理——合作方式灵活多变，按项目与投资家情况量身设计。",
+   cta1="登记投资需求", cta2="浏览项目",
+   modes_h="合作方式灵活多变", modes_sub="不预设单一模式。先看项目，再谈方式。",
+   modes=[("股权收购","整体收购企业股权，接手经营或委托代管理，合适时机可再行转让。"),
+          ("增资入股","以增资方式进入，成为股东共同成长，适合寻求资本扩张的企业。"),
+          ("业务合作","渠道、货源、客户与技术合作先行，条件成熟再深化资本关系。"),
+          ("合资与代管理","共同出资设立新主体，或由日本侧代为谈判、收购与管理。")],
+   proj_h="精选项目", proj_sub="以下为正在对接的项目概要。财务数字为卖方申报口径，详细资料与公司实名在确认投资意向后一对一提供。新项目持续更新。",
+   rev="年收", profit="利益", price="参考价格", ask="咨询此项目",
+   proc_h="对接流程",
+   steps=[("登记需求","告知预算与偏好，建立投资画像。"),("项目推送","按标准筛选，一对一发送中文资料。"),
+          ("实名对接","确认意向后披露公司实名与概要。"),("尽职调查","核查财务与风险，出具中文结论。"),
+          ("签约交割","律师、税理士协同完成交易。"),("投后支持","管理、渠道与数字化持续支援。")],
+   faq_h="常见问题",
+   faq=[("外国资本可以投资日本企业吗？","可以。原则上不受限制，涉及安全保障等指定业种时需事前申报，我们在筛选阶段先行确认。"),
+        ("合作方式有哪些？","股权收购、增资入股、业务合作、合资、代收购代管理等均可，按项目情况灵活设计，不拘一格。"),
+        ("费用如何收取？","按合作方式与项目规模在委托前书面确认，无隐藏费用。"),
+        ("为什么项目不写公司名？","日本企业转让重视保密，公开实名会伤害企业价值。确认意向后一对一披露，这是卖方愿意拿出好项目的前提。")],
+   form_h="登记投资需求", form_p="填写后我们按您的预算与偏好推送匹配项目。信息严格保密。",
+   f_name="称呼", f_contact="联系方式（邮箱或微信）", f_budget="投资预算", f_pref="偏好行业与地区",
+   budgets=["5,000万日元以下","5,000万–1亿日元","1亿–3亿日元","3亿日元以上","不限，看项目"],
+   submit="提交登记",
+   footer="扶桑投资并购平台 · 东京<br>本平台提供项目信息对接与投资支援服务，不承诺投资收益。项目财务数据为卖方申报，决策前请以尽职调查结果为准。"),
+ "tw": dict(lang="zh-TW", brand="扶桑投資併購平台", other=("简体版","index.html"),
+   title="扶桑投資併購平台｜日本投資標的與企業專案",
+   kicker="日本企業專案 · 海外資本對接",
+   h1="日本優質企業專案，<br>向海外資本開放",
+   lead="扶桑投資併購平台立足東京，匯集日本正常營運、收益穩定、尋求資本與後繼者的企業專案。收購、增資入股、業務合作、合資經營、代管理——合作方式靈活多變，按專案與投資家情況量身設計。",
+   cta1="登記投資需求", cta2="瀏覽專案",
+   modes_h="合作方式靈活多變", modes_sub="不預設單一模式。先看專案，再談方式。",
+   modes=[("股權收購","整體收購企業股權，接手經營或委託代管理，合適時機可再行轉讓。"),
+          ("增資入股","以增資方式進入，成為股東共同成長，適合尋求資本擴張的企業。"),
+          ("業務合作","渠道、貨源、客戶與技術合作先行，條件成熟再深化資本關係。"),
+          ("合資與代管理","共同出資設立新主體，或由日本側代為談判、收購與管理。")],
+   proj_h="精選專案", proj_sub="以下為正在對接的專案概要。財務數字為賣方申報口徑，詳細資料與公司實名在確認投資意向後一對一提供。新專案持續更新。",
+   rev="年營收", profit="利益", price="參考價格", ask="諮詢此專案",
+   proc_h="對接流程",
+   steps=[("登記需求","告知預算與偏好，建立投資畫像。"),("專案推送","按標準篩選，一對一發送中文資料。"),
+          ("實名對接","確認意向後披露公司實名與概要。"),("盡職調查","核查財務與風險，出具中文結論。"),
+          ("簽約交割","律師、稅理士協同完成交易。"),("投後支援","管理、渠道與數位化持續支援。")],
+   faq_h="常見問題",
+   faq=[("外國資本可以投資日本企業嗎？","可以。原則上不受限制，涉及安全保障等指定業種時需事前申報，我們在篩選階段先行確認。"),
+        ("合作方式有哪些？","股權收購、增資入股、業務合作、合資、代收購代管理等均可，按專案情況靈活設計，不拘一格。"),
+        ("費用如何收取？","按合作方式與專案規模在委託前書面確認，無隱藏費用。"),
+        ("為什麼專案不寫公司名？","日本企業轉讓重視保密，公開實名會傷害企業價值。確認意向後一對一披露，這是賣方願意拿出好專案的前提。")],
+   form_h="登記投資需求", form_p="填寫後我們按您的預算與偏好推送匹配專案。資訊嚴格保密。",
+   f_name="稱呼", f_contact="聯絡方式（電郵或微信）", f_budget="投資預算", f_pref="偏好行業與地區",
+   budgets=["5,000萬日圓以下","5,000萬–1億日圓","1億–3億日圓","3億日圓以上","不限，看專案"],
+   submit="提交登記",
+   footer="扶桑投資併購平台 · 東京<br>本平台提供專案資訊對接與投資支援服務，不承諾投資收益。專案財務數據為賣方申報，決策前請以盡職調查結果為準。"),
+}
+
+CSS = """
+[hidden]{display:none!important}*{box-sizing:border-box;margin:0;padding:0}
+:root{--paper:#faf6ef;--ink:#1c2430;--muted:#5c6672;--accent:#b03a2e;--accent2:#1f3a5f;--line:#e3d9c8;--card:#fff}
+body{font-family:"PingFang SC","PingFang TC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--paper);color:var(--ink);line-height:1.7}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:rgba(250,246,239,.96);border-bottom:1px solid var(--line);z-index:10}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-size:20px;font-weight:700;letter-spacing:.06em}.logo span{color:var(--accent)}
+.nav a{color:var(--ink);text-decoration:none;margin-left:20px;font-size:15px}
+.nav .cta{background:var(--accent);color:#fff;padding:8px 18px;border-radius:6px}
+.hero{padding:76px 0 64px;background:linear-gradient(180deg,#f3ead9,var(--paper))}
+.kicker{color:var(--accent);font-weight:700;letter-spacing:.25em;font-size:13px}
+.hero h1{font-size:42px;line-height:1.3;margin:16px 0 18px}
+.hero p{font-size:18px;color:var(--muted);max-width:760px}
+.btns{margin-top:30px;display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 28px;border-radius:6px;text-decoration:none;font-weight:700}
+.btn.primary{background:var(--accent);color:#fff}.btn.ghost{border:1px solid var(--accent2);color:var(--accent2)}
+section{padding:64px 0}h2{font-size:30px;margin-bottom:12px}
+.sub{color:var(--muted);max-width:760px;margin-bottom:34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:26px;display:flex;flex-direction:column}
+.card h3{font-size:19px;color:var(--accent2);margin-bottom:8px}
+.card p{color:var(--muted);font-size:15px}
+.tag{display:inline-block;background:#f3ead9;color:var(--accent);font-size:12px;font-weight:700;padding:2px 10px;border-radius:99px;margin:0 6px 12px 0}
+.meta{margin:14px 0;font-size:15px}.meta b{color:var(--accent2)}
+.card .ask{margin-top:auto;padding-top:16px}
+.card .ask a{color:var(--accent);font-weight:700;text-decoration:none}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.step{border-top:3px solid var(--accent);padding-top:16px}
+.step b{color:var(--accent);font-size:14px;letter-spacing:.15em}
+.step h3{font-size:18px;margin:6px 0}.step p{color:var(--muted);font-size:15px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px 22px;margin-bottom:12px}
+.faq summary{font-weight:700;cursor:pointer}.faq p{color:var(--muted);margin-top:10px;font-size:15px}
+.form{background:var(--accent2);color:#fff;border-radius:12px;padding:40px}
+.form h2{color:#fff}.form p{color:#c9d4e4;margin-bottom:20px}
+.form label{display:block;font-size:14px;margin:14px 0 6px}
+.form input,.form select,.form textarea{width:100%;padding:12px;border:none;border-radius:6px;font-size:15px}
+.form button{margin-top:22px;background:var(--accent);color:#fff;border:none;padding:14px 34px;border-radius:6px;font-size:16px;font-weight:700;cursor:pointer}
+footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-size:14px}
+@media(max-width:640px){.hero h1{font-size:30px}.nav a:not(.cta):not(.lang){display:none}section{padding:44px 0}}
+"""
+
+def render(code):
+    t = T[code]; i = 0 if code == "zh" else 1
+    cards = ""
+    for p in PROJECTS:
+        cards += f"""<div class="card"><div><span class="tag">{p['ind'][i]}</span><span class="tag">{p['region'][i]}</span></div>
+<h3>{p['title'][i]}</h3><p>{p['note'][i]}</p>
+<div class="meta">{t['rev']} <b>{p['rev']}</b><br>{t['profit']} <b>{p['profit']}</b><br>{t['price']} <b>{p['price']}</b></div>
+<div class="ask"><a href="#inquiry">{t['ask']} →</a></div></div>"""
+    modes = "".join(f'<div class="card"><h3>{m[0]}</h3><p>{m[1]}</p></div>' for m in t["modes"])
+    steps = "".join(f'<div class="step"><b>STEP {n+1}</b><h3>{s[0]}</h3><p>{s[1]}</p></div>' for n, s in enumerate(t["steps"]))
+    faq = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in t["faq"])
+    budgets = "".join(f"<option>{b}</option>" for b in t["budgets"])
+    brand_html = t["brand"].replace("投资并购", "<span>投资并购</span>").replace("投資併購", "<span>投資併購</span>")
+    return f"""<!DOCTYPE html>
+<html lang="{t['lang']}"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{t['title']}</title>
+<meta name="description" content="{t['lead'][:110]}">
+<style>{CSS}</style></head><body>
+<header><div class="wrap nav"><div class="logo">{brand_html}</div>
+<nav><a href="#modes">{t['modes_h']}</a><a href="#projects">{t['proj_h']}</a><a href="#process">{t['proc_h']}</a><a href="#faq">{t['faq_h']}</a><a class="lang" href="{t['other'][1]}">{t['other'][0]}</a><a class="cta" href="#inquiry">{t['cta1']}</a></nav></div></header>
+<div class="hero"><div class="wrap"><div class="kicker">{t['kicker']}</div>
+<h1>{t['h1']}</h1><p>{t['lead']}</p>
+<div class="btns"><a class="btn primary" href="#inquiry">{t['cta1']}</a><a class="btn ghost" href="#projects">{t['cta2']}</a></div>
+</div></div>
+<section id="modes"><div class="wrap"><h2>{t['modes_h']}</h2><p class="sub">{t['modes_sub']}</p>
+<div class="grid">{modes}</div></div></section>
+<section id="projects" style="background:#f3ead9"><div class="wrap"><h2>{t['proj_h']}</h2><p class="sub">{t['proj_sub']}</p>
+<div class="grid">{cards}</div></div></section>
+<section id="process"><div class="wrap"><h2>{t['proc_h']}</h2><div class="steps">{steps}</div></div></section>
+<section id="faq" class="faq"><div class="wrap"><h2>{t['faq_h']}</h2>{faq}</div></section>
+<section id="inquiry"><div class="wrap"><div class="form"><h2>{t['form_h']}</h2><p>{t['form_p']}</p>
+<form onsubmit="return false">
+<label>{t['f_name']}</label><input type="text">
+<label>{t['f_contact']}</label><input type="text">
+<label>{t['f_budget']}</label><select>{budgets}</select>
+<label>{t['f_pref']}</label><textarea rows="3"></textarea>
+<button type="submit">{t['submit']}</button></form></div></div></section>
+<footer><div class="wrap">{t['footer']}</div></footer>
+</body></html>"""
+
+if __name__ == "__main__":
+    open("index.html", "w", encoding="utf-8").write(render("zh"))
+    open("tw.html", "w", encoding="utf-8").write(render("tw"))
+    print("built index.html + tw.html,", len(PROJECTS), "projects")
