@@ -60,6 +60,22 @@ PROJECTS = [
       title=("租车事业","租車事業"), rev="1亿–2亿日元", profit="营业利益2,000万–5,000万日元",
       price="1.2亿日元", note=("财务健康，旅游与商务租赁需求稳定，可与入境旅游业务协同。",
                                "財務健康，旅遊與商務租賃需求穩定，可與入境旅遊業務協同。")),
+ dict(listed="2026-12-23", id="P15", ind=("介護服务","介護服務"), region=("三重","三重"),
+      title=("综合介護事业（集团之家等）","綜合介護事業（團體家屋等）"), rev="3亿–5亿日元", profit="修正EBITDA 7,000万日元以上",
+      price="1.5亿日元", note=("许可型介護资产，含集团之家等复数事业，规模与收益倍数具吸引力。财务为卖方申报。",
+                               "許可型介護資產，含團體家屋等複數事業，規模與收益倍數具吸引力。財務為賣方申報。")),
+ dict(listed="2026-12-23", id="P16", ind=("健康机器制造","健康機器製造"), region=("四国","四國"),
+      title=("健康机器制造与销售","健康機器製造與銷售"), rev="2亿–3亿日元", profit="产品粗利率70%以上",
+      price="2亿日元", note=("高粗利制造型企业，自有产品制造与销售一体。财务为卖方申报。",
+                               "高毛利製造型企業，自有產品製造與銷售一體。財務為賣方申報。")),
+ dict(listed="2026-12-23", id="P17", ind=("福祉服务","福祉服務"), region=("群马","群馬"),
+      title=("共同生活援助与就劳支援事业","共同生活援助與就勞支援事業"), rev="1亿–2亿日元", profit="安定黑字·高稼働率",
+      price="700万日元", note=("共同生活援助、就劳支援B型等复数事业，事业让渡形式。财务为卖方申报，承继条件一对一确认。",
+                               "共同生活援助、就勞支援B型等複數事業，事業讓渡形式。財務為賣方申報，承繼條件一對一確認。")),
+ dict(listed="2026-12-23", id="P18", ind=("住宅建筑","住宅建築"), region=("东北","東北"),
+      title=("地域密着型住宅建筑企业","地域密著型住宅建築企業"), rev="1亿–2亿日元", profit="业历25年以上",
+      price="4,000万日元", note=("深耕本地市场25年以上的住宅建筑企业，要价相对年收低。财务为卖方申报。",
+                               "深耕本地市場25年以上的住宅建築企業，要價相對年營收低。財務為賣方申報。")),
 ]
 
 T = {
@@ -170,11 +186,11 @@ def tw(x): return x.translate(_TW)
 FILTER_JS = "<script>\n(function(){\n  var DAY=86400000, now=Date.now();\n  var cards=[].slice.call(document.querySelectorAll('.proj'));\n  // 上架滿90天自動下架\n  cards.forEach(function(c){\n    var d=Date.parse(c.dataset.date+'T00:00:00+09:00');\n    if(!isNaN(d) && now-d>90*DAY){ c.remove(); }\n  });\n  cards=[].slice.call(document.querySelectorAll('.proj'));\n  var count=document.getElementById('pcount');\n  function show(cat){\n    var n=0;\n    cards.forEach(function(c){\n      var ok=(cat==='all'||c.dataset.cat===cat);\n      c.style.display=ok?'':'none'; if(ok)n++;\n    });\n    if(count)count.textContent='共 '+n+' 個專案';\n  }\n  document.querySelectorAll('.fbtn').forEach(function(b){\n    b.addEventListener('click',function(){\n      document.querySelectorAll('.fbtn').forEach(function(x){x.classList.remove('on')});\n      b.classList.add('on'); show(b.dataset.f);\n    });\n  });\n  show('all');\n})();\n</script>\n"
 
 
-GROUPS = {"建設服務":"建設・不動產","建設諮詢":"建設・不動產","不動產服務":"建設・不動產","檢查檢測":"建設・不動產",
+GROUPS = {"建設服務":"建設・不動產","建設諮詢":"建設・不動產","不動產服務":"建設・不動產","檢查檢測":"建設・不動產","住宅建築":"建設・不動產",
  "人材服務":"人材・教育","教育培訓":"人材・教育",
  "遊戲開發":"IT・內容","內容製作":"IT・內容",
  "物流運輸":"物流・運輸","物流倉儲":"物流・運輸","汽車租賃":"物流・運輸",
- "醫療健康":"醫療・食品","食品製造":"醫療・食品"}
+ "醫療健康":"醫療・福祉・食品","食品製造":"醫療・福祉・食品","介護服務":"醫療・福祉・食品","福祉服務":"醫療・福祉・食品","健康機器製造":"醫療・福祉・食品"}
 def grp(p,i): return GROUPS.get(p["ind"][i], p["ind"][i])
 
 def render(code):
