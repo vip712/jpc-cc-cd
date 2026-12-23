@@ -161,13 +161,18 @@ footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-s
 @media(max-width:640px){.hero h1{font-size:30px}.nav a:not(.cta):not(.lang){display:none}section{padding:44px 0}}
 """
 
+
+# 繁體轉換（專案數字欄位共用簡體寫法，輸出時轉繁）
+_TW = str.maketrans({"约":"約","亿":"億","万":"萬","营":"營","业":"業","调":"調","实":"實","态":"態","预":"預","计":"計","净":"淨","资":"資","产":"產","无":"無","借":"借","历":"歷","参":"參","价":"價","格":"格","长":"長","增":"增","间":"間","关":"關","东":"東","冲":"沖","绳":"繩"})
+def tw(x): return x.translate(_TW)
+
 def render(code):
     t = T[code]; i = 0 if code == "zh" else 1
     cards = ""
     for p in PROJECTS:
         cards += f"""<div class="card"><div><span class="tag">{p['ind'][i]}</span><span class="tag">{p['region'][i]}</span></div>
 <h3>{p['title'][i]}</h3><p>{p['note'][i]}</p>
-<div class="meta">{t['rev']} <b>{p['rev']}</b><br>{t['profit']} <b>{p['profit']}</b><br>{t['price']} <b>{p['price']}</b></div>
+<div class="meta">{t['rev']} <b>{tw(p['rev'])}</b><br>{t['profit']} <b>{tw(p['profit'])}</b><br>{t['price']} <b>{tw(p['price'])}</b></div>
 <div class="ask"><a href="#inquiry">{t['ask']} →</a></div></div>"""
     modes = "".join(f'<div class="card"><h3>{m[0]}</h3><p>{m[1]}</p></div>' for m in t["modes"])
     steps = "".join(f'<div class="step"><b>STEP {n+1}</b><h3>{s[0]}</h3><p>{s[1]}</p></div>' for n, s in enumerate(t["steps"]))
@@ -181,7 +186,7 @@ def render(code):
 <meta name="description" content="{t['lead'][:110]}">
 <style>{CSS}</style></head><body>
 <header><div class="wrap nav"><div class="logo">{brand_html}</div>
-<nav><a href="#modes">{t['modes_h']}</a><a href="#projects">{t['proj_h']}</a><a href="#process">{t['proc_h']}</a><a href="#faq">{t['faq_h']}</a><a class="lang" href="{t['other'][1]}">{t['other'][0]}</a><a class="cta" href="#inquiry">{t['cta1']}</a></nav></div></header>
+<nav><a href="#modes">{t['modes_h']}</a><a href="#projects">{t['proj_h']}</a><a href="#process">{t['proc_h']}</a><a href="#faq">{t['faq_h']}</a><a class="cta" href="#inquiry">{t['cta1']}</a></nav></div></header>
 <div class="hero"><div class="wrap"><div class="kicker">{t['kicker']}</div>
 <h1>{t['h1']}</h1><p>{t['lead']}</p>
 <div class="btns"><a class="btn primary" href="#inquiry">{t['cta1']}</a><a class="btn ghost" href="#projects">{t['cta2']}</a></div>
@@ -203,6 +208,10 @@ def render(code):
 </body></html>"""
 
 if __name__ == "__main__":
-    open("index.html", "w", encoding="utf-8").write(render("zh"))
-    open("tw.html", "w", encoding="utf-8").write(render("tw"))
+    # Tony 2026-12-23: 網站全用繁體中文，不要簡體。index.html 即繁體版。
+    open("index.html", "w", encoding="utf-8").write(render("tw"))
+    open("tw.html", "w", encoding="utf-8").write(
+        '<!DOCTYPE html><html lang="zh-TW"><head><meta charset="utf-8">'
+        '<meta http-equiv="refresh" content="0;url=index.html">'
+        '<title>扶桑投資併購平台</title></head><body></body></html>')
     print("built index.html + tw.html,", len(PROJECTS), "projects")
