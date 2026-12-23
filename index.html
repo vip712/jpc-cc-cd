@@ -42,6 +42,7 @@ section{padding:64px 0}h2{font-size:30px;margin-bottom:12px}
 .form input,.form select,.form textarea{width:100%;padding:12px;border:none;border-radius:6px;font-size:15px}
 .form button{margin-top:22px;background:var(--accent);color:#fff;border:none;padding:14px 34px;border-radius:6px;font-size:16px;font-weight:700;cursor:pointer}
 footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-size:14px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px;align-items:center}.fbtn{border:1px solid var(--line);background:#fff;color:var(--ink);padding:7px 16px;border-radius:99px;cursor:pointer;font-size:14px}.fbtn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 @media(max-width:640px){.hero h1{font-size:30px}.nav{height:auto;padding:10px 0;flex-wrap:wrap;gap:6px}.nav a{margin-left:12px;font-size:14px}.logo{font-size:17px}section{padding:44px 0}}
 </style></head><body>
 <header><div class="wrap nav"><a class="logo" href="index.html" style="text-decoration:none;color:var(--ink)">扶桑<span>投資併購</span>平台</a>
@@ -52,47 +53,47 @@ footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-s
 </div></div>
 <section id="modes"><div class="wrap"><h2>合作方式靈活多變</h2><p class="sub">不預設單一模式。先看專案，再談方式。</p>
 <div class="grid"><div class="card"><h3>股權收購</h3><p>整體收購企業股權，接手經營或委託代管理，合適時機可再行轉讓。</p></div><div class="card"><h3>增資入股</h3><p>以增資方式進入，成為股東共同成長，適合尋求資本擴張的企業。</p></div><div class="card"><h3>業務合作</h3><p>渠道、貨源、客戶與技術合作先行，條件成熟再深化資本關係。</p></div><div class="card"><h3>合資與代管理</h3><p>共同出資設立新主體，或由日本側代為談判、收購與管理。</p></div></div></div></section>
-<section id="projects" style="background:#f3ead9"><div class="wrap"><h2>精選專案</h2><p class="sub">以下為正在對接的專案概要。財務數字為賣方申報口徑，詳細資料與公司實名在確認投資意向後一對一提供。新專案持續更新。</p>
-<div class="grid"><div class="card"><div><span class="tag">建設服務</span><span class="tag">東京</span></div>
+<section id="projects" style="background:#f3ead9"><div class="wrap"><h2>精選專案</h2><p class="sub">以下為正在對接的專案概要。財務數字為賣方申報口徑，詳細資料與公司實名在確認投資意向後一對一提供。僅保留最近90天上架的專案，滿90天自動下架，確保資訊新鮮。</p>
+<div class="filters"><button class="fbtn on" data-f="all">全部</button><button class="fbtn" data-f="建設・不動產">建設・不動產</button><button class="fbtn" data-f="人材・教育">人材・教育</button><button class="fbtn" data-f="IT・內容">IT・內容</button><button class="fbtn" data-f="物流・運輸">物流・運輸</button><button class="fbtn" data-f="醫療・食品">醫療・食品</button><span id="pcount" style="color:var(--muted);font-size:14px;margin-left:10px"></span></div><div class="grid" id="pgrid"><div class="card proj" data-cat="建設・不動產" data-date="2026-12-23"><div><span class="tag">建設服務</span><span class="tag">東京</span></div>
 <h3>建設外包事業</h3><p>向大型建材、住宅設備企業及總承包商持續接單，多技能人才機動配置，淨現金約2,000萬日圓。後繼無人轉讓。</p>
 <div class="meta">年營收 <b>約4億日元</b><br>利益 <b>調整后營業利益約4,000萬日元</b><br>參考價格 <b>2億日元以上</b></div>
-<div class="ask"><a href="#inquiry">諮詢此專案 →</a></div></div><div class="card"><div><span class="tag">人材服務</span><span class="tag">東京</span></div>
+<div class="ask"><a href="#inquiry">諮詢此專案 →</a></div></div><div class="card proj" data-cat="人材・教育" data-date="2026-12-23"><div><span class="tag">人材服務</span><span class="tag">東京</span></div>
 <h3>人材外包與創作者支援</h3><p>客服中心、活動與客服人材外包為主業，兼營主播選角與影視音樂製作，生成AI培訓擴張中。</p>
 <div class="meta">年營收 <b>約2.5億日元</b><br>利益 <b>營業利益3,200萬日元以上</b><br>參考價格 <b>約1.2億日元</b></div>
-<div class="ask"><a href="#inquiry">諮詢此專案 →</a></div></div><div class="card"><div><span class="tag">人材服務</span><span class="tag">關東/關西</span></div>
+<div class="ask"><a href="#inquiry">諮詢此專案 →</a></div></div><div class="card proj" data-cat="人材・教育" data-date="2026-12-23"><div><span class="tag">人材服務</span><span class="tag">關東/關西</span></div>
 <h3>年輕人材介紹與後台支援（2社）</h3><p>即戰力專業人材支援與招聘代行，實質無借金，主要役員可繼續任職或顧問2年。</p>
 <div class="meta">年營收 <b>預計約2億日元</b><br>利益 <b>實態營業利益預計約3,600萬日元</b><br>參考價格 <b>1.5億日元</b></div>
-<div class="ask"><a href="#inquiry">諮詢此專案 →</a></div></div><div class="card"><div><span class="tag">遊戲開發</span><span class="tag">東京</span></div>
+<div class="ask"><a href="#inquiry">諮詢此專案 →</a></div></div><div class="card proj" data-cat="IT・內容" data-date="2026-12-23"><div><span class="tag">遊戲開發</span><span class="tag">東京</span></div>
 <h3>遊戲開發公司</h3><p>企劃到開發一站式，大型遊戲廠商為主要客戶，員工20–49名。後繼無人，尋求資本與海外展開。</p>
 <div class="meta">年營收 <b>2億–3億日元</b><br>利益 <b>營業利益2,000萬–5,000萬日元</b><br>參考價格 <b>1億日元</b></div>
-<div class="ask"><a href="#inquiry">諮詢此專案 →</a></div></div><div class="card"><div><span class="tag">建設諮詢</span><span class="tag">北海道</span></div>
+<div class="ask"><a href="#inquiry">諮詢此專案 →</a></div></div><div class="card proj" data-cat="建設・不動產" data-date="2026-12-23"><div><span class="tag">建設諮詢</span><span class="tag">北海道</span></div>
 <h3>建設諮詢公司</h3><p>營收100%來自官公廳，年約20件持續受注，技術士與一級建築士在籍，時價淨資產約1.7億日圓。</p>
 <div class="meta">年營收 <b>約1.1億日元</b><br>利益 <b>修正后營業利益約3,000萬日元</b><br>參考價格 <b>2億日元以上</b></div>
-<div class="ask"><a href="#inquiry">諮詢此專案 →</a></div></div><div class="card"><div><span class="tag">不動產服務</span><span class="tag">關西</span></div>
+<div class="ask"><a href="#inquiry">諮詢此專案 →</a></div></div><div class="card proj" data-cat="建設・不動產" data-date="2026-12-23"><div><span class="tag">不動產服務</span><span class="tag">關西</span></div>
 <h3>面向中國留學生的租賃仲介</h3><p>中國SNS集客、廣告費近乎為零，中國員工在籍，物件拍攝到成約一貫對應。與中國渠道協同性強。</p>
 <div class="meta">年營收 <b>約6,200萬日元（增長中）</b><br>利益 <b>營業利益約1,300萬日元</b><br>參考價格 <b>5,000萬日元</b></div>
-<div class="ask"><a href="#inquiry">諮詢此專案 →</a></div></div><div class="card"><div><span class="tag">檢查檢測</span><span class="tag">關東</span></div>
+<div class="ask"><a href="#inquiry">諮詢此專案 →</a></div></div><div class="card proj" data-cat="建設・不動產" data-date="2026-12-23"><div><span class="tag">檢查檢測</span><span class="tag">關東</span></div>
 <h3>建築設備檢查企業</h3><p>建築設備定期檢查與特殊建築物調查，法定點檢剛性需求，員工以30–40代為主，業歷20年以上。</p>
 <div class="meta">年營收 <b>2億–3億日元</b><br>利益 <b>營業利益2,000萬–5,000萬日元</b><br>參考價格 <b>1.9億日元</b></div>
-<div class="ask"><a href="#inquiry">諮詢此專案 →</a></div></div><div class="card"><div><span class="tag">內容製作</span><span class="tag">關東</span></div>
+<div class="ask"><a href="#inquiry">諮詢此專案 →</a></div></div><div class="card proj" data-cat="IT・內容" data-date="2026-12-23"><div><span class="tag">內容製作</span><span class="tag">關東</span></div>
 <h3>映像與CG內容製作公司</h3><p>長期為主要電視台製作節目，員工50–99名，企劃到交付一貫體制，Web影片與企業映像擴張中。</p>
 <div class="meta">年營收 <b>10億–20億日元</b><br>利益 <b>營業利益2,000萬–5,000萬日元</b><br>參考價格 <b>1.7億日元</b></div>
-<div class="ask"><a href="#inquiry">諮詢此專案 →</a></div></div><div class="card"><div><span class="tag">物流運輸</span><span class="tag">京都</span></div>
+<div class="ask"><a href="#inquiry">諮詢此專案 →</a></div></div><div class="card proj" data-cat="物流・運輸" data-date="2026-12-23"><div><span class="tag">物流運輸</span><span class="tag">京都</span></div>
 <h3>運輸公司</h3><p>一般貨物汽車運輸許可，關西主要區域通達性好，車型多樣，淨資產5,000萬–1億日圓。後繼無人。</p>
 <div class="meta">年營收 <b>1億–1.5億日元</b><br>利益 <b>營業利益1,000萬–2,000萬日元</b><br>參考價格 <b>1.2億日元</b></div>
-<div class="ask"><a href="#inquiry">諮詢此專案 →</a></div></div><div class="card"><div><span class="tag">醫療健康</span><span class="tag">大阪</span></div>
+<div class="ask"><a href="#inquiry">諮詢此專案 →</a></div></div><div class="card proj" data-cat="醫療・食品" data-date="2026-12-23"><div><span class="tag">醫療健康</span><span class="tag">大阪</span></div>
 <h3>整形外科與復健診所</h3><p>無借金經營，日均患者約60名，車站步行圈立地，電子病歷與診療設備已更新。</p>
 <div class="meta">年營收 <b>約6,000萬日元</b><br>利益 <b>實態利益約800萬日元</b><br>參考價格 <b>3,500萬日元</b></div>
-<div class="ask"><a href="#inquiry">諮詢此專案 →</a></div></div><div class="card"><div><span class="tag">教育培訓</span><span class="tag">大阪</span></div>
+<div class="ask"><a href="#inquiry">諮詢此專案 →</a></div></div><div class="card proj" data-cat="人材・教育" data-date="2026-12-23"><div><span class="tag">教育培訓</span><span class="tag">大阪</span></div>
 <h3>美容資格學校（全國FC展開）</h3><p>美容系資格學校運營公司，全國加盟展開中，品牌與課程體系可複製。</p>
 <div class="meta">年營收 <b>1億–2億日元</b><br>利益 <b>無借金经營</b><br>參考價格 <b>1.5億日元</b></div>
-<div class="ask"><a href="#inquiry">諮詢此專案 →</a></div></div><div class="card"><div><span class="tag">食品製造</span><span class="tag">山口</span></div>
+<div class="ask"><a href="#inquiry">諮詢此專案 →</a></div></div><div class="card proj" data-cat="醫療・食品" data-date="2026-12-23"><div><span class="tag">食品製造</span><span class="tag">山口</span></div>
 <h3>蛋糕與洋菓子製造銷售</h3><p>自社店鋪，車站步行5分，地方知名度與穩定客群。</p>
 <div class="meta">年營收 <b>1億–2億日元</b><br>利益 <b>業歷20年以上</b><br>參考價格 <b>6,000萬日元</b></div>
-<div class="ask"><a href="#inquiry">諮詢此專案 →</a></div></div><div class="card"><div><span class="tag">物流倉儲</span><span class="tag">關東</span></div>
+<div class="ask"><a href="#inquiry">諮詢此專案 →</a></div></div><div class="card proj" data-cat="物流・運輸" data-date="2026-12-23"><div><span class="tag">物流倉儲</span><span class="tag">關東</span></div>
 <h3>保稅倉儲與出口貨運包裝</h3><p>保稅倉庫許可門檻高，與跨境貿易直接相關，適合有中國貨源與渠道的投資家接手改善。</p>
 <div class="meta">年營收 <b>2億–3億日元</b><br>利益 <b>調整空間大</b><br>參考價格 <b>3,000萬日元</b></div>
-<div class="ask"><a href="#inquiry">諮詢此專案 →</a></div></div><div class="card"><div><span class="tag">汽車租賃</span><span class="tag">沖繩/東海</span></div>
+<div class="ask"><a href="#inquiry">諮詢此專案 →</a></div></div><div class="card proj" data-cat="物流・運輸" data-date="2026-12-23"><div><span class="tag">汽車租賃</span><span class="tag">沖繩/東海</span></div>
 <h3>租車事業</h3><p>財務健康，旅遊與商務租賃需求穩定，可與入境旅遊業務協同。</p>
 <div class="meta">年營收 <b>1億–2億日元</b><br>利益 <b>營業利益2,000萬–5,000萬日元</b><br>參考價格 <b>1.2億日元</b></div>
 <div class="ask"><a href="#inquiry">諮詢此專案 →</a></div></div></div></div></section>
@@ -106,4 +107,33 @@ footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-s
 <label>偏好行業與地區</label><textarea rows="3"></textarea>
 <button type="submit">提交登記</button></form></div></div></section>
 <footer><div class="wrap"><p style="margin-bottom:14px"><a href="index.html">首頁</a> · <a href="#modes">合作方式靈活多變</a> · <a href="#projects">精選專案</a> · <a href="#process">對接流程</a> · <a href="#faq">常見問題</a> · <a href="#inquiry">登記投資需求</a></p>扶桑投資併購平台 · 東京<br>本平台提供專案資訊對接與投資支援服務，不承諾投資收益。專案財務數據為賣方申報，決策前請以盡職調查結果為準。</div></footer>
+<script>
+(function(){
+  var DAY=86400000, now=Date.now();
+  var cards=[].slice.call(document.querySelectorAll('.proj'));
+  // 上架滿90天自動下架
+  cards.forEach(function(c){
+    var d=Date.parse(c.dataset.date+'T00:00:00+09:00');
+    if(!isNaN(d) && now-d>90*DAY){ c.remove(); }
+  });
+  cards=[].slice.call(document.querySelectorAll('.proj'));
+  var count=document.getElementById('pcount');
+  function show(cat){
+    var n=0;
+    cards.forEach(function(c){
+      var ok=(cat==='all'||c.dataset.cat===cat);
+      c.style.display=ok?'':'none'; if(ok)n++;
+    });
+    if(count)count.textContent='共 '+n+' 個專案';
+  }
+  document.querySelectorAll('.fbtn').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('.fbtn').forEach(function(x){x.classList.remove('on')});
+      b.classList.add('on'); show(b.dataset.f);
+    });
+  });
+  show('all');
+})();
+</script>
+
 </body></html>

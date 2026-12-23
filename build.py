@@ -4,59 +4,59 @@ import json, html
 
 # 项目数据：匿名概要，财务为卖方申报口径。字段：id, 行业, 地区, 年收, 利益, 价格, 亮点（简/繁）
 PROJECTS = [
- dict(id="P01", ind=("建设服务","建設服務"), region=("东京","東京"),
+ dict(listed="2026-12-23", id="P01", ind=("建设服务","建設服務"), region=("东京","東京"),
       title=("建设外包事业","建設外包事業"), rev="约4亿日元", profit="调整后营业利益约4,000万日元",
       price="2亿日元以上", note=("向大型建材、住宅设备企业及总包持续接单，多技能人才机动配置，净现金约2,000万日元。后继无人转让。",
                                "向大型建材、住宅設備企業及總承包商持續接單，多技能人才機動配置，淨現金約2,000萬日圓。後繼無人轉讓。")),
- dict(id="P02", ind=("人材服务","人材服務"), region=("东京","東京"),
+ dict(listed="2026-12-23", id="P02", ind=("人材服务","人材服務"), region=("东京","東京"),
       title=("人材外包与创作者支援","人材外包與創作者支援"), rev="约2.5亿日元", profit="营业利益3,200万日元以上",
       price="约1.2亿日元", note=("呼叫中心、活动与客服人材外包为主业，兼营主播选角与影视音乐制作，生成AI培训扩张中。",
                                "客服中心、活動與客服人材外包為主業，兼營主播選角與影視音樂製作，生成AI培訓擴張中。")),
- dict(id="P03", ind=("人材服务","人材服務"), region=("关东/关西","關東/關西"),
+ dict(listed="2026-12-23", id="P03", ind=("人材服务","人材服務"), region=("关东/关西","關東/關西"),
       title=("年轻人材介绍与后台支援（2社）","年輕人材介紹與後台支援（2社）"), rev="预计约2亿日元", profit="实态营业利益预计约3,600万日元",
       price="1.5亿日元", note=("即战力专业人材支援与招聘代行，实质无借金，主要役员可继续任职或顾问2年。",
                                "即戰力專業人材支援與招聘代行，實質無借金，主要役員可繼續任職或顧問2年。")),
- dict(id="P04", ind=("游戏开发","遊戲開發"), region=("东京","東京"),
+ dict(listed="2026-12-23", id="P04", ind=("游戏开发","遊戲開發"), region=("东京","東京"),
       title=("游戏开发公司","遊戲開發公司"), rev="2亿–3亿日元", profit="营业利益2,000万–5,000万日元",
       price="1亿日元", note=("企划到开发一站式，大型游戏厂商为主要客户，员工20–49名。后继无人，寻求资本与海外展开。",
                                "企劃到開發一站式，大型遊戲廠商為主要客戶，員工20–49名。後繼無人，尋求資本與海外展開。")),
- dict(id="P05", ind=("建设咨询","建設諮詢"), region=("北海道","北海道"),
+ dict(listed="2026-12-23", id="P05", ind=("建设咨询","建設諮詢"), region=("北海道","北海道"),
       title=("建设咨询公司","建設諮詢公司"), rev="约1.1亿日元", profit="修正后营业利益约3,000万日元",
       price="2亿日元以上", note=("营收100%来自官公厅，年约20件持续受注，技术士与一级建筑士在籍，时价纯资产约1.7亿日元。",
                                "營收100%來自官公廳，年約20件持續受注，技術士與一級建築士在籍，時價淨資產約1.7億日圓。")),
- dict(id="P06", ind=("不动产服务","不動產服務"), region=("关西","關西"),
+ dict(listed="2026-12-23", id="P06", ind=("不动产服务","不動產服務"), region=("关西","關西"),
       title=("面向中国留学生的租赁仲介","面向中國留學生的租賃仲介"), rev="约6,200万日元（增长中）", profit="营业利益约1,300万日元",
       price="5,000万日元", note=("中国SNS集客、广告费近乎为零，中国员工在籍，物件拍摄到成约一贯对应。与中国渠道协同性强。",
                                "中國SNS集客、廣告費近乎為零，中國員工在籍，物件拍攝到成約一貫對應。與中國渠道協同性強。")),
- dict(id="P07", ind=("检查检测","檢查檢測"), region=("关东","關東"),
+ dict(listed="2026-12-23", id="P07", ind=("检查检测","檢查檢測"), region=("关东","關東"),
       title=("建筑设备检查企业","建築設備檢查企業"), rev="2亿–3亿日元", profit="营业利益2,000万–5,000万日元",
       price="1.9亿日元", note=("建筑设备定期检查与特殊建筑物调查，法定点检刚性需求，员工以30–40代为主，业历20年以上。",
                                "建築設備定期檢查與特殊建築物調查，法定點檢剛性需求，員工以30–40代為主，業歷20年以上。")),
- dict(id="P08", ind=("内容制作","內容製作"), region=("关东","關東"),
+ dict(listed="2026-12-23", id="P08", ind=("内容制作","內容製作"), region=("关东","關東"),
       title=("映像与CG内容制作公司","映像與CG內容製作公司"), rev="10亿–20亿日元", profit="营业利益2,000万–5,000万日元",
       price="1.7亿日元", note=("长期为主要电视台制作节目，员工50–99名，企划到交付一贯体制，Web视频与企业映像扩张中。",
                                "長期為主要電視台製作節目，員工50–99名，企劃到交付一貫體制，Web影片與企業映像擴張中。")),
- dict(id="P09", ind=("物流运输","物流運輸"), region=("京都","京都"),
+ dict(listed="2026-12-23", id="P09", ind=("物流运输","物流運輸"), region=("京都","京都"),
       title=("运输公司","運輸公司"), rev="1亿–1.5亿日元", profit="营业利益1,000万–2,000万日元",
       price="1.2亿日元", note=("一般货物汽车运输许可，关西主要区域通达性好，车型多样，纯资产5,000万–1亿日元。后继无人。",
                                "一般貨物汽車運輸許可，關西主要區域通達性好，車型多樣，淨資產5,000萬–1億日圓。後繼無人。")),
- dict(id="P10", ind=("医疗健康","醫療健康"), region=("大阪","大阪"),
+ dict(listed="2026-12-23", id="P10", ind=("医疗健康","醫療健康"), region=("大阪","大阪"),
       title=("整形外科与康复诊所","整形外科與復健診所"), rev="约6,000万日元", profit="实态利益约800万日元",
       price="3,500万日元", note=("无借金经营，日均患者约60名，车站步行圈立地，电子病历与诊疗设备已更新。",
                                "無借金經營，日均患者約60名，車站步行圈立地，電子病歷與診療設備已更新。")),
- dict(id="P11", ind=("教育培训","教育培訓"), region=("大阪","大阪"),
+ dict(listed="2026-12-23", id="P11", ind=("教育培训","教育培訓"), region=("大阪","大阪"),
       title=("美容资格学校（全国FC展开）","美容資格學校（全國FC展開）"), rev="1亿–2亿日元", profit="无借金经营",
       price="1.5亿日元", note=("美容系资格学校运营公司，全国加盟展开中，品牌与课程体系可复制。",
                                "美容系資格學校運營公司，全國加盟展開中，品牌與課程體系可複製。")),
- dict(id="P12", ind=("食品制造","食品製造"), region=("山口","山口"),
+ dict(listed="2026-12-23", id="P12", ind=("食品制造","食品製造"), region=("山口","山口"),
       title=("蛋糕与洋菓子制造销售","蛋糕與洋菓子製造銷售"), rev="1亿–2亿日元", profit="业历20年以上",
       price="6,000万日元", note=("自社店铺，车站步行5分，地方知名度与稳定客群。",
                                "自社店鋪，車站步行5分，地方知名度與穩定客群。")),
- dict(id="P13", ind=("物流仓储","物流倉儲"), region=("关东","關東"),
+ dict(listed="2026-12-23", id="P13", ind=("物流仓储","物流倉儲"), region=("关东","關東"),
       title=("保税仓储与出口货运包装","保稅倉儲與出口貨運包裝"), rev="2亿–3亿日元", profit="调整空间大",
       price="3,000万日元", note=("保税仓库许可门槛高，与跨境贸易直接相关，适合有中国货源与渠道的投资家接手改善。",
                                "保稅倉庫許可門檻高，與跨境貿易直接相關，適合有中國貨源與渠道的投資家接手改善。")),
- dict(id="P14", ind=("汽车租赁","汽車租賃"), region=("冲绳/东海","沖繩/東海"),
+ dict(listed="2026-12-23", id="P14", ind=("汽车租赁","汽車租賃"), region=("冲绳/东海","沖繩/東海"),
       title=("租车事业","租車事業"), rev="1亿–2亿日元", profit="营业利益2,000万–5,000万日元",
       price="1.2亿日元", note=("财务健康，旅游与商务租赁需求稳定，可与入境旅游业务协同。",
                                "財務健康，旅遊與商務租賃需求穩定，可與入境旅遊業務協同。")),
@@ -101,7 +101,7 @@ T = {
           ("增資入股","以增資方式進入，成為股東共同成長，適合尋求資本擴張的企業。"),
           ("業務合作","渠道、貨源、客戶與技術合作先行，條件成熟再深化資本關係。"),
           ("合資與代管理","共同出資設立新主體，或由日本側代為談判、收購與管理。")],
-   proj_h="精選專案", proj_sub="以下為正在對接的專案概要。財務數字為賣方申報口徑，詳細資料與公司實名在確認投資意向後一對一提供。新專案持續更新。",
+   proj_h="精選專案", proj_sub="以下為正在對接的專案概要。財務數字為賣方申報口徑，詳細資料與公司實名在確認投資意向後一對一提供。僅保留最近90天上架的專案，滿90天自動下架，確保資訊新鮮。",
    rev="年營收", profit="利益", price="參考價格", ask="諮詢此專案",
    proc_h="對接流程",
    steps=[("登記需求","告知預算與偏好，建立投資畫像。"),("專案推送","按標準篩選，一對一發送中文資料。"),
@@ -158,6 +158,7 @@ section{padding:64px 0}h2{font-size:30px;margin-bottom:12px}
 .form input,.form select,.form textarea{width:100%;padding:12px;border:none;border-radius:6px;font-size:15px}
 .form button{margin-top:22px;background:var(--accent);color:#fff;border:none;padding:14px 34px;border-radius:6px;font-size:16px;font-weight:700;cursor:pointer}
 footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-size:14px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px;align-items:center}.fbtn{border:1px solid var(--line);background:#fff;color:var(--ink);padding:7px 16px;border-radius:99px;cursor:pointer;font-size:14px}.fbtn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 @media(max-width:640px){.hero h1{font-size:30px}.nav{height:auto;padding:10px 0;flex-wrap:wrap;gap:6px}.nav a{margin-left:12px;font-size:14px}.logo{font-size:17px}section{padding:44px 0}}
 """
 
@@ -166,14 +167,31 @@ footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-s
 _TW = str.maketrans({"约":"約","亿":"億","万":"萬","营":"營","业":"業","调":"調","实":"實","态":"態","预":"預","计":"計","净":"淨","资":"資","产":"產","无":"無","借":"借","历":"歷","参":"參","价":"價","格":"格","长":"長","增":"增","间":"間","关":"關","东":"東","冲":"沖","绳":"繩"})
 def tw(x): return x.translate(_TW)
 
+FILTER_JS = "<script>\n(function(){\n  var DAY=86400000, now=Date.now();\n  var cards=[].slice.call(document.querySelectorAll('.proj'));\n  // 上架滿90天自動下架\n  cards.forEach(function(c){\n    var d=Date.parse(c.dataset.date+'T00:00:00+09:00');\n    if(!isNaN(d) && now-d>90*DAY){ c.remove(); }\n  });\n  cards=[].slice.call(document.querySelectorAll('.proj'));\n  var count=document.getElementById('pcount');\n  function show(cat){\n    var n=0;\n    cards.forEach(function(c){\n      var ok=(cat==='all'||c.dataset.cat===cat);\n      c.style.display=ok?'':'none'; if(ok)n++;\n    });\n    if(count)count.textContent='共 '+n+' 個專案';\n  }\n  document.querySelectorAll('.fbtn').forEach(function(b){\n    b.addEventListener('click',function(){\n      document.querySelectorAll('.fbtn').forEach(function(x){x.classList.remove('on')});\n      b.classList.add('on'); show(b.dataset.f);\n    });\n  });\n  show('all');\n})();\n</script>\n"
+
+
+GROUPS = {"建設服務":"建設・不動產","建設諮詢":"建設・不動產","不動產服務":"建設・不動產","檢查檢測":"建設・不動產",
+ "人材服務":"人材・教育","教育培訓":"人材・教育",
+ "遊戲開發":"IT・內容","內容製作":"IT・內容",
+ "物流運輸":"物流・運輸","物流倉儲":"物流・運輸","汽車租賃":"物流・運輸",
+ "醫療健康":"醫療・食品","食品製造":"醫療・食品"}
+def grp(p,i): return GROUPS.get(p["ind"][i], p["ind"][i])
+
 def render(code):
     t = T[code]; i = 0 if code == "zh" else 1
     cards = ""
     for p in PROJECTS:
-        cards += f"""<div class="card"><div><span class="tag">{p['ind'][i]}</span><span class="tag">{p['region'][i]}</span></div>
+        cards += f"""<div class="card proj" data-cat="{grp(p,i)}" data-date="{p['listed']}"><div><span class="tag">{p['ind'][i]}</span><span class="tag">{p['region'][i]}</span></div>
 <h3>{p['title'][i]}</h3><p>{p['note'][i]}</p>
 <div class="meta">{t['rev']} <b>{tw(p['rev'])}</b><br>{t['profit']} <b>{tw(p['profit'])}</b><br>{t['price']} <b>{tw(p['price'])}</b></div>
 <div class="ask"><a href="#inquiry">{t['ask']} →</a></div></div>"""
+
+    cats = []
+    for p in PROJECTS:
+        g=grp(p,i)
+        if g not in cats: cats.append(g)
+    filterbar = '<div class="filters"><button class="fbtn on" data-f="all">全部</button>' + "".join(
+        f'<button class="fbtn" data-f="{c}">{c}</button>' for c in cats) + '<span id="pcount" style="color:var(--muted);font-size:14px;margin-left:10px"></span></div>'
     modes = "".join(f'<div class="card"><h3>{m[0]}</h3><p>{m[1]}</p></div>' for m in t["modes"])
     steps = "".join(f'<div class="step"><b>STEP {n+1}</b><h3>{s[0]}</h3><p>{s[1]}</p></div>' for n, s in enumerate(t["steps"]))
     faq = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in t["faq"])
@@ -194,7 +212,7 @@ def render(code):
 <section id="modes"><div class="wrap"><h2>{t['modes_h']}</h2><p class="sub">{t['modes_sub']}</p>
 <div class="grid">{modes}</div></div></section>
 <section id="projects" style="background:#f3ead9"><div class="wrap"><h2>{t['proj_h']}</h2><p class="sub">{t['proj_sub']}</p>
-<div class="grid">{cards}</div></div></section>
+{filterbar}<div class="grid" id="pgrid">{cards}</div></div></section>
 <section id="process"><div class="wrap"><h2>{t['proc_h']}</h2><div class="steps">{steps}</div></div></section>
 <section id="faq" class="faq"><div class="wrap"><h2>{t['faq_h']}</h2>{faq}</div></section>
 <section id="inquiry"><div class="wrap"><div class="form"><h2>{t['form_h']}</h2><p>{t['form_p']}</p>
@@ -205,6 +223,7 @@ def render(code):
 <label>{t['f_pref']}</label><textarea rows="3"></textarea>
 <button type="submit">{t['submit']}</button></form></div></div></section>
 <footer><div class="wrap"><p style="margin-bottom:14px"><a href="index.html">首頁</a> · <a href="#modes">{t['modes_h']}</a> · <a href="#projects">{t['proj_h']}</a> · <a href="#process">{t['proc_h']}</a> · <a href="#faq">{t['faq_h']}</a> · <a href="#inquiry">{t['cta1']}</a></p>{t['footer']}</div></footer>
+{FILTER_JS}
 </body></html>"""
 
 if __name__ == "__main__":
