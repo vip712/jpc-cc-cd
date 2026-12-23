@@ -254,6 +254,23 @@ FILTER_JS = "<script>\n(function(){\n  var DAY=86400000, now=Date.now();\n  var 
 # （name/contact/budget/preference 按表單 input 順序取）。dataset.jpcWired 防重複綁定。
 INQUIRY_JS = '<script>(function(){var f=document.querySelector("#inquiry form");if(!f||f.dataset.jpcWired)return;var os=f.getAttribute("onsubmit")||"";if(f.getAttribute("action")||os.indexOf("return false")===-1)return;f.dataset.jpcWired="1";f.addEventListener("submit",function(ev){ev.preventDefault();var inputs=f.querySelectorAll("input,select,textarea");var fd=new FormData();fd.append("name",inputs[0]?inputs[0].value:"");fd.append("contact",inputs[1]?inputs[1].value:"");fd.append("budget",inputs[2]?inputs[2].value:"");fd.append("preference",inputs[3]?inputs[3].value:"");var btn=f.querySelector("button[type=submit]");var msg=f.querySelector(".jpc-msg");if(!msg){msg=document.createElement("p");msg.className="jpc-msg";msg.style.marginTop="12px";f.appendChild(msg);}if(btn)btn.disabled=true;msg.textContent="提交中…";fetch("/api/inquiry",{method:"POST",body:fd}).then(function(r){return r.json();}).then(function(d){if(d.status==="success"){msg.textContent="登記已收到，我們會按您的預算與偏好聯絡您。";f.reset();}else{msg.textContent=d.message||"提交失敗，請稍後再試。";}}).catch(function(){msg.textContent="提交失敗，請稍後再試。";}).finally(function(){if(btn)btn.disabled=false;});});})();</script>'
 
+# 點「諮詢此專案」時把專案編號寫進偏好欄首行，表單欄位順序與 INQUIRY_JS 不動，
+# 後端收到的 preference 自帶專案標記，詢價才知道問的是哪一件。
+PREFILL_JS = """<script>
+(function(){
+  var ta=document.querySelector("#inquiry textarea");
+  if(!ta)return;
+  document.querySelectorAll("[data-ask]").forEach(function(a){
+    a.addEventListener("click",function(){
+      var line="諮詢專案："+a.dataset.ask;
+      var v=ta.value.replace(/^諮詢專案：.*\\n?/,"");
+      ta.value=line+(v?"\\n"+v:"\\n");
+    });
+  });
+})();
+</script>
+"""
+
 GROUPS = {"建設服務":"建設・不動產","建設諮詢":"建設・不動產","不動產服務":"建設・不動產","檢查檢測":"建設・不動產","住宅建築":"建設・不動產",
  "人材服務":"人材・教育","教育培訓":"人材・教育",
  "遊戲開發":"IT・內容","內容製作":"IT・內容",
@@ -268,7 +285,7 @@ def render(code):
         cards += f"""<div class="card proj" data-cat="{grp(p,i)}" data-date="{p['listed']}"><div><span class="tag">{p['ind'][i]}</span><span class="tag">{p['region'][i]}</span></div>
 <h3>{p['title'][i]}</h3><p>{p['note'][i]}</p>
 <div class="meta">{t['rev']} <b>{tw(p['rev'])}</b><br>{t['profit']} <b>{tw(p['profit'])}</b><br>{t['price']} <b>{tw(p['price'])}</b></div>
-<div class="ask"><a href="#inquiry">{t['ask']} →</a></div></div>"""
+<div class="ask"><a href="#inquiry" data-ask="{html.escape(p['id'] + '｜' + p['title'][i] + '（' + p['region'][i] + '）', quote=True)}">{t['ask']} →</a></div></div>"""
 
     cats = []
     for p in PROJECTS:
@@ -307,7 +324,7 @@ def render(code):
 <label>{t['f_pref']}</label><textarea rows="3"></textarea>
 <button type="submit">{t['submit']}</button></form></div></div></section>
 <footer><div class="wrap"><p style="margin-bottom:14px"><a href="index.html">首頁</a> · <a href="#modes">{t['modes_h']}</a> · <a href="#projects">{t['proj_h']}</a> · <a href="#process">{t['proc_h']}</a> · <a href="#faq">{t['faq_h']}</a> · <a href="#inquiry">{t['cta1']}</a></p>{t['footer']}</div></footer>
-{FILTER_JS}{INQUIRY_JS}
+{FILTER_JS}{PREFILL_JS}{INQUIRY_JS}
 </body></html>"""
 
 if __name__ == "__main__":
