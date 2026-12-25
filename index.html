@@ -46,7 +46,7 @@ footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-s
 @media(max-width:640px){.hero h1{font-size:30px}.nav{height:auto;padding:10px 0;flex-wrap:wrap;gap:6px}.nav a{margin-left:12px;font-size:14px}.logo{font-size:17px}section{padding:44px 0}}
 </style></head><body>
 <header><div class="wrap nav"><a class="logo" href="index.html" style="text-decoration:none;color:var(--ink)">扶桑<span>投資併購</span>平台</a>
-<nav><a href="index.html">首頁</a><a href="#modes">合作方式靈活多變</a><a href="#projects">精選專案</a><a href="#process">對接流程</a><a href="#faq">常見問題</a><a class="cta" href="#inquiry">登記投資需求</a></nav></div></header>
+<nav><a href="index.html">首頁</a><a href="#modes">合作方式靈活多變</a><a href="#projects">精選專案</a><a href="#process">對接流程</a><a href="#faq">常見問題</a><a href="en.html">English</a><a class="cta" href="#inquiry">登記投資需求</a></nav></div></header>
 <div class="hero"><div class="wrap"><div class="kicker">日本企業專案 · 海外資本對接</div>
 <h1>日本優質企業專案，<br>向海外資本開放</h1><p>扶桑投資併購平台立足東京，匯集日本正常營運、收益穩定、尋求資本與後繼者的企業專案。收購、增資入股、業務合作、合資經營、代管理——合作方式靈活多變，按專案與投資家情況量身設計。</p>
 <div class="btns"><a class="btn primary" href="#inquiry">登記投資需求</a><a class="btn ghost" href="#projects">瀏覽專案</a></div>
@@ -235,7 +235,7 @@ footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-s
       var ok=(cat==='all'||c.dataset.cat===cat);
       c.style.display=ok?'':'none'; if(ok)n++;
     });
-    if(count)count.textContent='共 '+n+' 個專案';
+    if(count)count.textContent=document.documentElement.lang==='en'?(n+' listings'):('共 '+n+' 個專案');
   }
   document.querySelectorAll('.fbtn').forEach(function(b){
     b.addEventListener('click',function(){
@@ -252,12 +252,12 @@ footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-s
   if(!ta)return;
   document.querySelectorAll("[data-ask]").forEach(function(a){
     a.addEventListener("click",function(){
-      var line="諮詢專案："+a.dataset.ask;
+      var line=(document.documentElement.lang==="en"?"Enquiry: ":"諮詢專案：")+a.dataset.ask;
       var v=ta.value.replace(/^諮詢專案：.*\n?/,"");
       ta.value=line+(v?"\n"+v:"\n");
     });
   });
 })();
 </script>
-<script>(function(){var f=document.querySelector("#inquiry form");if(!f||f.dataset.jpcWired)return;var os=f.getAttribute("onsubmit")||"";if(f.getAttribute("action")||os.indexOf("return false")===-1)return;f.dataset.jpcWired="1";f.addEventListener("submit",function(ev){ev.preventDefault();var inputs=f.querySelectorAll("input,select,textarea");var fd=new FormData();fd.append("name",inputs[0]?inputs[0].value:"");fd.append("contact",inputs[1]?inputs[1].value:"");fd.append("budget",inputs[2]?inputs[2].value:"");fd.append("preference",inputs[3]?inputs[3].value:"");var btn=f.querySelector("button[type=submit]");var msg=f.querySelector(".jpc-msg");if(!msg){msg=document.createElement("p");msg.className="jpc-msg";msg.style.marginTop="12px";f.appendChild(msg);}if(btn)btn.disabled=true;msg.textContent="提交中…";fetch("/api/inquiry",{method:"POST",body:fd}).then(function(r){return r.json();}).then(function(d){if(d.status==="success"){msg.textContent="登記已收到，我們會按您的預算與偏好聯絡您。";f.reset();}else{msg.textContent=d.message||"提交失敗，請稍後再試。";}}).catch(function(){msg.textContent="提交失敗，請稍後再試。";}).finally(function(){if(btn)btn.disabled=false;});});})();</script>
+<script>(function(){var f=document.querySelector("#inquiry form");if(!f||f.dataset.jpcWired)return;var os=f.getAttribute("onsubmit")||"";if(f.getAttribute("action")||os.indexOf("return false")===-1)return;f.dataset.jpcWired="1";f.addEventListener("submit",function(ev){ev.preventDefault();var inputs=f.querySelectorAll("input,select,textarea");var fd=new FormData();fd.append("name",inputs[0]?inputs[0].value:"");fd.append("contact",inputs[1]?inputs[1].value:"");fd.append("budget",inputs[2]?inputs[2].value:"");fd.append("preference",inputs[3]?inputs[3].value:"");var btn=f.querySelector("button[type=submit]");var msg=f.querySelector(".jpc-msg");if(!msg){msg=document.createElement("p");msg.className="jpc-msg";msg.style.marginTop="12px";f.appendChild(msg);}if(btn)btn.disabled=true;msg.textContent=document.documentElement.lang==="en"?"Submitting…":"提交中…";fetch("/api/inquiry",{method:"POST",body:fd}).then(function(r){return r.json();}).then(function(d){if(d.status==="success"){msg.textContent=document.documentElement.lang==="en"?"Received. We will contact you based on your budget and preferences.":"登記已收到，我們會按您的預算與偏好聯絡您。";f.reset();}else{msg.textContent=d.message||(document.documentElement.lang==="en"?"Submission failed. Please try again later.":"提交失敗，請稍後再試。");}}).catch(function(){msg.textContent=document.documentElement.lang==="en"?"Submission failed. Please try again later.":"提交失敗，請稍後再試。";}).finally(function(){if(btn)btn.disabled=false;});});})();</script>
 </body></html>

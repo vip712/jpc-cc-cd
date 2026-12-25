@@ -1,0 +1,512 @@
+[
+ {
+  "id": "P01",
+  "ind": "Construction services",
+  "region": "Tokyo",
+  "title": "Construction outsourcing business",
+  "rev": "approx. ¥400M",
+  "profit": "Adjusted operating profit approx. ¥40M",
+  "price": "above ¥200M",
+  "note": "Steady orders from major building-materials and housing-equipment makers and general contractors; multi-skilled staff deployed flexibly; net cash approx. ¥20M. Sale due to no successor."
+ },
+ {
+  "id": "P02",
+  "ind": "HR services",
+  "region": "Tokyo",
+  "title": "Staffing outsourcing and creator support",
+  "rev": "approx. ¥250M",
+  "profit": "Operating profit above ¥32M",
+  "price": "approx. ¥120M",
+  "note": "Core business is staffing for call centers, events and customer support; also streamer casting and film/music production; generative-AI training expanding."
+ },
+ {
+  "id": "P03",
+  "ind": "HR services",
+  "region": "Kanto / Kansai",
+  "title": "Young-talent placement and back-office support (2 companies)",
+  "rev": "expected approx. ¥200M",
+  "profit": "Actual (normalized) operating profit expected approx. ¥36M",
+  "price": "¥150M",
+  "note": "Job-ready specialist support and recruitment outsourcing; effectively debt-free; key executives can stay on or advise for 2 years."
+ },
+ {
+  "id": "P04",
+  "ind": "Game development",
+  "region": "Tokyo",
+  "title": "Game development company",
+  "rev": "¥200M–300M",
+  "profit": "Operating profit ¥20M–50M",
+  "price": "¥100M",
+  "note": "One-stop planning to development; major game publishers are key clients; 20–49 employees. No successor; seeking capital and overseas expansion."
+ },
+ {
+  "id": "P05",
+  "ind": "Construction consulting",
+  "region": "Hokkaido",
+  "title": "Construction consulting company",
+  "rev": "approx. ¥110M",
+  "profit": "Adjusted operating profit approx. ¥30M",
+  "price": "above ¥200M",
+  "note": "100% of revenue from government agencies, approx. 20 recurring orders a year; licensed engineers and first-class architects on staff; net assets at market value approx. ¥170M."
+ },
+ {
+  "id": "P06",
+  "ind": "Real estate services",
+  "region": "Kansai",
+  "title": "Rental brokerage for Chinese students in Japan",
+  "rev": "approx. ¥62M (growing)",
+  "profit": "Operating profit approx. ¥13M",
+  "price": "¥50M",
+  "note": "Customer acquisition via Chinese social media at near-zero ad cost; Chinese staff on board; end-to-end handling from property filming to closing. Strong synergy with China channels."
+ },
+ {
+  "id": "P07",
+  "ind": "Inspection & testing",
+  "region": "Kanto",
+  "title": "Building equipment inspection company",
+  "rev": "¥200M–300M",
+  "profit": "Operating profit ¥20M–50M",
+  "price": "¥190M",
+  "note": "Periodic building-equipment inspections and special-building surveys; statutory inspection demand is non-discretionary; staff mainly in their 30s–40s; over 20 years in business."
+ },
+ {
+  "id": "P08",
+  "ind": "Content production",
+  "region": "Kanto",
+  "title": "Video and CG content production company",
+  "rev": "¥1B–2B",
+  "profit": "Operating profit ¥20M–50M",
+  "price": "¥170M",
+  "note": "Long-standing program production for major TV networks; 50–99 employees; integrated planning-to-delivery setup; web video and corporate video expanding."
+ },
+ {
+  "id": "P09",
+  "ind": "Logistics & transport",
+  "region": "Kyoto",
+  "title": "Transport company",
+  "rev": "¥100M–150M",
+  "profit": "Operating profit ¥10M–20M",
+  "price": "¥120M",
+  "note": "General cargo motor-carrier license; good coverage of key Kansai areas; varied vehicle fleet; net assets ¥50M–100M. No successor."
+ },
+ {
+  "id": "P10",
+  "ind": "Healthcare",
+  "region": "Osaka",
+  "title": "Orthopedics and rehabilitation clinic",
+  "rev": "approx. ¥60M",
+  "profit": "Actual (normalized) profit approx. ¥8M",
+  "price": "¥35M",
+  "note": "Debt-free operation; approx. 60 patients a day; within walking distance of a station; electronic medical records and clinical equipment updated."
+ },
+ {
+  "id": "P11",
+  "ind": "Education & training",
+  "region": "Osaka",
+  "title": "Beauty qualification school (nationwide franchise)",
+  "rev": "¥100M–200M",
+  "profit": "Debt-free operation",
+  "price": "¥150M",
+  "note": "Operator of beauty-qualification schools, expanding via nationwide franchising; brand and curriculum system are replicable."
+ },
+ {
+  "id": "P12",
+  "ind": "Food manufacturing",
+  "region": "Yamaguchi",
+  "title": "Cake and Western confectionery manufacturing & retail",
+  "rev": "¥100M–200M",
+  "profit": "Over 20 years in business",
+  "price": "¥60M",
+  "note": "Own stores, 5 minutes' walk from a station; local name recognition and a stable customer base."
+ },
+ {
+  "id": "P13",
+  "ind": "Logistics & warehousing",
+  "region": "Kanto",
+  "title": "Bonded warehousing and export freight packing",
+  "rev": "¥200M–300M",
+  "profit": "Large scope for adjustment",
+  "price": "¥30M",
+  "note": "Bonded-warehouse license is a high entry barrier and directly tied to cross-border trade; suited to an investor with China sourcing and channels who can improve operations."
+ },
+ {
+  "id": "P14",
+  "ind": "Car rental",
+  "region": "Okinawa / Tokai",
+  "title": "Car rental business",
+  "rev": "¥100M–200M",
+  "profit": "Operating profit ¥20M–50M",
+  "price": "¥120M",
+  "note": "Healthy finances; stable tourism and business rental demand; synergy potential with inbound-tourism operations."
+ },
+ {
+  "id": "P15",
+  "ind": "Elderly care",
+  "region": "Mie",
+  "title": "Comprehensive care business (group homes etc.)",
+  "rev": "¥300M–500M",
+  "profit": "Adjusted EBITDA above ¥70M",
+  "price": "¥150M",
+  "note": "Licensed care assets including group homes and multiple operations; scale and earnings multiple are attractive. Financials are seller-reported."
+ },
+ {
+  "id": "P16",
+  "ind": "Health equipment manufacturing",
+  "region": "Shikoku",
+  "title": "Health equipment manufacturing & sales",
+  "rev": "¥200M–300M",
+  "profit": "Product gross margin above 70%",
+  "price": "¥200M",
+  "note": "High-margin manufacturer with integrated in-house product manufacturing and sales. Financials are seller-reported."
+ },
+ {
+  "id": "P17",
+  "ind": "Welfare services",
+  "region": "Gunma",
+  "title": "Group-home support and employment support business",
+  "rev": "¥100M–200M",
+  "profit": "Stable profits, high occupancy",
+  "price": "¥7M",
+  "note": "Multiple operations including group-home support (communal living assistance) and Type-B employment support; business-transfer format. Financials are seller-reported; succession terms to be confirmed one-on-one."
+ },
+ {
+  "id": "P18",
+  "ind": "Home building",
+  "region": "Tohoku",
+  "title": "Community-rooted home builder",
+  "rev": "¥100M–200M",
+  "profit": "Over 25 years in business",
+  "price": "¥40M",
+  "note": "Home builder rooted in its local market for over 25 years; asking price low relative to annual revenue. Financials are seller-reported."
+ },
+ {
+  "id": "P19",
+  "ind": "Civil engineering",
+  "region": "Gifu",
+  "title": "Public civil works and dam maintenance",
+  "rev": "¥100M–200M",
+  "profit": "Operating profit ¥3M–5M",
+  "price": "¥250M",
+  "note": "Government erosion-control, road and river maintenance plus annual contracts for a major group's hydroelectric plants; maintenance is approx. 60% of revenue; all employees have 10+ years' tenure. Financials are seller-reported."
+ },
+ {
+  "id": "P20",
+  "ind": "Retail",
+  "region": "Tokai",
+  "title": "Pop-up store business (no inventory, no stores)",
+  "rev": "approx. ¥140M",
+  "profit": "Operating profit approx. ¥15M",
+  "price": "¥38M",
+  "note": "Exhibits in commercial facilities nationwide; no inventory and no fixed stores; asset-light operation. Financials are seller-reported."
+ },
+ {
+  "id": "P21",
+  "ind": "Hospitality",
+  "region": "Eastern Japan",
+  "title": "Long-established inn (ryokan)",
+  "rev": "¥100M–200M",
+  "profit": "Operating profit ¥5M–10M",
+  "price": "¥250M",
+  "note": "Long-established inn in normal operation; sale due to no successor. Financials are seller-reported."
+ },
+ {
+  "id": "P22",
+  "ind": "Content production",
+  "region": "Tokyo",
+  "title": "Anime background art production company",
+  "rev": "¥100M–200M",
+  "profit": "Operating profit ¥5M–10M",
+  "price": "¥50M",
+  "note": "Anime background production with stable orders; reference price approx. 0.3–0.5x annual revenue. Financials are seller-reported."
+ },
+ {
+  "id": "P23",
+  "ind": "Retail",
+  "region": "Nara",
+  "title": "Buy-back franchise store (inside a large facility)",
+  "rev": "¥100M–200M",
+  "profit": "Business profit approx. ¥58M (seller's basis)",
+  "price": "¥90M",
+  "note": "Customer traffic from a large commercial facility; free choice of wholesale channels after buy-back. Financials are seller-reported; profit basis needs verification."
+ },
+ {
+  "id": "P24",
+  "ind": "Food manufacturing",
+  "region": "Kyushu",
+  "title": "Franchised dessert business",
+  "rev": "¥100M–200M",
+  "profit": "Operating profit ¥10M–20M",
+  "price": "¥90M",
+  "note": "Multi-store operation of a franchised dessert brand; stable profits; seeking capital to expand. Financials are seller-reported."
+ },
+ {
+  "id": "P25",
+  "ind": "E-commerce retail",
+  "region": "Japan",
+  "title": "E-commerce bedding and home brand",
+  "rev": "¥200M–300M",
+  "profit": "Operating profit ¥5M–10M",
+  "price": "¥50M",
+  "note": "Own e-commerce bedding brand. Note: has bank borrowings; takeover terms need verification. Financials are seller-reported."
+ },
+ {
+  "id": "P26",
+  "ind": "Wholesale",
+  "region": "Japan",
+  "title": "Packaging materials wholesale",
+  "rev": "¥200M–300M",
+  "profit": "Slight loss",
+  "price": "¥17M",
+  "note": "Stable customer base for packaging materials; low reference price. Note: has bank borrowings to verify. Financials are seller-reported."
+ },
+ {
+  "id": "P27",
+  "ind": "IT services",
+  "region": "Tokyo",
+  "title": "SES system engineering services",
+  "rev": "¥200M–300M",
+  "profit": "Operating profit ¥20M–50M",
+  "price": "¥220M",
+  "note": "Stable engineer dispatch with high profit margins. Financials are seller-reported."
+ },
+ {
+  "id": "P28",
+  "ind": "Medical & care",
+  "region": "Wakayama",
+  "title": "Home-visit nursing station",
+  "rev": "¥100M–200M",
+  "profit": "Operating profit ¥20M–50M",
+  "price": "¥160M",
+  "note": "Licensed home-visit nursing business with standout profit margins. Financials are seller-reported."
+ },
+ {
+  "id": "P29",
+  "ind": "Medical & care",
+  "region": "Hyogo",
+  "title": "Dental clinic (medical corporation)",
+  "rev": "approx. ¥150M",
+  "profit": "Operating profit ¥10M–20M",
+  "price": "¥200M",
+  "note": "Stable dental patient base; no successor. Buyer eligibility to be confirmed. Financials are seller-reported."
+ },
+ {
+  "id": "P30",
+  "ind": "Logistics & transport",
+  "region": "Kyoto",
+  "title": "Transport company (northern Kyoto)",
+  "rev": "¥200M–300M",
+  "profit": "Operating profit ¥3M–5M",
+  "price": "¥50M",
+  "note": "Transport license, vehicles and customer base; low reference price. Financials are seller-reported."
+ },
+ {
+  "id": "P31",
+  "ind": "Retail",
+  "region": "Gunma",
+  "title": "Gas station operation",
+  "rev": "¥100M–200M",
+  "profit": "Operating profit ¥5M–10M",
+  "price": "¥50M",
+  "note": "Licensed gas station with non-discretionary local demand. Financials are seller-reported."
+ },
+ {
+  "id": "P32",
+  "ind": "Manufacturing",
+  "region": "Osaka",
+  "title": "Steel surface treatment and processing",
+  "rev": "¥500M–1B",
+  "profit": "Operating profit ¥20M–50M",
+  "price": "¥210M",
+  "note": "Steel surface-treatment technology and stable industrial clients; largest scale in this batch. Financials are seller-reported."
+ },
+ {
+  "id": "P33",
+  "ind": "Welfare services",
+  "region": "Aichi",
+  "title": "Disability welfare services (multiple sites)",
+  "rev": "¥100M–200M",
+  "profit": "Operating profit ¥10M–20M",
+  "price": "¥220M",
+  "note": "Multi-site disability welfare; licensed business. Financials are seller-reported."
+ },
+ {
+  "id": "P34",
+  "ind": "Food manufacturing",
+  "region": "Saitama",
+  "title": "Noodle manufacturing",
+  "rev": "¥200M–300M",
+  "profit": "Slight loss",
+  "price": "¥150M",
+  "note": "Noodle factory and wholesale clients. Borrowing scale needs verification. Financials are seller-reported."
+ },
+ {
+  "id": "P35",
+  "ind": "Medical & care",
+  "region": "Aichi",
+  "title": "Dispensing pharmacy",
+  "rev": "above ¥50M",
+  "profit": "Operating profit positive",
+  "price": "within ¥300M",
+  "note": "Licensed dispensing pharmacy with stable prescriptions. Borrowings need verification. Financials are seller-reported."
+ },
+ {
+  "id": "P36",
+  "ind": "Food wholesale",
+  "region": "Japan",
+  "title": "Egg wholesale",
+  "rev": "above ¥100M",
+  "profit": "Operating profit positive",
+  "price": "within ¥300M",
+  "note": "Egg wholesale with stable distribution clients. Financials are seller-reported."
+ },
+ {
+  "id": "P37",
+  "ind": "Auto services",
+  "region": "Tohoku",
+  "title": "Auto repair factory",
+  "rev": "above ¥100M",
+  "profit": "Operating profit positive",
+  "price": "within ¥300M",
+  "note": "Repair certification, equipment and local clients. Financials are seller-reported."
+ },
+ {
+  "id": "P38",
+  "ind": "Construction services",
+  "region": "Tokai",
+  "title": "Landscaping and greening works",
+  "rev": "above ¥100M",
+  "profit": "Operating profit positive",
+  "price": "within ¥300M",
+  "note": "Landscaping construction and maintenance clients. Borrowings need verification. Financials are seller-reported."
+ },
+ {
+  "id": "P39",
+  "ind": "Home building",
+  "region": "Kanto",
+  "title": "Home builder strong in design and housing performance",
+  "rev": "¥200M–300M",
+  "profit": "Operating profit to be verified",
+  "price": "¥35M",
+  "note": "Strengths in design and housing performance, multiple brands, with an earnings base. Asking price low relative to annual revenue; operating profit and net assets need verification. Financials are seller-reported."
+ },
+ {
+  "id": "P40",
+  "ind": "Demolition works",
+  "region": "Tokai",
+  "title": "Demolition works and industrial-waste collection & transport",
+  "rev": "¥500M–750M",
+  "profit": "Operating profit ¥25M–50M",
+  "price": "¥100M–250M",
+  "note": "Licensed demolition works and industrial-waste collection/transport; community-rooted; approx. 20–49 employees. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P41",
+  "ind": "Elderly care",
+  "region": "Koshinetsu / Hokuriku",
+  "title": "Comprehensive care business (day care, short stay, home-visit services)",
+  "rev": "¥300M–500M",
+  "profit": "Operating profit ¥10M–20M",
+  "price": "¥100M",
+  "note": "No successor; staff can run operations themselves; seller claims adjusted EBITDA above ¥100M, a large gap vs. the operating-profit basis — needs verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P42",
+  "ind": "Dispensing pharmacy",
+  "region": "Yokohama",
+  "title": "Long-established dispensing pharmacy (near a general hospital)",
+  "rev": "¥100M–200M",
+  "profit": "Operating profit ¥5M–10M",
+  "price": "¥10M",
+  "note": "Licensed business with a stable prescription source; after a price cut, reference price is approx. 1–2x operating profit. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P43",
+  "ind": "Retail",
+  "region": "Osaka",
+  "title": "Women's apparel brand (own e-commerce)",
+  "rev": "¥100M–200M",
+  "profit": "Operating profit ¥3M–5M",
+  "price": "¥10M",
+  "note": "Brand with over 20 years' history; own e-commerce plus department-store pop-up sales; thin profit margins. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P44",
+  "ind": "Fitness services",
+  "region": "Tokyo",
+  "title": "Women-only skeletal-adjustment personal gym (2 stores)",
+  "rev": "¥50M–100M",
+  "profit": "Operating profit ¥5M–10M",
+  "price": "¥5M",
+  "note": "Reference price sharply reduced; debt, leases and staff-succession terms need verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P45",
+  "ind": "Medical & care",
+  "region": "Kochi",
+  "title": "Internal medicine / surgery / gastroenterology clinic (debt-free)",
+  "rev": "¥100M–200M",
+  "profit": "Adjusted medical profit above ¥40M",
+  "price": "¥150M",
+  "note": "Licensed regional medical base, debt-free operation; reference price within approx. 3.8x adjusted profit. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P46",
+  "ind": "Education & training",
+  "region": "Kyushu / Okinawa",
+  "title": "Highly profitable specialist school",
+  "rev": "¥50M–100M",
+  "profit": "Actual (normalized) operating margin 51.7% (seller-reported)",
+  "price": "¥100M",
+  "note": "High-margin education business; profit basis and sustainability need verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P47",
+  "ind": "Equipment works",
+  "region": "Ibaraki",
+  "title": "Equipment-works company with patented technology",
+  "rev": "¥100M–200M",
+  "profit": "Operating profit to be verified",
+  "price": "¥45M",
+  "note": "Patented technology and varied works experience; asking price low relative to annual revenue; operating profit and net assets need verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P48",
+  "ind": "Elderly care",
+  "region": "Hokkaido",
+  "title": "Care business strong in dementia care",
+  "rev": "¥300M–500M",
+  "profit": "Operating profit to be verified",
+  "price": "¥130M",
+  "note": "Base in a major city, occupancy above 90%, strength in dementia care; operating profit and net assets need verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P49",
+  "ind": "Food wholesale",
+  "region": "Ehime",
+  "title": "Citrus-specialist wholesaler and chef-favored supermarket",
+  "rev": "¥1B–2B",
+  "profit": "Operating profit to be verified",
+  "price": "¥150M",
+  "note": "Citrus-specialist wholesale supported by advanced storage technology, together with a supermarket serving a chef clientele; operating profit and net assets need verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P50",
+  "ind": "Wholesale",
+  "region": "Tokai",
+  "title": "Specialist trading company for bolts, nuts, etc.",
+  "rev": "¥300M–500M",
+  "profit": "Operating profit to be verified",
+  "price": "¥125M",
+  "note": "Specialist trading company with a transaction base among major manufacturers; operating profit and net assets need verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P51",
+  "ind": "Restaurant services",
+  "region": "Shizuoka",
+  "title": "Well-located tonkatsu specialty restaurants (2 stores)",
+  "rev": "¥100M–200M",
+  "profit": "Current-period annualized operating profit approx. ¥4.4M",
+  "price": "¥15M",
+  "note": "Loss-making in the prior period; current-period earnings improved sharply and turned profitable; sustainability of profits needs verification. Financials are seller-reported and unverified."
+ }
+]

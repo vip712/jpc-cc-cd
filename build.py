@@ -233,6 +233,33 @@ T = {
    budgets=["5,000萬日圓以下","5,000萬–1億日圓","1億–3億日圓","3億日圓以上","不限，看專案"],
    submit="提交登記",
    footer="扶桑投資併購平台 · 東京<br>本平台提供專案資訊對接與投資支援服務，不承諾投資收益。專案財務數據為賣方申報，決策前請以盡職調查結果為準。"),
+ "en": dict(lang="en", brand="Fusang Japan M&A Platform", other=("繁體中文","index.html"),
+   title="Fusang Japan M&A Platform | Japanese Businesses for Overseas Buyers",
+   kicker="JAPANESE BUSINESSES · OVERSEAS CAPITAL",
+   h1="Quality Japanese businesses,<br>open to overseas buyers",
+   lead="Based in Tokyo, Fusang connects overseas capital with operating, profitable Japanese companies seeking investment or successors. Acquisition, capital increase, business alliance, joint venture, or managed acquisition — structures are designed case by case.",
+   cta1="Register your interest", cta2="Browse listings",
+   modes_h="Flexible deal structures", modes_sub="No single preset model. See the business first, then design the structure.",
+   modes=[("Share acquisition","Acquire the company outright; run it yourself or delegate management, with resale possible at the right time."),
+          ("Capital increase","Invest through new shares and grow as a shareholder — suited to companies seeking expansion capital."),
+          ("Business alliance","Start with channels, sourcing, customers or technology; deepen into capital ties when ready."),
+          ("JV & managed acquisition","Form a joint venture, or have our Japan side negotiate, acquire and manage on your behalf.")],
+   proj_h="Featured listings", proj_sub="Anonymized summaries of businesses currently available. Financials are seller-reported; full details and company names are shared one-to-one after we confirm your interest. Listings older than 90 days are removed automatically.",
+   rev="Revenue", profit="Profit", price="Asking price", ask="Enquire about this listing",
+   proc_h="How it works",
+   steps=[("Register","Tell us your budget and preferences."),("Matching","We screen listings and send English materials one-to-one."),
+          ("Disclosure","Company name and details after interest is confirmed."),("Due diligence","Financial and risk review with an English summary."),
+          ("Closing","Lawyers and tax accountants complete the deal."),("Post-deal support","Management, channels and digitalization support.")],
+   faq_h="FAQ",
+   faq=[("Can foreign capital buy Japanese companies?","Yes, in principle without restriction. Certain security-sensitive sectors require prior notification, which we check during screening."),
+        ("What structures are available?","Share acquisition, capital increase, business alliance, joint venture, and managed acquisition/management — designed flexibly per deal."),
+        ("How are fees charged?","Confirmed in writing before engagement, based on structure and deal size. No hidden fees."),
+        ("Why are company names not shown?","Confidentiality protects business value in Japanese M&A. Names are disclosed one-to-one after interest is confirmed — the condition for sellers to offer good businesses.")],
+   form_h="Register your interest", form_p="Tell us your budget and preferences and we will send matching listings. Strictly confidential.",
+   f_name="Your name", f_contact="Contact (email or WhatsApp)", f_budget="Investment budget", f_pref="Preferred sectors & regions",
+   budgets=["Under ¥50M","¥50M–100M","¥100M–300M","Over ¥300M","Flexible — depends on the deal"],
+   submit="Submit",
+   footer="Fusang Japan M&A Platform · Tokyo<br>We provide deal matching and investment support; returns are not guaranteed. Financials are seller-reported — rely on due diligence before deciding."),
 }
 
 CSS = """
@@ -285,13 +312,13 @@ _TW = str.maketrans({"约":"約","亿":"億","万":"萬","营":"營","业":"業"
  "亏":"虧","损":"損","额":"額","现":"現","纯":"純","负":"負","债":"債","务":"務","员":"員","厂":"廠","场":"場","园":"園","医":"醫","疗":"療","护":"護","药":"藥","剂":"劑","卫":"衛","产":"產","业":"業","农":"農","渔":"漁","矿":"礦","钢":"鋼","铁":"鐵","铝":"鋁","铜":"銅","银":"銀","锌":"鋅","锡":"錫","铅":"鉛","铸":"鑄","锻":"鍛","焊":"焊","涂":"塗","装":"裝","饰":"飾","纺":"紡","织":"織","缝":"縫","纸":"紙","浆":"漿","胶":"膠","塑":"塑","玻":"玻","璃":"璃","窑":"窯","砖":"磚","瓦":"瓦","仓":"倉","储":"儲","运":"運","输":"輸","递":"遞","邮":"郵","电":"電","话":"話","网":"網","络":"絡","软":"軟","硬":"硬","盘":"盤","显":"顯","屏":"屏","键":"鍵","鼠":"鼠","标":"標","签":"籤","册":"冊","页":"頁","码":"碼","编":"編","辑":"輯","译":"譯","释":"釋","录":"錄","摄":"攝","影":"影","视":"視","频":"頻","声":"聲","乐":"樂","剧":"劇","戏":"戲","艺":"藝","术":"術","画":"畫","书":"書","诗":"詩","词":"詞","赋":"賦","颂":"頌","赞":"讚","礼":"禮","仪":"儀","庆":"慶","节":"節","假":"假","休":"休","闲":"閒","娱":"娛","欢":"歡","喜":"喜","忧":"憂","愁":"愁","恼":"惱","怒":"怒","惧":"懼","惊":"驚","讶":"訝","叹":"嘆","咏":"詠"})
 def tw(x): return x.translate(_TW).replace("日元", "日圓")
 
-FILTER_JS = "<script>\n(function(){\n  var DAY=86400000, now=Date.now();\n  var cards=[].slice.call(document.querySelectorAll('.proj'));\n  // 上架滿90天自動下架\n  cards.forEach(function(c){\n    var d=Date.parse(c.dataset.date+'T00:00:00+09:00');\n    if(!isNaN(d) && now-d>90*DAY){ c.remove(); }\n  });\n  cards=[].slice.call(document.querySelectorAll('.proj'));\n  var count=document.getElementById('pcount');\n  function show(cat){\n    var n=0;\n    cards.forEach(function(c){\n      var ok=(cat==='all'||c.dataset.cat===cat);\n      c.style.display=ok?'':'none'; if(ok)n++;\n    });\n    if(count)count.textContent='共 '+n+' 個專案';\n  }\n  document.querySelectorAll('.fbtn').forEach(function(b){\n    b.addEventListener('click',function(){\n      document.querySelectorAll('.fbtn').forEach(function(x){x.classList.remove('on')});\n      b.classList.add('on'); show(b.dataset.f);\n    });\n  });\n  show('all');\n})();\n</script>\n"
+FILTER_JS = "<script>\n(function(){\n  var DAY=86400000, now=Date.now();\n  var cards=[].slice.call(document.querySelectorAll('.proj'));\n  // 上架滿90天自動下架\n  cards.forEach(function(c){\n    var d=Date.parse(c.dataset.date+'T00:00:00+09:00');\n    if(!isNaN(d) && now-d>90*DAY){ c.remove(); }\n  });\n  cards=[].slice.call(document.querySelectorAll('.proj'));\n  var count=document.getElementById('pcount');\n  function show(cat){\n    var n=0;\n    cards.forEach(function(c){\n      var ok=(cat==='all'||c.dataset.cat===cat);\n      c.style.display=ok?'':'none'; if(ok)n++;\n    });\n    if(count)count.textContent=document.documentElement.lang==='en'?(n+' listings'):('共 '+n+' 個專案');\n  }\n  document.querySelectorAll('.fbtn').forEach(function(b){\n    b.addEventListener('click',function(){\n      document.querySelectorAll('.fbtn').forEach(function(x){x.classList.remove('on')});\n      b.classList.add('on'); show(b.dataset.f);\n    });\n  });\n  show('all');\n})();\n</script>\n"
 
 
 # 表單接通（Tony 2026-12-23 已驗證：POST /api/inquiry → email + Telegram 機器人）
 # 此腳本原由 VPS 側注入，現烘焙進生成器，更新網站不得移除/改名欄位順序
 # （name/contact/budget/preference 按表單 input 順序取）。dataset.jpcWired 防重複綁定。
-INQUIRY_JS = '<script>(function(){var f=document.querySelector("#inquiry form");if(!f||f.dataset.jpcWired)return;var os=f.getAttribute("onsubmit")||"";if(f.getAttribute("action")||os.indexOf("return false")===-1)return;f.dataset.jpcWired="1";f.addEventListener("submit",function(ev){ev.preventDefault();var inputs=f.querySelectorAll("input,select,textarea");var fd=new FormData();fd.append("name",inputs[0]?inputs[0].value:"");fd.append("contact",inputs[1]?inputs[1].value:"");fd.append("budget",inputs[2]?inputs[2].value:"");fd.append("preference",inputs[3]?inputs[3].value:"");var btn=f.querySelector("button[type=submit]");var msg=f.querySelector(".jpc-msg");if(!msg){msg=document.createElement("p");msg.className="jpc-msg";msg.style.marginTop="12px";f.appendChild(msg);}if(btn)btn.disabled=true;msg.textContent="提交中…";fetch("/api/inquiry",{method:"POST",body:fd}).then(function(r){return r.json();}).then(function(d){if(d.status==="success"){msg.textContent="登記已收到，我們會按您的預算與偏好聯絡您。";f.reset();}else{msg.textContent=d.message||"提交失敗，請稍後再試。";}}).catch(function(){msg.textContent="提交失敗，請稍後再試。";}).finally(function(){if(btn)btn.disabled=false;});});})();</script>'
+INQUIRY_JS = '<script>(function(){var f=document.querySelector("#inquiry form");if(!f||f.dataset.jpcWired)return;var os=f.getAttribute("onsubmit")||"";if(f.getAttribute("action")||os.indexOf("return false")===-1)return;f.dataset.jpcWired="1";f.addEventListener("submit",function(ev){ev.preventDefault();var inputs=f.querySelectorAll("input,select,textarea");var fd=new FormData();fd.append("name",inputs[0]?inputs[0].value:"");fd.append("contact",inputs[1]?inputs[1].value:"");fd.append("budget",inputs[2]?inputs[2].value:"");fd.append("preference",inputs[3]?inputs[3].value:"");var btn=f.querySelector("button[type=submit]");var msg=f.querySelector(".jpc-msg");if(!msg){msg=document.createElement("p");msg.className="jpc-msg";msg.style.marginTop="12px";f.appendChild(msg);}if(btn)btn.disabled=true;msg.textContent=document.documentElement.lang==="en"?"Submitting…":"提交中…";fetch("/api/inquiry",{method:"POST",body:fd}).then(function(r){return r.json();}).then(function(d){if(d.status==="success"){msg.textContent=document.documentElement.lang==="en"?"Received. We will contact you based on your budget and preferences.":"登記已收到，我們會按您的預算與偏好聯絡您。";f.reset();}else{msg.textContent=d.message||(document.documentElement.lang==="en"?"Submission failed. Please try again later.":"提交失敗，請稍後再試。");}}).catch(function(){msg.textContent=document.documentElement.lang==="en"?"Submission failed. Please try again later.":"提交失敗，請稍後再試。";}).finally(function(){if(btn)btn.disabled=false;});});})();</script>'
 
 # 點「諮詢此專案」時把專案編號寫進偏好欄首行，表單欄位順序與 INQUIRY_JS 不動，
 # 後端收到的 preference 自帶專案標記，詢價才知道問的是哪一件。
@@ -301,7 +328,7 @@ PREFILL_JS = """<script>
   if(!ta)return;
   document.querySelectorAll("[data-ask]").forEach(function(a){
     a.addEventListener("click",function(){
-      var line="諮詢專案："+a.dataset.ask;
+      var line=(document.documentElement.lang==="en"?"Enquiry: ":"諮詢專案：")+a.dataset.ask;
       var v=ta.value.replace(/^諮詢專案：.*\\n?/,"");
       ta.value=line+(v?"\\n"+v:"\\n");
     });
@@ -316,10 +343,38 @@ GROUPS = {"建設服務":"建設・不動產","建設諮詢":"建設・不動產
  "物流運輸":"物流・運輸","物流倉儲":"物流・運輸","汽車租賃":"物流・運輸",
  "醫療健康":"醫療・福祉・食品","食品製造":"醫療・福祉・食品","介護服務":"醫療・福祉・食品","福祉服務":"醫療・福祉・食品","健康機器製造":"醫療・福祉・食品","醫療介護":"醫療・福祉・食品","食品批發":"醫療・福祉・食品","零售":"零售・批發","批發":"零售・批發","電商零售":"零售・批發","土木工事":"建設・不動產","住宿":"住宿・服務","IT服務":"IT・內容","製造業":"製造業","汽車服務":"物流・運輸","解體工事":"建設・不動產","調劑藥局":"醫療・福祉・食品","健身服務":"住宿・服務","設備工事":"建設・不動產","餐飲服務":"醫療・福祉・食品"}
 def grp(p,i): return GROUPS.get(p["ind"][i], p["ind"][i])
+GROUPS_EN = {"Construction services":"Construction & Real Estate","Construction consulting":"Construction & Real Estate","Real estate services":"Construction & Real Estate","Inspection & testing":"Construction & Real Estate","Residential construction":"Construction & Real Estate","Civil engineering":"Construction & Real Estate","Demolition works":"Construction & Real Estate","Facility works":"Construction & Real Estate",
+ "HR services":"HR & Education","Education & training":"HR & Education",
+ "Game development":"IT & Content","Content production":"IT & Content","IT services":"IT & Content",
+ "Logistics & transport":"Logistics & Transport","Logistics & warehousing":"Logistics & Transport","Car rental":"Logistics & Transport","Auto services":"Logistics & Transport",
+ "Medical & healthcare":"Medical, Welfare & Food","Food manufacturing":"Medical, Welfare & Food","Care services":"Medical, Welfare & Food","Welfare services":"Medical, Welfare & Food","Health equipment manufacturing":"Medical, Welfare & Food","Medical care":"Medical, Welfare & Food","Food wholesale":"Medical, Welfare & Food","Dispensing pharmacy":"Medical, Welfare & Food","Restaurant services":"Medical, Welfare & Food",
+ "Retail":"Retail & Wholesale","Wholesale":"Retail & Wholesale","E-commerce retail":"Retail & Wholesale",
+ "Hospitality":"Hospitality & Services","Fitness services":"Hospitality & Services","Manufacturing":"Manufacturing"}
+def grp_en(ind): return GROUPS_EN.get(ind, ind)
+import os as _os
+EN_PROJECTS = {}
+_en_path = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "projects_en.json")
+if _os.path.exists(_en_path):
+    EN_PROJECTS = {x["id"]: x for x in json.load(open(_en_path, encoding="utf-8"))}
 
 def render(code):
     t = T[code]; i = 0 if code == "zh" else 1
     cards = ""
+    if code == "en":
+        for p in PROJECTS:
+            e = EN_PROJECTS.get(p["id"])
+            if not e: continue
+            cards += f"""<div class="card proj" data-cat="{grp_en(e['ind'])}" data-date="{p['listed']}"><div><span class="tag">{e['ind']}</span><span class="tag">{e['region']}</span></div>
+<h3>{e['title']}</h3><p>{e['note']}</p>
+<div class="meta">{t['rev']} <b>{e['rev']}</b><br>{t['profit']} <b>{e['profit']}</b><br>{t['price']} <b>{e['price']}</b></div>
+<div class="ask"><a href="#inquiry" data-ask="{html.escape(p['id'] + ' | ' + e['title'] + ' (' + e['region'] + ')', quote=True)}">{t['ask']} →</a></div></div>"""
+        cats = []
+        for p in PROJECTS:
+            e = EN_PROJECTS.get(p["id"])
+            if e and grp_en(e["ind"]) not in cats: cats.append(grp_en(e["ind"]))
+        filterbar = '<div class="filters"><button class="fbtn on" data-f="all">All</button>' + "".join(
+            f'<button class="fbtn" data-f="{c}">{c}</button>' for c in cats) + '<span id="pcount" style="color:var(--muted);font-size:14px;margin-left:10px"></span></div>'
+        return _page(code, t, cards, filterbar)
     for p in PROJECTS:
         cards += f"""<div class="card proj" data-cat="{grp(p,i)}" data-date="{p['listed']}"><div><span class="tag">{p['ind'][i]}</span><span class="tag">{p['region'][i]}</span></div>
 <h3>{p['title'][i]}</h3><p>{p['note'][i]}</p>
@@ -332,19 +387,25 @@ def render(code):
         if g not in cats: cats.append(g)
     filterbar = '<div class="filters"><button class="fbtn on" data-f="all">全部</button>' + "".join(
         f'<button class="fbtn" data-f="{c}">{c}</button>' for c in cats) + '<span id="pcount" style="color:var(--muted);font-size:14px;margin-left:10px"></span></div>'
+    return _page(code, t, cards, filterbar)
+
+def _page(code, t, cards, filterbar):
     modes = "".join(f'<div class="card"><h3>{m[0]}</h3><p>{m[1]}</p></div>' for m in t["modes"])
     steps = "".join(f'<div class="step"><b>STEP {n+1}</b><h3>{s[0]}</h3><p>{s[1]}</p></div>' for n, s in enumerate(t["steps"]))
     faq = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in t["faq"])
     budgets = "".join(f"<option>{b}</option>" for b in t["budgets"])
-    brand_html = t["brand"].replace("投资并购", "<span>投资并购</span>").replace("投資併購", "<span>投資併購</span>")
+    brand_html = t["brand"].replace("投资并购", "<span>投资并购</span>").replace("投資併購", "<span>投資併購</span>").replace("Japan M&A", "<span>Japan M&A</span>")
+    home = "en.html" if code == "en" else "index.html"
+    home_label = "Home" if code == "en" else "首頁"
+    lang_link = '<a href="index.html">繁體中文</a>' if code == "en" else '<a href="en.html">English</a>'
     return f"""<!DOCTYPE html>
 <html lang="{t['lang']}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{t['title']}</title>
 <meta name="description" content="{t['lead'][:110]}">
 <style>{CSS}</style></head><body>
-<header><div class="wrap nav"><a class="logo" href="index.html" style="text-decoration:none;color:var(--ink)">{brand_html}</a>
-<nav><a href="index.html">首頁</a><a href="#modes">{t['modes_h']}</a><a href="#projects">{t['proj_h']}</a><a href="#process">{t['proc_h']}</a><a href="#faq">{t['faq_h']}</a><a class="cta" href="#inquiry">{t['cta1']}</a></nav></div></header>
+<header><div class="wrap nav"><a class="logo" href="{home}" style="text-decoration:none;color:var(--ink)">{brand_html}</a>
+<nav><a href="{home}">{home_label}</a><a href="#modes">{t['modes_h']}</a><a href="#projects">{t['proj_h']}</a><a href="#process">{t['proc_h']}</a><a href="#faq">{t['faq_h']}</a>{lang_link}<a class="cta" href="#inquiry">{t['cta1']}</a></nav></div></header>
 <div class="hero"><div class="wrap"><div class="kicker">{t['kicker']}</div>
 <h1>{t['h1']}</h1><p>{t['lead']}</p>
 <div class="btns"><a class="btn primary" href="#inquiry">{t['cta1']}</a><a class="btn ghost" href="#projects">{t['cta2']}</a></div>
@@ -362,15 +423,16 @@ def render(code):
 <label>{t['f_budget']}</label><select>{budgets}</select>
 <label>{t['f_pref']}</label><textarea rows="3"></textarea>
 <button type="submit">{t['submit']}</button></form></div></div></section>
-<footer><div class="wrap"><p style="margin-bottom:14px"><a href="index.html">首頁</a> · <a href="#modes">{t['modes_h']}</a> · <a href="#projects">{t['proj_h']}</a> · <a href="#process">{t['proc_h']}</a> · <a href="#faq">{t['faq_h']}</a> · <a href="#inquiry">{t['cta1']}</a></p>{t['footer']}</div></footer>
+<footer><div class="wrap"><p style="margin-bottom:14px"><a href="{home}">{home_label}</a> · <a href="#modes">{t['modes_h']}</a> · <a href="#projects">{t['proj_h']}</a> · <a href="#process">{t['proc_h']}</a> · <a href="#faq">{t['faq_h']}</a> · <a href="#inquiry">{t['cta1']}</a></p>{t['footer']}</div></footer>
 {FILTER_JS}{PREFILL_JS}{INQUIRY_JS}
 </body></html>"""
 
 if __name__ == "__main__":
     # Tony 2026-12-23: 網站全用繁體中文，不要簡體。index.html 即繁體版。
     open("index.html", "w", encoding="utf-8").write(render("tw"))
+    open("en.html", "w", encoding="utf-8").write(render("en"))
     open("tw.html", "w", encoding="utf-8").write(
         '<!DOCTYPE html><html lang="zh-TW"><head><meta charset="utf-8">'
         '<meta http-equiv="refresh" content="0;url=index.html">'
         '<title>扶桑投資併購平台</title></head><body></body></html>')
-    print("built index.html + tw.html,", len(PROJECTS), "projects")
+    print("built index.html + en.html + tw.html,", len(PROJECTS), "projects")
