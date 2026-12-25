@@ -398,11 +398,22 @@ def _page(code, t, cards, filterbar):
     home = "en.html" if code == "en" else "index.html"
     home_label = "Home" if code == "en" else "首頁"
     lang_link = '<a href="index.html">繁體中文</a>' if code == "en" else '<a href="en.html">English</a>'
+    canon = "https://jpc.cc.cd/en.html" if code == "en" else "https://jpc.cc.cd/"
     return f"""<!DOCTYPE html>
 <html lang="{t['lang']}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{t['title']}</title>
 <meta name="description" content="{t['lead'][:110]}">
+<link rel="canonical" href="{canon}">
+<link rel="alternate" hreflang="zh-TW" href="https://jpc.cc.cd/">
+<link rel="alternate" hreflang="en" href="https://jpc.cc.cd/en.html">
+<link rel="alternate" hreflang="x-default" href="https://jpc.cc.cd/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{t['brand']}">
+<meta property="og:title" content="{t['title']}">
+<meta property="og:description" content="{t['lead'][:110]}">
+<meta property="og:url" content="{canon}">
+<meta name="twitter:card" content="summary">
 <style>{CSS}</style></head><body>
 <header><div class="wrap nav"><a class="logo" href="{home}" style="text-decoration:none;color:var(--ink)">{brand_html}</a>
 <nav><a href="{home}">{home_label}</a><a href="#modes">{t['modes_h']}</a><a href="#projects">{t['proj_h']}</a><a href="#process">{t['proc_h']}</a><a href="#faq">{t['faq_h']}</a>{lang_link}<a class="cta" href="#inquiry">{t['cta1']}</a></nav></div></header>
@@ -435,4 +446,17 @@ if __name__ == "__main__":
         '<!DOCTYPE html><html lang="zh-TW"><head><meta charset="utf-8">'
         '<meta http-equiv="refresh" content="0;url=index.html">'
         '<title>扶桑投資併購平台</title></head><body></body></html>')
-    print("built index.html + en.html + tw.html,", len(PROJECTS), "projects")
+    open("sitemap.xml", "w", encoding="utf-8").write(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+        '  <url><loc>https://jpc.cc.cd/</loc><changefreq>daily</changefreq><priority>1.0</priority>'
+        '<xhtml:link rel="alternate" hreflang="zh-TW" href="https://jpc.cc.cd/"/>'
+        '<xhtml:link rel="alternate" hreflang="en" href="https://jpc.cc.cd/en.html"/></url>\n'
+        '  <url><loc>https://jpc.cc.cd/en.html</loc><changefreq>daily</changefreq><priority>0.9</priority>'
+        '<xhtml:link rel="alternate" hreflang="zh-TW" href="https://jpc.cc.cd/"/>'
+        '<xhtml:link rel="alternate" hreflang="en" href="https://jpc.cc.cd/en.html"/></url>\n'
+        '</urlset>\n')
+    open("robots.txt", "w", encoding="utf-8").write(
+        "User-agent: *\nAllow: /\nSitemap: https://jpc.cc.cd/sitemap.xml\n")
+    print("built index.html + en.html + tw.html + sitemap.xml + robots.txt,", len(PROJECTS), "projects")
