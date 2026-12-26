@@ -278,11 +278,11 @@ T = {
    budgets=["1,000萬日圓以下","1,000萬–3,000萬日圓","3,000萬–5,000萬日圓","5,000萬–1億日圓","1億–3億日圓","3億日圓以上","不限，看專案"],
    submit="提交登記",
    footer="扶桑投資併購平台 · 東京<br>本平台提供專案資訊對接與投資支援服務，不承諾投資收益。專案財務數據為賣方申報，決策前請以盡職調查結果為準。"),
- "en": dict(lang="en", brand="Fusang Japan M&A Platform", other=("繁體中文","index.html"),
-   title="Fusang Japan M&A Platform | Japanese Businesses for Overseas Buyers",
+ "en": dict(lang="en", brand="Fusou Japan M&A Platform", other=("繁體中文","index.html"),
+   title="Fusou Japan M&A Platform | Japanese Businesses for Overseas Buyers",
    kicker="JAPANESE BUSINESSES · OVERSEAS CAPITAL",
    h1="Quality Japanese businesses,<br>open to overseas buyers",
-   lead="Based in Tokyo, Fusang connects overseas capital with operating, profitable Japanese companies seeking investment or successors. Acquisition, capital increase, business alliance, joint venture, or managed acquisition — structures are designed case by case.",
+   lead="Based in Tokyo, Fusou connects overseas capital with operating, profitable Japanese companies seeking investment or successors. Acquisition, capital increase, business alliance, joint venture, or managed acquisition — structures are designed case by case.",
    cta1="Register your interest", cta2="Browse listings",
    modes_h="Flexible deal structures", modes_sub="No single preset model. See the business first, then design the structure.",
    modes=[("Share acquisition","Acquire the company outright; run it yourself or delegate management, with resale possible at the right time."),
@@ -304,7 +304,7 @@ T = {
    f_name="Your name", f_contact="Contact (email or WhatsApp)", f_budget="Investment budget", f_pref="Preferred sectors & regions",
    budgets=["Under ¥10M","¥10M–30M","¥30M–50M","¥50M–100M","¥100M–300M","Over ¥300M","Flexible — depends on the deal"],
    submit="Submit",
-   footer="Fusang Japan M&A Platform · Tokyo<br>We provide deal matching and investment support; returns are not guaranteed. Financials are seller-reported — rely on due diligence before deciding."),
+   footer="Fusou Japan M&A Platform · Tokyo<br>We provide deal matching and investment support; returns are not guaranteed. Financials are seller-reported — rely on due diligence before deciding."),
 }
 
 CSS = """
