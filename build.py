@@ -219,7 +219,11 @@ PROJECTS = [
  dict(listed="2026-12-26", id="P63", ind=("食品批发","食品批發"), region=("东京","東京"),
       title=("1人运营·利益约1亿的业务用精米批发事业","1人運營・利益約1億的業務用精米批發事業"), rev="5亿日元超（前期4亿日元超）", profit="利益约1亿日元（事业主报酬扣除前）",
       price="竞标制（LOI提示后决定，参考价未公开）", note=("向配食、外食连锁等法人客户批发业务用精米，精米、保管、配送、受注全部外包，无自有设备与员工，1人可远程运营，固定费年500万日元以下、无借入金；与含上市公司在内的法人客户月次持续交易，新增外食连锁交易开始中。个人事业，数值基于管理台账与银行明细，客户与采购关系承继需核实。财务为卖方申报，未验证。",
-                               "向配食、外食連鎖等法人客戶批發業務用精米，精米、保管、配送、受注全部外包，無自有設備與員工，1人可遠程運營，固定費年500萬日圓以下、無借入金；與含上市公司在內的法人客戶月次持續交易，新增外食連鎖交易開始中。個人事業，數值基於管理台帳與銀行明細，客戶與採購關係承繼需核實。財務為賣方申報，未驗證。"))
+                               "向配食、外食連鎖等法人客戶批發業務用精米，精米、保管、配送、受注全部外包，無自有設備與員工，1人可遠程運營，固定費年500萬日圓以下、無借入金；與含上市公司在內的法人客戶月次持續交易，新增外食連鎖交易開始中。個人事業，數值基於管理台帳與銀行明細，客戶與採購關係承繼需核實。財務為賣方申報，未驗證。")),
+ dict(listed="2026-12-26", id="P64", ind=("美容服务","美容服務"), region=("九州・冲绳","九州・沖繩"),
+      title=("全国展开的美容机器租赁＋自营美容沙龙","全國展開的美容機器租賃＋自營美容沙龍"), rev="約7.9億日圓", profit="營業利益約9,000萬日圓（EBITDA約1億日圓）",
+      price="約2億日圓", note=("以美容机器租赁为核心、国内全域展开，并自营多家美容沙龙，员工10–15名，纯资产约2亿日元（账面）；后继无人，条件为连带保证解除、全员继续雇用及待遇维持。财务为卖方申报，未验证。",
+                               "以美容機器租賃為核心、國內全域展開，並自營多家美容沙龍，員工10–15名，純資產約2億日圓（帳面）；後繼無人，條件為連帶保證解除、全員繼續雇用及待遇維持。財務為賣方申報，未驗證。"))
 
 ]
 
@@ -386,7 +390,7 @@ GROUPS = {"建設服務":"建設・不動產","建設諮詢":"建設・不動產
  "人材服務":"人材・教育","教育培訓":"人材・教育",
  "遊戲開發":"IT・內容","內容製作":"IT・內容",
  "物流運輸":"物流・運輸","物流倉儲":"物流・運輸","汽車租賃":"物流・運輸",
- "醫療健康":"醫療・福祉・食品","食品製造":"醫療・福祉・食品","介護服務":"醫療・福祉・食品","福祉服務":"醫療・福祉・食品","健康機器製造":"醫療・福祉・食品","醫療介護":"醫療・福祉・食品","食品批發":"醫療・福祉・食品","零售":"零售・批發","批發":"零售・批發","電商零售":"零售・批發","土木工事":"建設・不動產","住宿":"住宿・服務","IT服務":"IT・內容","製造業":"製造業","汽車服務":"物流・運輸","解體工事":"建設・不動產","調劑藥局":"醫療・福祉・食品","健身服務":"住宿・服務","設備工事":"建設・不動產","餐飲服務":"醫療・福祉・食品"}
+ "醫療健康":"醫療・福祉・食品","食品製造":"醫療・福祉・食品","介護服務":"醫療・福祉・食品","福祉服務":"醫療・福祉・食品","健康機器製造":"醫療・福祉・食品","醫療介護":"醫療・福祉・食品","食品批發":"醫療・福祉・食品","零售":"零售・批發","批發":"零售・批發","電商零售":"零售・批發","土木工事":"建設・不動產","住宿":"住宿・服務","IT服務":"IT・內容","製造業":"製造業","汽車服務":"物流・運輸","解體工事":"建設・不動產","調劑藥局":"醫療・福祉・食品","健身服務":"住宿・服務","設備工事":"建設・不動產","餐飲服務":"醫療・福祉・食品","美容服務":"住宿・服務"}
 def grp(p,i): return GROUPS.get(p["ind"][i], p["ind"][i])
 GROUPS_EN = {"Construction services":"Construction & Real Estate","Construction consulting":"Construction & Real Estate","Real estate services":"Construction & Real Estate","Inspection & testing":"Construction & Real Estate","Residential construction":"Construction & Real Estate","Civil engineering":"Construction & Real Estate","Demolition works":"Construction & Real Estate","Facility works":"Construction & Real Estate",
  "HR services":"HR & Education","Education & training":"HR & Education",
@@ -394,7 +398,7 @@ GROUPS_EN = {"Construction services":"Construction & Real Estate","Construction 
  "Logistics & transport":"Logistics & Transport","Logistics & warehousing":"Logistics & Transport","Car rental":"Logistics & Transport","Auto services":"Logistics & Transport",
  "Medical & healthcare":"Medical, Welfare & Food","Food manufacturing":"Medical, Welfare & Food","Care services":"Medical, Welfare & Food","Welfare services":"Medical, Welfare & Food","Health equipment manufacturing":"Medical, Welfare & Food","Medical care":"Medical, Welfare & Food","Food wholesale":"Medical, Welfare & Food","Dispensing pharmacy":"Medical, Welfare & Food","Restaurant services":"Medical, Welfare & Food",
  "Retail":"Retail & Wholesale","Wholesale":"Retail & Wholesale","E-commerce retail":"Retail & Wholesale",
- "Hospitality":"Hospitality & Services","Fitness services":"Hospitality & Services","Manufacturing":"Manufacturing"}
+ "Hospitality":"Hospitality & Services","Fitness services":"Hospitality & Services","Manufacturing":"Manufacturing","Beauty services":"Hospitality & Services"}
 def grp_en(ind): return GROUPS_EN.get(ind, ind)
 import os as _os
 EN_PROJECTS = {}
