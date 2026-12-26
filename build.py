@@ -254,7 +254,7 @@ T = {
    f_name="称呼", f_contact="联系方式（邮箱或微信）", f_budget="投资预算", f_pref="偏好行业与地区",
    budgets=["1,000万日元以下","1,000万–3,000万日元","3,000万–5,000万日元","5,000万–1亿日元","1亿–3亿日元","3亿日元以上","不限，看项目"],
    submit="提交登记",
-   footer="扶桑投资并购平台 · 东京<br>本平台提供项目信息对接与投资支援服务，不承诺投资收益。项目财务数据为卖方申报，决策前请以尽职调查结果为准。"),
+   footer="扶桑投资并购平台 · 东京 · 运营：<a href=\"https://ysgi.co.jp/\">吉源株式会社</a><br>本平台提供项目信息对接与投资支援服务，不承诺投资收益。项目财务数据为卖方申报，决策前请以尽职调查结果为准。"),
  "tw": dict(lang="zh-TW", brand="扶桑投資併購平台", other=("简体版","index.html"),
    title="扶桑投資併購平台｜日本投資標的與企業專案",
    kicker="日本企業專案 · 海外資本對接",
@@ -281,7 +281,7 @@ T = {
    f_name="稱呼", f_contact="聯絡方式（電郵或微信）", f_budget="投資預算", f_pref="偏好行業與地區",
    budgets=["1,000萬日圓以下","1,000萬–3,000萬日圓","3,000萬–5,000萬日圓","5,000萬–1億日圓","1億–3億日圓","3億日圓以上","不限，看專案"],
    submit="提交登記",
-   footer="扶桑投資併購平台 · 東京<br>本平台提供專案資訊對接與投資支援服務，不承諾投資收益。專案財務數據為賣方申報，決策前請以盡職調查結果為準。"),
+   footer="扶桑投資併購平台 · 東京 · 營運：<a href=\"https://ysgi.co.jp/\">吉源株式会社</a><br>本平台提供專案資訊對接與投資支援服務，不承諾投資收益。專案財務數據為賣方申報，決策前請以盡職調查結果為準。"),
  "en": dict(lang="en", brand="Fusou Japan M&A Platform", other=("繁體中文","index.html"),
    title="Fusou Japan M&A Platform | Japanese Businesses for Overseas Buyers",
    kicker="JAPANESE BUSINESSES · OVERSEAS CAPITAL",
@@ -308,7 +308,7 @@ T = {
    f_name="Your name", f_contact="Contact (email or WhatsApp)", f_budget="Investment budget", f_pref="Preferred sectors & regions",
    budgets=["Under ¥10M","¥10M–30M","¥30M–50M","¥50M–100M","¥100M–300M","Over ¥300M","Flexible — depends on the deal"],
    submit="Submit",
-   footer="Fusou Japan M&A Platform · Tokyo<br>We provide deal matching and investment support; returns are not guaranteed. Financials are seller-reported — rely on due diligence before deciding."),
+   footer="Fusou Japan M&A Platform · Tokyo · Operated by <a href=\"https://ysgi.co.jp/\">Yoshigen Co., Ltd.</a><br>We provide deal matching and investment support; returns are not guaranteed. Financials are seller-reported — rely on due diligence before deciding."),
 }
 
 CSS = """
