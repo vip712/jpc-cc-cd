@@ -518,5 +518,25 @@
   "profit": "Operating profit ¥5M–10M",
   "price": "¥25M",
   "note": "Specialist in precision-machinery transport with a listed manufacturer as key client; owns an approx. 1,000-tsubo business site; about 30 employees. Succession-driven sale; profit margin and net assets need verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P53",
+  "ind": "Dispensing pharmacy",
+  "region": "Fukuoka",
+  "title": "Dispensing pharmacy (1 store) transferable at fixed-asset book value",
+  "rev": "¥50M–100M",
+  "profit": "Operating profit ¥5M–10M",
+  "price": "¥25M",
+  "note": "Single store in the Kitakyushu area; prescription concentration about 70% with multiple prescription sources; consideration is fixed-asset book value only. Staff are not transferred, so pharmacist staffing and net assets need verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P54",
+  "ind": "Medical & healthcare",
+  "region": "Tokyo",
+  "title": "Gastroenterology clinic in Setagaya (medical corporation, equity held)",
+  "rev": "Approx. ¥63.7M",
+  "profit": "Profit before director compensation approx. ¥20.8M",
+  "price": "¥66.5M",
+  "note": "Succession-driven sale; price includes approx. ¥42M of current assets, plus a brokerage fee. Endoscopy room and a sound catchment area. Director compensation and net assets need verification. Financials are seller-reported and unverified."
  }
 ]
