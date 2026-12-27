@@ -668,5 +668,135 @@
   "profit": "Not disclosed (to verify)",
   "price": "¥30M",
   "note": "Pickles and prepared-foods maker in the Tokai/Koshinetsu area with many major-company trading partners; asking price is low relative to revenue. Operating profit, net assets and borrowings are not disclosed and need verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P68",
+  "ind": "Civil engineering",
+  "region": "Tokai",
+  "title": "Scaffolding and civil-engineering works, EBITDA over ¥50M",
+  "rev": "¥300M-500M",
+  "profit": "Operating profit ¥20M-50M",
+  "price": "¥250M",
+  "note": "Heavy temporary works and civil foundation construction; EBITDA over ¥50M, price within about 5x EBITDA. Net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P69",
+  "ind": "Dispensing pharmacy",
+  "region": "Shizuoka",
+  "title": "20-year dispensing pharmacy in front of a popular clinic",
+  "rev": "¥50M-100M",
+  "profit": "Operating profit ¥10M-20M",
+  "price": "¥30M",
+  "note": "Operating for about 20 years in front of a popular multi-doctor clinic, technical fees ¥2.4M/month; price about 1.5-3x operating profit. Net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P70",
+  "ind": "Food wholesale",
+  "region": "Tokai",
+  "title": "Long-established rice wholesaler in Chubu/Tokai",
+  "rev": "¥200M-300M",
+  "profit": "Operating profit ¥5M-10M",
+  "price": "¥5M",
+  "note": "Long-established rice wholesale business in the Chubu/Tokai area; asking price of only ¥5M is unusually low versus profit, so borrowings and net assets need close verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P71",
+  "ind": "Restaurant services",
+  "region": "Tokyo",
+  "title": "Six Korean restaurants plus central kitchen in central Tokyo",
+  "rev": "¥500M-1B",
+  "profit": "Operating profit ¥100M-200M",
+  "price": "¥300M",
+  "note": "Six stores within Tokyo's 23 wards plus a central kitchen; transfer scope negotiable. Price about 1.5-3x operating profit. Net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P72",
+  "ind": "E-commerce retail",
+  "region": "Saitama",
+  "title": "25-year high-margin souvenir e-commerce",
+  "rev": "¥50M-100M",
+  "profit": "Operating profit ¥5M-10M",
+  "price": "¥12M",
+  "note": "Souvenir e-commerce with sales over ¥60M and about 500 visits a day, high gross margin; price about 1.2-2.4x operating profit. Net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P73",
+  "ind": "Facility works",
+  "region": "Tokai",
+  "title": "Commercial air-conditioning cleaning, repair and works, EBITDA over ¥60M",
+  "rev": "¥500M-1B",
+  "profit": "Operating profit ¥50M-100M",
+  "price": "¥330M",
+  "note": "Integrated cleaning, repair and installation for commercial air-conditioning; adjusted EBITDA over ¥60M, price about 3.3-6.6x operating profit. Net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P74",
+  "ind": "E-commerce retail",
+  "region": "Osaka",
+  "title": "Cross-border apparel e-commerce, 200k+ SNS followers",
+  "rev": "¥200M-300M",
+  "profit": "Operating profit ¥10M-20M",
+  "price": "¥35M",
+  "note": "Cross-border apparel e-commerce with over 200,000 SNS followers and about 30 minutes of owner time per month (headline sales ¥170M); price about 1.8-3.5x operating profit. Net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P75",
+  "ind": "Wholesale",
+  "region": "Kyoto",
+  "title": "Import wholesaler with exclusive overseas maker agency",
+  "rev": "¥100M-200M",
+  "profit": "Operating profit ¥20M-50M",
+  "price": "¥94M",
+  "note": "Import wholesale of hobby/luxury goods holding an exclusive agency from an overseas maker; price about 1.9-4.7x operating profit. Net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P76",
+  "ind": "Logistics & transport",
+  "region": "Tokai",
+  "title": "Debt-free general trucking, adjusted profit approx. ¥17.3M",
+  "rev": "¥500M-1B",
+  "profit": "Operating profit ¥3M-5M (adjusted approx. ¥17.3M)",
+  "price": "¥20M",
+  "note": "General trucking in the Tokai area with no borrowings; adjusted profit approx. ¥17.3M, price about 1.2x adjusted profit. Basis of adjustment and net assets need verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P77",
+  "ind": "Dispensing pharmacy",
+  "region": "Yamagata",
+  "title": "Community dispensing pharmacies, multiple stores",
+  "rev": "¥100M-200M",
+  "profit": "Operating profit ¥10M-20M",
+  "price": "¥45M",
+  "note": "Community-based insurance dispensing pharmacies with multiple stores in Yamagata; price about 2.3-4.5x operating profit. Net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P78",
+  "ind": "Dispensing pharmacy",
+  "region": "Hyogo",
+  "title": "Well-located, stable dispensing pharmacy",
+  "rev": "¥100M-200M",
+  "profit": "Operating profit ¥5M-10M",
+  "price": "¥28M",
+  "note": "Well-located dispensing pharmacy with stable operations and room to grow; price about 2.8-5.6x operating profit. Net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P79",
+  "ind": "Dispensing pharmacy",
+  "region": "Hiroshima",
+  "title": "High technical-fee dispensing pharmacy, some staff transferable",
+  "rev": "¥100M-200M",
+  "profit": "Operating profit ¥3M-5M",
+  "price": "¥15M",
+  "note": "Dispensing pharmacy in northern Hiroshima with high technical fees; some staff can transfer. Price about 3-5x operating profit; thin margin, net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P80",
+  "ind": "Restaurant services",
+  "region": "Tokyo",
+  "title": "High-profit experiential pet cafes, multiple stores nationwide",
+  "rev": "¥300M-500M",
+  "profit": "Operating profit ¥100M-200M",
+  "price": "¥700M",
+  "note": "Share transfer of an experiential pet-cafe operator with multiple stores nationwide; price about 3.5-7x operating profit. Net assets not disclosed. Financials are seller-reported and unverified."
  }
 ]
