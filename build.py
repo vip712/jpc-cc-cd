@@ -223,7 +223,19 @@ PROJECTS = [
  dict(listed="2026-12-26", id="P64", ind=("美容服务","美容服務"), region=("九州・冲绳","九州・沖繩"),
       title=("全国展开的美容机器租赁＋自营美容沙龙","全國展開的美容機器租賃＋自營美容沙龍"), rev="約7.9億日圓", profit="營業利益約9,000萬日圓（EBITDA約1億日圓）",
       price="約2億日圓", note=("以美容机器租赁为核心、国内全域展开，并自营多家美容沙龙，员工10–15名，纯资产约2亿日元（账面）；后继无人，条件为连带保证解除、全员继续雇用及待遇维持。财务为卖方申报，未验证。",
-                               "以美容機器租賃為核心、國內全域展開，並自營多家美容沙龍，員工10–15名，純資產約2億日圓（帳面）；後繼無人，條件為連帶保證解除、全員繼續雇用及待遇維持。財務為賣方申報，未驗證。"))
+                               "以美容機器租賃為核心、國內全域展開，並自營多家美容沙龍，員工10–15名，純資產約2億日圓（帳面）；後繼無人，條件為連帶保證解除、全員繼續雇用及待遇維持。財務為賣方申報，未驗證。")),
+ dict(listed="2026-12-27", id="P65", ind=("物流运输","物流運輸"), region=("新潟","新潟"),
+      title=("业绩扩大中的一般货运＋驾驶代行公司","業績擴大中的一般貨運＋駕駛代行公司"), rev="2億–3億日圓", profit="未公開（需核實）",
+      price="1.1億日圓", note=("一般货物汽车运送业与汽车驾驶代行业并营，业绩扩大中；营业利益与纯资产未公开，需核实后判断倍数。财务为卖方申报，未验证。",
+                               "一般貨物汽車運送業與汽車駕駛代行業並營，業績擴大中；營業利益與純資產未公開，需核實後判斷倍數。財務為賣方申報，未驗證。")),
+ dict(listed="2026-12-27", id="P66", ind=("租赁服务","租賃服務"), region=("关东","關東"),
+      title=("3期增收的自行车相关租赁·设置维护事业","3期增收的自行車相關租賃・設置維護事業"), rev="2億–3億日圓", profit="未公開（需核實）",
+      price="2億日圓", note=("自行车相关租赁与设置保守维护，连续3期增收、今期亦预计增收，纯资产1.5亿日元超；营业利益未公开，需核实。财务为卖方申报，未验证。",
+                               "自行車相關租賃與設置保守維護，連續3期增收、今期亦預計增收，純資產1.5億日圓超；營業利益未公開，需核實。財務為賣方申報，未驗證。")),
+ dict(listed="2026-12-27", id="P67", ind=("食品制造","食品製造"), region=("东海·甲信越","東海・甲信越"),
+      title=("与大手交易多数的漬物メーカー","與大手交易多數的漬物メーカー"), rev="2億–3億日圓", profit="未公開（需核實）",
+      price="3,000萬日圓", note=("东海·甲信越地方的漬物·惣菜制造，与大手交易多数，要价相对年收低；营业利益、纯资产与借入未公开，需核实低价原因。财务为卖方申报，未验证。",
+                               "東海・甲信越地方的漬物・惣菜製造，與大手交易多數，要價相對年收低；營業利益、純資產與借入未公開，需核實低價原因。財務為賣方申報，未驗證。"))
 
 ]
 
@@ -390,7 +402,7 @@ GROUPS = {"建設服務":"建設・不動產","建設諮詢":"建設・不動產
  "人材服務":"人材・教育","教育培訓":"人材・教育",
  "遊戲開發":"IT・內容","內容製作":"IT・內容",
  "物流運輸":"物流・運輸","物流倉儲":"物流・運輸","汽車租賃":"物流・運輸",
- "醫療健康":"醫療・福祉・食品","食品製造":"醫療・福祉・食品","介護服務":"醫療・福祉・食品","福祉服務":"醫療・福祉・食品","健康機器製造":"醫療・福祉・食品","醫療介護":"醫療・福祉・食品","食品批發":"醫療・福祉・食品","零售":"零售・批發","批發":"零售・批發","電商零售":"零售・批發","土木工事":"建設・不動產","住宿":"住宿・服務","IT服務":"IT・內容","製造業":"製造業","汽車服務":"物流・運輸","解體工事":"建設・不動產","調劑藥局":"醫療・福祉・食品","健身服務":"住宿・服務","設備工事":"建設・不動產","餐飲服務":"醫療・福祉・食品","美容服務":"住宿・服務"}
+ "醫療健康":"醫療・福祉・食品","食品製造":"醫療・福祉・食品","介護服務":"醫療・福祉・食品","福祉服務":"醫療・福祉・食品","健康機器製造":"醫療・福祉・食品","醫療介護":"醫療・福祉・食品","食品批發":"醫療・福祉・食品","零售":"零售・批發","批發":"零售・批發","電商零售":"零售・批發","土木工事":"建設・不動產","住宿":"住宿・服務","IT服務":"IT・內容","製造業":"製造業","汽車服務":"物流・運輸","解體工事":"建設・不動產","調劑藥局":"醫療・福祉・食品","健身服務":"住宿・服務","設備工事":"建設・不動產","餐飲服務":"醫療・福祉・食品","美容服務":"住宿・服務","租賃服務":"住宿・服務"}
 def grp(p,i): return GROUPS.get(p["ind"][i], p["ind"][i])
 GROUPS_EN = {"Construction services":"Construction & Real Estate","Construction consulting":"Construction & Real Estate","Real estate services":"Construction & Real Estate","Inspection & testing":"Construction & Real Estate","Residential construction":"Construction & Real Estate","Civil engineering":"Construction & Real Estate","Demolition works":"Construction & Real Estate","Facility works":"Construction & Real Estate",
  "HR services":"HR & Education","Education & training":"HR & Education",
@@ -398,7 +410,7 @@ GROUPS_EN = {"Construction services":"Construction & Real Estate","Construction 
  "Logistics & transport":"Logistics & Transport","Logistics & warehousing":"Logistics & Transport","Car rental":"Logistics & Transport","Auto services":"Logistics & Transport",
  "Medical & healthcare":"Medical, Welfare & Food","Food manufacturing":"Medical, Welfare & Food","Care services":"Medical, Welfare & Food","Welfare services":"Medical, Welfare & Food","Health equipment manufacturing":"Medical, Welfare & Food","Medical care":"Medical, Welfare & Food","Food wholesale":"Medical, Welfare & Food","Dispensing pharmacy":"Medical, Welfare & Food","Restaurant services":"Medical, Welfare & Food",
  "Retail":"Retail & Wholesale","Wholesale":"Retail & Wholesale","E-commerce retail":"Retail & Wholesale",
- "Hospitality":"Hospitality & Services","Fitness services":"Hospitality & Services","Manufacturing":"Manufacturing","Beauty services":"Hospitality & Services"}
+ "Hospitality":"Hospitality & Services","Fitness services":"Hospitality & Services","Manufacturing":"Manufacturing","Beauty services":"Hospitality & Services","Rental services":"Hospitality & Services"}
 def grp_en(ind): return GROUPS_EN.get(ind, ind)
 import os as _os
 EN_PROJECTS = {}
