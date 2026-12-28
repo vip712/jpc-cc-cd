@@ -798,5 +798,55 @@
   "profit": "Operating profit ¥100M-200M",
   "price": "¥700M",
   "note": "Share transfer of an experiential pet-cafe operator with multiple stores nationwide; price about 3.5-7x operating profit. Net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P84",
+  "ind": "Care services",
+  "region": "Yamaguchi",
+  "title": "After-school day services, multiple sites",
+  "rev": "¥50M-100M",
+  "profit": "Operating profit ¥20M-50M",
+  "price": "¥140M",
+  "note": "Child development support and after-school day services with multiple sites and many users in Yamaguchi; price about 2.8-7x operating profit. Unusually high margin; net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P85",
+  "ind": "IT services",
+  "region": "Tokyo",
+  "title": "Web marketing companies (2), end-to-end support",
+  "rev": "¥300M-500M",
+  "profit": "Operating profit ¥50M-100M",
+  "price": "¥400M",
+  "note": "Transfer of two web marketing companies providing end-to-end support from strategy to operations; seller reports essentially debt-free with growing sales and profit. Price about 4-8x operating profit; net assets need verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P86",
+  "ind": "Wholesale",
+  "region": "Tokai",
+  "title": "Fresh-flower wholesale, sourcing to processing",
+  "rev": "¥100M-200M",
+  "profit": "Operating profit ¥0-3M",
+  "price": "¥0.1M",
+  "note": "Fresh-flower wholesaler supplying florists and mass retailers with integrated sourcing-to-processing, operating in the black; extremely low price suggests attached debt or succession conditions. Thin profit; net assets need close verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P87",
+  "ind": "Manufacturing",
+  "region": "Kanto",
+  "title": "Semiconductor equipment cleaning and maintenance",
+  "rev": "Not disclosed",
+  "profit": "Operating profit ¥100M-200M",
+  "price": "Negotiable",
+  "note": "Cleaning and maintenance business related to semiconductor manufacturing equipment with large operating profit; revenue and price not disclosed, so multiple and net assets cannot be checked yet. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P88",
+  "ind": "Manufacturing",
+  "region": "Tokai",
+  "title": "Custom automatic machine design and manufacturing",
+  "rev": "¥50M-100M",
+  "profit": "Operating profit ¥3M-5M",
+  "price": "Negotiable",
+  "note": "Design and manufacture of custom automatic machines; price negotiable so multiple cannot be checked. Thin margin; net assets not disclosed. Financials are seller-reported and unverified."
  }
 ]
