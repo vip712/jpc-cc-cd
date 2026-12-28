@@ -800,6 +800,36 @@
   "note": "Share transfer of an experiential pet-cafe operator with multiple stores nationwide; price about 3.5-7x operating profit. Net assets not disclosed. Financials are seller-reported and unverified."
  },
  {
+  "id": "P81",
+  "ind": "E-commerce retail",
+  "region": "Koshinetsu-Hokuriku",
+  "title": "Consumer e-commerce business",
+  "rev": "¥200M-300M",
+  "profit": "Operating profit ¥20M-50M",
+  "price": "¥220M",
+  "note": "Consumer e-commerce sales business. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P82",
+  "ind": "Medical & healthcare",
+  "region": "Tohoku",
+  "title": "Ophthalmology clinic",
+  "rev": "¥100M-200M",
+  "profit": "Operating profit ¥5M-10M",
+  "price": "¥0.9M",
+  "note": "Extremely low price; likely assumes debt or conditions, details to verify. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P83",
+  "ind": "Medical & healthcare",
+  "region": "Miyagi",
+  "title": "High-profit gynecology clinic",
+  "rev": "Not disclosed",
+  "profit": "Substantive profit ¥30M+",
+  "price": "Negotiable",
+  "note": "Gynecology clinic in central Miyagi with substantive profit over ¥30M. Financials are seller-reported and unverified."
+ },
+ {
   "id": "P84",
   "ind": "Care services",
   "region": "Yamaguchi",
@@ -848,5 +878,125 @@
   "profit": "Operating profit ¥3M-5M",
   "price": "Negotiable",
   "note": "Design and manufacture of custom automatic machines; price negotiable so multiple cannot be checked. Thin margin; net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P89",
+  "ind": "Education & training",
+  "region": "Tokai",
+  "title": "Education and publishing planning company",
+  "rev": "¥50M-100M",
+  "profit": "Adjusted EBITDA approx. ¥34M",
+  "price": "¥100M",
+  "note": "Planning and production for education and publishing; price approx. 2.9x adjusted EBITDA. Net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P90",
+  "ind": "Restaurant services",
+  "region": "Kansai",
+  "title": "Yakitori izakaya near major station",
+  "rev": "¥50M-100M",
+  "profit": "Operating margin approx. 23%",
+  "price": "¥32M",
+  "note": "Near a major Kansai station; seller states approx. 2.5-year payback including brokerage fees. Net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P91",
+  "ind": "Logistics & transport",
+  "region": "Kanto",
+  "title": "Import/export freight and logistics consulting",
+  "rev": "¥300M-500M",
+  "profit": "Seller states approx. 2.5-year payback incl. fees",
+  "price": "¥61M",
+  "note": "Freight forwarding, logistics consulting and systems; low price relative to revenue. Operating profit and net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P92",
+  "ind": "Content production",
+  "region": "Kanto",
+  "title": "Music and entertainment talent management",
+  "rev": "¥500M-1B",
+  "profit": "Seller states approx. 3.1-year payback incl. fees",
+  "price": "¥200M",
+  "note": "Talent management in music and entertainment at scale. Operating profit and net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P93",
+  "ind": "Real estate services",
+  "region": "Shizuoka",
+  "title": "Community-based real estate sales, brokerage and management",
+  "rev": "¥500M-1B",
+  "profit": "Sound finances (seller-reported)",
+  "price": "¥200M",
+  "note": "Real estate sales, brokerage, leasing and management with local sourcing and sales strength. Operating profit and net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P94",
+  "ind": "Food manufacturing",
+  "region": "Kanto",
+  "title": "Funeral services and catering company",
+  "rev": "¥200M-300M",
+  "profit": "Stable customer base (seller-reported)",
+  "price": "¥30M",
+  "note": "Community-rooted funeral services and catering; low price relative to revenue. Operating profit and net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P95",
+  "ind": "Food manufacturing",
+  "region": "Tokai",
+  "title": "Marine fish aquaculture, 50+ years",
+  "rev": "¥300M-500M",
+  "profit": "Among Tokai's largest aquaculture volumes",
+  "price": "¥50M",
+  "note": "Marine fish farming with 50+ years history; low price relative to revenue. Operating profit and net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P96",
+  "ind": "Care services",
+  "region": "Nara",
+  "title": "Group homes, day care and home-visit care",
+  "rev": "¥200M-300M",
+  "profit": "Multiple sites in Nara Prefecture",
+  "price": "¥35M",
+  "note": "Licensed care businesses including group homes and day services; low price relative to revenue. Operating profit and net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P97",
+  "ind": "Food wholesale",
+  "region": "Kansai",
+  "title": "Gift food wholesaler to co-ops and department stores",
+  "rev": "¥200M-300M",
+  "profit": "Small team, debt-free",
+  "price": "¥50M",
+  "note": "Stable channels to co-ops and department stores, small debt-free team. Operating profit and net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P98",
+  "ind": "Logistics & transport",
+  "region": "Hokkaido",
+  "title": "Dairy and forestry transport and contract work",
+  "rev": "¥300M-500M",
+  "profit": "Fleet of special vehicles and large farm machinery",
+  "price": "¥25M",
+  "note": "Transport and contract work for Hokkaido dairy and forestry; low price relative to revenue. Operating profit and net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P99",
+  "ind": "Retail",
+  "region": "Kansai",
+  "title": "Reuse business focused on individual buybacks",
+  "rev": "¥300M-500M",
+  "profit": "Approx. ¥500M scale, ~95% individual buybacks",
+  "price": "¥150M",
+  "note": "Own brand reuse business with high share of individual buybacks. Operating profit and net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P100",
+  "ind": "Restaurant services",
+  "region": "Tokyo",
+  "title": "Store operation agency for food manufacturers",
+  "rev": "¥500M-1B",
+  "profit": "Revenue-linked fees, growing sales and profit (seller-reported)",
+  "price": "¥200M",
+  "note": "Specialist store-operation agency for food manufacturers with revenue-linked fees. Operating profit and net assets not disclosed. Financials are seller-reported and unverified."
  }
 ]
