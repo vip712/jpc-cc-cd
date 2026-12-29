@@ -998,5 +998,25 @@
   "profit": "Revenue-linked fees, growing sales and profit (seller-reported)",
   "price": "¥200M",
   "note": "Specialist store-operation agency for food manufacturers with revenue-linked fees. Operating profit and net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P101",
+  "ind": "Food manufacturing",
+  "region": "Kansai",
+  "title": "Premium fish aquaculture and sales",
+  "rev": "¥100M-200M",
+  "profit": "Operating profit ¥10M-20M",
+  "price": "¥80M",
+  "note": "Integrated groundwater aquaculture, rapid freezing and shipping; gross margin about 74% and the representative wishes to stay on. Net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P102",
+  "ind": "Manufacturing",
+  "region": "Kanto",
+  "title": "Custom booth design, construction and maintenance",
+  "rev": "¥50M-100M",
+  "profit": "Operating profit ¥10M-20M",
+  "price": "¥70M",
+  "note": "Niche supplier to major general contractors and infrastructure operators, about 10,000 custom deliveries, effectively debt-free with equity ratio about 65%; current management can hand over for up to about 5 years. Financials are seller-reported and unverified."
  }
 ]
