@@ -1078,5 +1078,45 @@
   "profit": "Operating profit ¥20M-50M",
   "price": "Negotiable",
   "note": "Operating business hotel with attractive profit levels; asking price and net assets to be confirmed one-to-one. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P109",
+  "ind": "Manufacturing",
+  "region": "Kanto",
+  "title": "Precision sheet-metal processing company",
+  "rev": "¥100M-200M",
+  "profit": "Operating profit not disclosed",
+  "price": "¥22M",
+  "note": "Precision sheet-metal processing with an asking price low relative to revenue; operating profit, net assets and the reason for the low price need verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P110",
+  "ind": "Restaurant services",
+  "region": "Tokyo",
+  "title": "30-year Chinese restaurant and bento production business",
+  "rev": "¥100M-200M",
+  "profit": "Operating profit not disclosed",
+  "price": "¥1 transfer (seller-reported)",
+  "note": "In Tokyo's 23 wards, about 30 years in business with a stable customer base, combining restaurant and bento production/sales; operating profit, net assets and succession terms need close verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P111",
+  "ind": "Food manufacturing",
+  "region": "Kanto",
+  "title": "Nationwide sweets brand franchise headquarters",
+  "rev": "¥100M-200M",
+  "profit": "Operating profit not disclosed",
+  "price": "¥75M",
+  "note": "Franchise headquarters of a popular sweets brand expanding nationwide with strong revenue growth (seller-reported), share transfer; operating profit and net assets need verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P112",
+  "ind": "Restaurant services",
+  "region": "Aichi",
+  "title": "Community conveyor-belt sushi restaurant, ~30 years",
+  "rev": "¥100M-200M",
+  "profit": "Operating profit not disclosed",
+  "price": "¥25M",
+  "note": "About 30 years in operation, three consecutive periods of revenue growth, labor-saving measures in place, asking price low relative to revenue; operating profit and net assets need verification. Financials are seller-reported and unverified."
  }
 ]
