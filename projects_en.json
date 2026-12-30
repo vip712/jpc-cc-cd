@@ -1248,5 +1248,35 @@
   "profit": "Operating profit ¥20M-50M",
   "price": "¥25M",
   "note": "Located inside a Sapporo hotel with a focus on quality ingredients; asking price unusually low relative to profit — net assets, succession conditions and the reason for the low price need careful verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P126",
+  "ind": "Manufacturing",
+  "region": "Tokyo",
+  "title": "Precision metal processing company (aerospace & medical)",
+  "rev": "¥50M-100M",
+  "profit": "Operating profit not disclosed",
+  "price": "¥60M",
+  "note": "Tokyo precision metal processor with advanced machining technology for aerospace and medical fields, with several employees in their 40s; operating profit and net assets not disclosed and need verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P127",
+  "ind": "Food wholesale",
+  "region": "Hokkaido",
+  "title": "Seafood processing & wholesale company (premium sea urchin)",
+  "rev": "¥300M-500M",
+  "profit": "Operating profit not disclosed",
+  "price": "¥11M",
+  "note": "Hokkaido seafood processor and wholesaler producing premium fresh sea urchin packs for major seafood wholesalers; asking price unusually low relative to revenue — operating profit, net assets, debt and succession conditions need careful verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P128",
+  "ind": "Hospitality",
+  "region": "Hokkaido",
+  "title": "Multi-hotel operator in southern Hokkaido (no successor)",
+  "rev": "¥100M-200M",
+  "profit": "Operating profit not disclosed",
+  "price": "¥88M",
+  "note": "Operator of multiple hotels in southern Hokkaido, offered due to lack of a successor; operating profit and net assets not disclosed and need verification. Financials are seller-reported and unverified."
  }
 ]
