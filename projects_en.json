@@ -1118,5 +1118,135 @@
   "profit": "Operating profit not disclosed",
   "price": "¥25M",
   "note": "About 30 years in operation, three consecutive periods of revenue growth, labor-saving measures in place, asking price low relative to revenue; operating profit and net assets need verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P113",
+  "ind": "Residential construction",
+  "region": "Aomori",
+  "title": "Design-build residential construction company",
+  "rev": "¥78M",
+  "profit": "Operating profit ¥14M",
+  "price": "¥55M",
+  "note": "Fully in-house design and construction, all orders direct as prime contractor, construction licence held, long-standing skilled carpenter team, net assets about ¥15M (seller-reported); share transfer with flexible handover. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P114",
+  "ind": "Facility works",
+  "region": "Tokai",
+  "title": "Manufacturing equipment installation & maintenance company",
+  "rev": "¥100M-200M",
+  "profit": "Operating profit ¥5M-10M",
+  "price": "¥45M",
+  "note": "Installation and maintenance services for manufacturing equipment with stable scale and profit; net assets not disclosed and need verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P115",
+  "ind": "Food wholesale",
+  "region": "Tokai",
+  "title": "Rice wholesaler with in-house milling (share transfer)",
+  "rev": "¥200M-300M",
+  "profit": "Operating profit ¥5M-10M",
+  "price": "¥5.5M",
+  "note": "Supplies institutional catering channels nationwide with in-house rice milling; asking price unusually low relative to revenue and profit — borrowings, net assets and the reason for the low price need careful verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P116",
+  "ind": "Manufacturing",
+  "region": "Tokyo",
+  "title": "Highly skilled mold manufacturing company",
+  "rev": "¥100M-200M",
+  "profit": "Operating profit ¥10M-20M",
+  "price": "¥0.1M",
+  "note": "Mold manufacturer in Tokyo with strong technical capability and profit; asking price extremely low — debt, net assets and succession conditions need careful verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P117",
+  "ind": "E-commerce retail",
+  "region": "Osaka",
+  "title": "Automated smartphone case e-commerce business",
+  "rev": "¥200M-300M",
+  "profit": "Operating profit ¥20M-50M",
+  "price": "¥60M",
+  "note": "Highly automated from order intake to print-data creation, with healthy margins; net assets not disclosed and need verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P118",
+  "ind": "Restaurant services",
+  "region": "Aichi",
+  "title": "Fresh fish retail, dining (3 stores) & wholesale company",
+  "rev": "¥200M-300M",
+  "profit": "Operating profit ¥10M-20M",
+  "price": "¥50M",
+  "note": "Owner willing to stay on; combined retail, dining and wholesale operations, company transfer; net assets not disclosed and need verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P119",
+  "ind": "Logistics & warehousing",
+  "region": "Osaka",
+  "title": "E-commerce logistics business (share transfer)",
+  "rev": "¥300M-500M",
+  "profit": "Operating profit ¥5M-10M",
+  "price": "¥20M",
+  "note": "Multi-site e-commerce logistics in northern Osaka; asking price low relative to revenue with thin margins — net assets and borrowings need verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P120",
+  "ind": "Manufacturing",
+  "region": "Kanto",
+  "title": "Debt-free precision metal parts manufacturer, 50 years",
+  "rev": "¥500M-1B",
+  "profit": "Operating profit ¥100M-200M",
+  "price": "¥1B",
+  "note": "Fifty years of debt-free operation supplying major manufacturers with precision metal parts and large-scale profit; asking multiple on the high side, net assets need verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P121",
+  "ind": "Logistics & transport",
+  "region": "Tokyo",
+  "title": "Last-mile delivery business (70+ drivers)",
+  "rev": "¥200M-300M",
+  "profit": "Operating profit ¥10M-20M",
+  "price": "¥50M",
+  "note": "Direct-contract delivery for a major e-commerce platform centred on Tokyo, with over 70 drivers and stable scale; net assets not disclosed and need verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P122",
+  "ind": "Auto services",
+  "region": "Osaka",
+  "title": "Auto maintenance & sales company strong in corporate clients",
+  "rev": "¥200M-300M",
+  "profit": "Operating profit ¥0-3M",
+  "price": "¥5M",
+  "note": "Three first-class mechanics on staff and a strong corporate client base; low asking price but thin profit — net assets and the reason for the low price need verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P123",
+  "ind": "Facility works",
+  "region": "Aichi",
+  "title": "Electrical works company (factory & commercial prime contracts)",
+  "rev": "¥300M-500M",
+  "profit": "Operating profit ¥50M-100M",
+  "price": "¥300M",
+  "note": "Electrical contractor in the Tokai region with extensive prime-contract work for factories and commercial facilities, many licensed staff and high margins; net assets not disclosed and need verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P124",
+  "ind": "Manufacturing",
+  "region": "Kanto",
+  "title": "Industrial machinery manufacturer specialising in stainless steel",
+  "rev": "¥300M-500M",
+  "profit": "Operating profit ¥100M-200M",
+  "price": "¥600M",
+  "note": "Industrial machinery manufacturer specialising in stainless steel processing, with outstanding margins and specialised technology; net assets not disclosed and need verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P125",
+  "ind": "Restaurant services",
+  "region": "Hokkaido",
+  "title": "High-profit authentic sushi restaurant in a Sapporo hotel",
+  "rev": "¥100M-200M",
+  "profit": "Operating profit ¥20M-50M",
+  "price": "¥25M",
+  "note": "Located inside a Sapporo hotel with a focus on quality ingredients; asking price unusually low relative to profit — net assets, succession conditions and the reason for the low price need careful verification. Financials are seller-reported and unverified."
  }
 ]
