@@ -1288,5 +1288,25 @@
   "profit": "Operating profit ¥20M-50M",
   "price": "¥120M",
   "note": "Tokai-based software developer with over 30 years in business, centred on its own package system for welfare and care providers, plus sales and production management systems for general companies; 10-19 employees. Net assets not disclosed and need verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P130",
+  "ind": "IT services",
+  "region": "Hokkaido",
+  "title": "AI platform company (share transfer)",
+  "rev": "¥50M-100M",
+  "profit": "Operating profit not disclosed",
+  "price": "¥14M",
+  "note": "Hokkaido AI platform company offered by share transfer at a low price relative to revenue; operating profit and net assets not disclosed, and the reason for the low price and any debt need close verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P131",
+  "ind": "IT services",
+  "region": "Hokkaido",
+  "title": "SES & contract development growth company (about 70 engineers)",
+  "rev": "¥500M-1B",
+  "profit": "Operating profit not disclosed",
+  "price": "¥200M",
+  "note": "Hokkaido SES and contract development company with revenue above ¥500M and about 70 engineers; operating profit and net assets not disclosed, so the price multiple needs verification. Financials are seller-reported and unverified."
  }
 ]
