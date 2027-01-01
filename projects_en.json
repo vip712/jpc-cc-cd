@@ -1308,5 +1308,145 @@
   "profit": "Operating profit not disclosed",
   "price": "¥200M",
   "note": "Hokkaido SES and contract development company with revenue above ¥500M and about 70 engineers; operating profit and net assets not disclosed, so the price multiple needs verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P132",
+  "ind": "Construction services",
+  "region": "Chiba",
+  "title": "Building & concrete works company (qualified staff, many projects)",
+  "rev": "¥1B-2B",
+  "profit": "Operating profit not disclosed",
+  "price": "¥200M",
+  "note": "Chiba building and concrete works company with qualified staff and a substantial project record; operating profit and net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P133",
+  "ind": "Insurance services",
+  "region": "Kanto",
+  "title": "Insurance agency & auto-related services",
+  "rev": "¥200M-300M",
+  "profit": "Operating profit not disclosed",
+  "price": "¥150M",
+  "note": "Kanto insurance agency also operating auto-related services, a licensed business; operating profit and net assets not disclosed, customer base and renewal rates need verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P134",
+  "ind": "Manufacturing",
+  "region": "Kanto",
+  "title": "Women's apparel manufacturing & sales company",
+  "rev": "¥200M-300M",
+  "profit": "Operating profit not disclosed",
+  "price": "¥100k",
+  "note": "Kanto women's apparel manufacturer and seller offered at an abnormally low price relative to revenue; operating profit, net assets, debt and succession terms need close verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P135",
+  "ind": "Care services",
+  "region": "Kanto",
+  "title": "Day-care service (25+ years, community network)",
+  "rev": "¥50M-100M",
+  "profit": "Operating profit not disclosed",
+  "price": "¥5M",
+  "note": "Kanto day-care service operating for over 25 years with community trust and network, a licensed business; operating profit and net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P136",
+  "ind": "E-commerce retail",
+  "region": "Tokyo",
+  "title": "Pet supplies & beauty goods EC business",
+  "rev": "¥300M-500M",
+  "profit": "Operating profit not disclosed",
+  "price": "¥180M",
+  "note": "Tokyo e-commerce business in pet supplies and beauty goods; operating profit and net assets not disclosed, channel mix and inventory need verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P137",
+  "ind": "Care services",
+  "region": "Okinawa",
+  "title": "Community-based combined care business",
+  "rev": "¥200M-300M",
+  "profit": "Operating profit not disclosed",
+  "price": "¥20M",
+  "note": "Okinawa community-based combined care business including serviced senior housing, priced low relative to revenue; operating profit and net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P138",
+  "ind": "Retail",
+  "region": "Kansai",
+  "title": "Precious metals & brand goods buyback stores (2, national FC)",
+  "rev": "¥100M-200M",
+  "profit": "Operating profit not disclosed",
+  "price": "¥20M",
+  "note": "Two Kansai precious-metals and brand-goods buyback stores under a national franchise; operating profit and net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P139",
+  "ind": "Demolition works",
+  "region": "Chiba",
+  "title": "Demolition company (industrial waste transport licence, direct orders)",
+  "rev": "¥50M-100M",
+  "profit": "Operating profit not disclosed",
+  "price": "¥1M",
+  "note": "Chiba demolition company holding an industrial-waste collection and transport licence with direct orders in the capital region; abnormally low price, operating profit, net assets and debt need close verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P140",
+  "ind": "Medical & healthcare",
+  "region": "Koshinetsu-Hokuriku",
+  "title": "Internal medicine & cardiology clinic (medical corporation succession)",
+  "rev": "¥100M-200M",
+  "profit": "Operating profit not disclosed",
+  "price": "¥40M",
+  "note": "Internal medicine and cardiology clinic in Koshinetsu-Hokuriku offered as a medical corporation succession with a stable patient base; operating profit and net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P141",
+  "ind": "Civil engineering",
+  "region": "Chiba",
+  "title": "Civil engineering company (residential land development for major builders)",
+  "rev": "¥100M-200M",
+  "profit": "Operating profit not disclosed",
+  "price": "¥45M",
+  "note": "Chiba civil engineering company handling residential land development for major home builders; operating profit and net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P142",
+  "ind": "Wholesale",
+  "region": "Kanto",
+  "title": "Medical & care facility supplies importer + beverage manufacturer affiliate",
+  "rev": "¥200M-300M",
+  "profit": "Operating profit not disclosed",
+  "price": "¥30M",
+  "note": "Kanto importer of medical and care facility supplies with an affiliated beverage manufacturer, priced low relative to revenue; operating profit and net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P143",
+  "ind": "Education & training",
+  "region": "Tokyo",
+  "title": "English-immersion nursery (1 site)",
+  "rev": "¥50M-100M",
+  "profit": "Operating profit not disclosed",
+  "price": "¥5M",
+  "note": "English-immersion nursery in central Tokyo priced low relative to revenue; operating profit and net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P144",
+  "ind": "Retail",
+  "region": "Tokyo",
+  "title": "Maternity & baby gift planning and sales (nationwide partner stores)",
+  "rev": "¥50M-100M",
+  "profit": "Operating profit not disclosed",
+  "price": "¥500k",
+  "note": "Tokyo maternity and baby gift business taking orders through nationwide partner stores; abnormally low price, operating profit, net assets and debt need close verification. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P145",
+  "ind": "Retail",
+  "region": "Kanto",
+  "title": "Apparel & brand goods reuse company (stores + EC)",
+  "rev": "¥300M-500M",
+  "profit": "Operating profit not disclosed",
+  "price": "¥18M",
+  "note": "Capital-region apparel and brand-goods reuse company operating stores and e-commerce, priced low relative to revenue; operating profit and net assets not disclosed. Financials are seller-reported and unverified."
  }
 ]
