@@ -861,7 +861,6 @@ def _page(code, t, cards, filterbar):
 <div class="grid">{modes}</div>{strip_html}</div></section>
 <section id="projects" style="background:#f3ead9"><div class="wrap"><h2>{t['proj_h']}</h2><p class="sub">{t['proj_sub']}</p>
 {search_html}{filterbar}<div class="grid" id="pgrid">{cards}</div></div></section>
-{guard_html}
 <section id="process"><div class="wrap"><h2>{t['proc_h']}</h2><div class="steps">{steps}</div></div></section>
 <section id="faq" class="faq"><div class="wrap"><h2>{t['faq_h']}</h2>{faq}</div></section>
 <section id="inquiry"><div class="wrap"><div class="form"><h2>{t['form_h']}</h2><p>{t['form_p']}</p>
