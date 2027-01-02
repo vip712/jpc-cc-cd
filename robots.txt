@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://jpc.cc.cd/sitemap.xml
+Disallow: /p/
+Sitemap: https://ma.ysgi.co.jp/sitemap.xml

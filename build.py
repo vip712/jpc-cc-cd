@@ -523,7 +523,7 @@ T = {
           ("增资入股","以增资方式进入，成为股东共同成长，适合寻求资本扩张的企业。"),
           ("业务合作","渠道、货源、客户与技术合作先行，条件成熟再深化资本关系。"),
           ("合资与代管理","共同出资设立新主体，或由日本侧代为谈判、收购与管理。")],
-   proj_h="精选项目", proj_sub="以下为正在对接的项目概要。财务数字为卖方申报口径，详细资料与公司实名在确认投资意向后一对一提供。新项目持续更新。",
+   proj_h="精选项目", proj_sub="以下为正在对接的项目概要。财务数字为卖方申报口径、未经本平台验证，详细资料与公司实名在确认投资意向后一对一提供。新项目持续更新。",
    rev="年收", profit="利益", price="参考价格", ask="咨询此项目",
    proc_h="对接流程",
    steps=[("登记需求","告知预算与偏好，建立投资画像。"),("项目推送","按标准筛选，一对一发送中文资料。"),
@@ -538,7 +538,7 @@ T = {
    f_name="称呼", f_contact="联系方式（邮箱或微信）", f_budget="投资预算", f_pref="偏好行业与地区",
    budgets=["1,000万日元以下","1,000万–3,000万日元","3,000万–5,000万日元","5,000万–1亿日元","1亿–3亿日元","3亿日元以上","不限，看项目"],
    submit="提交登记",
-   footer="扶桑投资并购平台 · 东京 · 运营：<a href=\"https://ysgi.co.jp/\">吉源株式会社</a><br>本平台提供项目信息对接与投资支援服务，不承诺投资收益。项目财务数据为卖方申报，决策前请以尽职调查结果为准。"),
+   footer="扶桑投资并购平台 · 东京 · 运营：<a href=\"https://ysgi.co.jp/\">吉源株式会社</a><br>本平台由吉源株式会社运营，提供项目信息对接与投资支援服务。项目为匿名概要，财务数据为卖方申报、未经本平台验证，项目可能已撤下或条件已变更；本站内容不构成投资要约或收益承诺。中文尽职调查结论为资料整理与翻译，不替代律师、税理士等专业意见。代收购、代管理等合作以双方书面合同及适用法规、所需申报/许可为准，费用在委托前书面确认。"),
  "tw": dict(lang="zh-TW", brand="扶桑投資併購平台", other=("简体版","index.html"),
    title="扶桑投資併購平台｜日本投資標的與企業專案",
    kicker="日本企業專案 · 海外資本對接",
@@ -550,7 +550,7 @@ T = {
           ("增資入股","以增資方式進入，成為股東共同成長，適合尋求資本擴張的企業。"),
           ("業務合作","渠道、貨源、客戶與技術合作先行，條件成熟再深化資本關係。"),
           ("合資與代管理","共同出資設立新主體，或由日本側代為談判、收購與管理。")],
-   proj_h="精選專案", proj_sub="以下為正在對接的專案概要。財務數字為賣方申報口徑，詳細資料與公司實名在確認投資意向後一對一提供。僅保留最近90天上架的專案，滿90天自動下架，確保資訊新鮮。",
+   proj_h="精選專案", proj_sub="以下為正在對接的專案概要。財務數字為賣方申報口徑、未經本平台驗證，詳細資料與公司實名在確認投資意向後一對一提供。僅保留最近90天上架的專案，滿90天自動下架，確保資訊新鮮。",
    rev="年營收", profit="利益", price="參考價格", ask="諮詢此專案",
    proc_h="對接流程",
    steps=[("登記需求","告知預算與偏好，建立投資畫像。"),("專案推送","按標準篩選，一對一發送中文資料。"),
@@ -565,7 +565,7 @@ T = {
    f_name="稱呼", f_contact="聯絡方式（電郵或微信）", f_budget="投資預算", f_pref="偏好行業與地區",
    budgets=["1,000萬日圓以下","1,000萬–3,000萬日圓","3,000萬–5,000萬日圓","5,000萬–1億日圓","1億–3億日圓","3億日圓以上","不限，看專案"],
    submit="提交登記",
-   footer="扶桑投資併購平台 · 東京 · 營運：<a href=\"https://ysgi.co.jp/\">吉源株式会社</a><br>本平台提供專案資訊對接與投資支援服務，不承諾投資收益。專案財務數據為賣方申報，決策前請以盡職調查結果為準。"),
+   footer="扶桑投資併購平台 · 東京 · 營運：<a href=\"https://ysgi.co.jp/\">吉源株式会社</a><br>本平台由吉源株式会社營運，提供專案資訊對接與投資支援服務。專案為匿名概要，財務數據為賣方申報、未經本平台驗證，專案可能已撤下或條件已變更；本站內容不構成投資要約或收益承諾。中文盡職調查結論為資料整理與翻譯，不替代律師、稅理士等專業意見。代收購、代管理等合作以雙方書面合同及適用法規、所需申報/許可為準，費用於委託前書面確認。"),
  "en": dict(lang="en", brand="Fusou Japan M&A Platform", other=("繁體中文","index.html"),
    title="Fusou Japan M&A Platform | Japanese Businesses for Overseas Buyers",
    kicker="JAPANESE BUSINESSES · OVERSEAS CAPITAL",
@@ -577,7 +577,7 @@ T = {
           ("Capital increase","Invest through new shares and grow as a shareholder — suited to companies seeking expansion capital."),
           ("Business alliance","Start with channels, sourcing, customers or technology; deepen into capital ties when ready."),
           ("JV & managed acquisition","Form a joint venture, or have our Japan side negotiate, acquire and manage on your behalf.")],
-   proj_h="Featured listings", proj_sub="Anonymized summaries of businesses currently available. Financials are seller-reported; full details and company names are shared one-to-one after we confirm your interest. Listings older than 90 days are removed automatically.",
+   proj_h="Featured listings", proj_sub="Anonymized summaries of businesses currently available. Financials are seller-reported and not verified by the platform; full details and company names are shared one-to-one after we confirm your interest. Listings older than 90 days are removed automatically.",
    rev="Revenue", profit="Profit", price="Asking price", ask="Enquire about this listing",
    proc_h="How it works",
    steps=[("Register","Tell us your budget and preferences."),("Matching","We screen listings and send English materials one-to-one."),
@@ -592,7 +592,7 @@ T = {
    f_name="Your name", f_contact="Contact (email or WhatsApp)", f_budget="Investment budget", f_pref="Preferred sectors & regions",
    budgets=["Under ¥10M","¥10M–30M","¥30M–50M","¥50M–100M","¥100M–300M","Over ¥300M","Flexible — depends on the deal"],
    submit="Submit",
-   footer="Fusou Japan M&A Platform · Tokyo · Operated by <a href=\"https://ysgi.co.jp/\">Yoshigen Co., Ltd.</a><br>We provide deal matching and investment support; returns are not guaranteed. Financials are seller-reported — rely on due diligence before deciding."),
+   footer="Fusou Japan M&A Platform · Tokyo · Operated by <a href=\"https://ysgi.co.jp/\">Yoshigen Co., Ltd.</a><br>This platform is operated by Yoshigen Co., Ltd. and provides deal-matching and investment-support services. Listings are anonymized summaries; financials are seller-reported and not verified by the platform, and listings may be withdrawn or terms may change. Nothing on this site is an offer to invest or a promise of returns. English due-diligence summaries are compilations and translations and do not replace advice from lawyers, tax accountants or other professionals. Managed acquisition/management and other structures are subject to a written agreement, applicable laws, and any required notifications or approvals; fees are confirmed in writing before engagement."),
 }
 
 CSS = """
@@ -731,16 +731,16 @@ def _page(code, t, cards, filterbar):
     home = "en.html" if code == "en" else "index.html"
     home_label = "Home" if code == "en" else "首頁"
     lang_link = '<a href="index.html">繁體中文</a>' if code == "en" else '<a href="en.html">English</a>'
-    canon = "https://jpc.cc.cd/en.html" if code == "en" else "https://jpc.cc.cd/"
+    canon = "https://ma.ysgi.co.jp/en.html" if code == "en" else "https://ma.ysgi.co.jp/"
     return f"""<!DOCTYPE html>
 <html lang="{t['lang']}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{t['title']}</title>
 <meta name="description" content="{t['lead'][:110]}">
 <link rel="canonical" href="{canon}">
-<link rel="alternate" hreflang="zh-TW" href="https://jpc.cc.cd/">
-<link rel="alternate" hreflang="en" href="https://jpc.cc.cd/en.html">
-<link rel="alternate" hreflang="x-default" href="https://jpc.cc.cd/">
+<link rel="alternate" hreflang="zh-TW" href="https://ma.ysgi.co.jp/">
+<link rel="alternate" hreflang="en" href="https://ma.ysgi.co.jp/en.html">
+<link rel="alternate" hreflang="x-default" href="https://ma.ysgi.co.jp/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{t['brand']}">
 <meta property="og:title" content="{t['title']}">
@@ -783,13 +783,13 @@ if __name__ == "__main__":
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
         'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
-        '  <url><loc>https://jpc.cc.cd/</loc><changefreq>daily</changefreq><priority>1.0</priority>'
-        '<xhtml:link rel="alternate" hreflang="zh-TW" href="https://jpc.cc.cd/"/>'
-        '<xhtml:link rel="alternate" hreflang="en" href="https://jpc.cc.cd/en.html"/></url>\n'
-        '  <url><loc>https://jpc.cc.cd/en.html</loc><changefreq>daily</changefreq><priority>0.9</priority>'
-        '<xhtml:link rel="alternate" hreflang="zh-TW" href="https://jpc.cc.cd/"/>'
-        '<xhtml:link rel="alternate" hreflang="en" href="https://jpc.cc.cd/en.html"/></url>\n'
+        '  <url><loc>https://ma.ysgi.co.jp/</loc><changefreq>daily</changefreq><priority>1.0</priority>'
+        '<xhtml:link rel="alternate" hreflang="zh-TW" href="https://ma.ysgi.co.jp/"/>'
+        '<xhtml:link rel="alternate" hreflang="en" href="https://ma.ysgi.co.jp/en.html"/></url>\n'
+        '  <url><loc>https://ma.ysgi.co.jp/en.html</loc><changefreq>daily</changefreq><priority>0.9</priority>'
+        '<xhtml:link rel="alternate" hreflang="zh-TW" href="https://ma.ysgi.co.jp/"/>'
+        '<xhtml:link rel="alternate" hreflang="en" href="https://ma.ysgi.co.jp/en.html"/></url>\n'
         '</urlset>\n')
     open("robots.txt", "w", encoding="utf-8").write(
-        "User-agent: *\nAllow: /\nSitemap: https://jpc.cc.cd/sitemap.xml\n")
+        "User-agent: *\nAllow: /\nDisallow: /p/\nSitemap: https://ma.ysgi.co.jp/sitemap.xml\n")
     print("built index.html + en.html + tw.html + sitemap.xml + robots.txt,", len(PROJECTS), "projects")
