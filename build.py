@@ -675,6 +675,7 @@ h2{font-family:"Songti TC","PMingLiU",serif;color:var(--navy)}
 .searchbar input,.searchbar select{padding:11px 14px;border:1px solid var(--line);border-radius:99px;font-size:15px;background:#fff}
 .searchbar input{flex:1;min-width:220px}
 @media(max-width:640px){.hero{padding:70px 0 60px}.hero h1{font-size:34px}.stats .wrap{grid-template-columns:repeat(2,1fr)}.photostrip{grid-template-columns:1fr}.photostrip img{height:170px}}
+.form form{display:grid;grid-template-columns:1fr 1fr;column-gap:18px}.form label{grid-column:span 1}.form form>div:last-of-type{grid-column:1/-1}.form button{grid-column:1/-1}.form p{grid-column:1/-1}@media(max-width:640px){.form form{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 """
 
@@ -702,6 +703,7 @@ EXTRA = {
          ("法規與申報先行","涉及安全保障等指定業種的事前申報在篩選階段先行確認；代收購、代管理以書面合同及適用法規為準。")],
   search_ph="搜尋專案：行業、地區、關鍵字…", sort0="排序：上架先後", sort1="參考價格：低→高", sort2="參考價格：高→低",
   fresh="近兩週上架", price_label="參考價格",
+  form=dict(name="稱呼 *",country="所在國家/地區",company="公司名稱",email="電郵",phone="電話（含國碼）",contact="其他聯絡方式（微信/LINE/WhatsApp）",buyer_type="買家類型",buyer_opts=["個人投資者","企業買家","投資基金","中介機構","其他"],note="電郵、電話、其他聯絡方式至少填一種。"),
   credits="照片：Wikimedia Commons（Tokyo Station City by Yoshiyuki Ito, CC BY-SA 3.0；Marunouchi, CC BY；Factory in Minasegawa by Syced, CC0；Tokyo Station Marunouchi Building by Wpcpey, CC BY 3.0），均為イメージ写真。"),
  "en": dict(
   stats_note="Listing count is the live on-platform figure; financials are seller-reported and not verified by the platform.",
@@ -717,6 +719,7 @@ EXTRA = {
          ("Regulation checked first","Prior notifications for designated sectors are checked at screening; managed structures follow a written agreement and applicable law.")],
   search_ph="Search listings: sector, region, keyword…", sort0="Sort: most recent", sort1="Reference price: low → high", sort2="Reference price: high → low",
   fresh="Listed in last 2 weeks", price_label="Reference price",
+  form=dict(name="Name *",country="Country / Region",company="Company",email="Email",phone="Phone (with country code)",contact="Other contact (WeChat / LINE / WhatsApp)",buyer_type="Buyer type",buyer_opts=["Individual investor","Corporate buyer","Investment fund","Intermediary","Other"],note="Please provide at least one of email, phone, or other contact."),
   credits="Photos: Wikimedia Commons (Tokyo Station City by Yoshiyuki Ito, CC BY-SA 3.0; Marunouchi, CC BY; Factory in Minasegawa by Syced, CC0; Tokyo Station Marunouchi Building by Wpcpey, CC BY 3.0). Illustrative photos only."),
 }
 EXTRA["zh"] = EXTRA["tw"]
@@ -748,7 +751,7 @@ FILTER_JS = "<script>\n(function(){\n  var DAY=86400000, now=Date.now();\n  var 
 # 表單接通（Tony 2026-12-23 已驗證：POST /api/inquiry → email + Telegram 機器人）
 # 此腳本原由 VPS 側注入，現烘焙進生成器，更新網站不得移除/改名欄位順序
 # （name/contact/budget/preference 按表單 input 順序取）。dataset.jpcWired 防重複綁定。
-INQUIRY_JS = '<script>(function(){var f=document.querySelector("#inquiry form");if(!f||f.dataset.jpcWired)return;var os=f.getAttribute("onsubmit")||"";if(f.getAttribute("action")||os.indexOf("return false")===-1)return;f.dataset.jpcWired="1";f.addEventListener("submit",function(ev){ev.preventDefault();var inputs=f.querySelectorAll("input,select,textarea");var fd=new FormData();fd.append("name",inputs[0]?inputs[0].value:"");fd.append("contact",inputs[1]?inputs[1].value:"");fd.append("budget",inputs[2]?inputs[2].value:"");fd.append("preference",inputs[3]?inputs[3].value:"");var btn=f.querySelector("button[type=submit]");var msg=f.querySelector(".jpc-msg");if(!msg){msg=document.createElement("p");msg.className="jpc-msg";msg.style.marginTop="12px";f.appendChild(msg);}if(btn)btn.disabled=true;msg.textContent=document.documentElement.lang==="en"?"Submitting…":"提交中…";fetch("/api/inquiry",{method:"POST",body:fd}).then(function(r){return r.json();}).then(function(d){if(d.status==="success"){msg.textContent=document.documentElement.lang==="en"?"Received. We will contact you based on your budget and preferences.":"登記已收到，我們會按您的預算與偏好聯絡您。";f.reset();}else{msg.textContent=d.message||(document.documentElement.lang==="en"?"Submission failed. Please try again later.":"提交失敗，請稍後再試。");}}).catch(function(){msg.textContent=document.documentElement.lang==="en"?"Submission failed. Please try again later.":"提交失敗，請稍後再試。";}).finally(function(){if(btn)btn.disabled=false;});});})();</script>'
+INQUIRY_JS = '<script>(function(){var f=document.querySelector("#inquiry form");if(!f||f.dataset.jpcWired)return;var os=f.getAttribute("onsubmit")||"";if(f.getAttribute("action")||os.indexOf("return false")===-1)return;f.dataset.jpcWired="1";f.addEventListener("submit",function(ev){ev.preventDefault();var fd=new FormData();["name","country","company","email","phone","contact","buyer_type","budget","preference"].forEach(function(k){var el=f.querySelector("[name="+k+"]");fd.append(k,el?el.value:"");});var btn=f.querySelector("button[type=submit]");var msg=f.querySelector(".jpc-msg");if(!msg){msg=document.createElement("p");msg.className="jpc-msg";msg.style.marginTop="12px";f.appendChild(msg);}if(btn)btn.disabled=true;msg.textContent=document.documentElement.lang==="en"?"Submitting…":"提交中…";fetch("/api/inquiry",{method:"POST",body:fd}).then(function(r){return r.json();}).then(function(d){if(d.status==="success"){msg.textContent=document.documentElement.lang==="en"?"Received. We will contact you based on your budget and preferences.":"登記已收到，我們會按您的預算與偏好聯絡您。";f.reset();}else{msg.textContent=d.message||(document.documentElement.lang==="en"?"Submission failed. Please try again later.":"提交失敗，請稍後再試。");}}).catch(function(){msg.textContent=document.documentElement.lang==="en"?"Submission failed. Please try again later.":"提交失敗，請稍後再試。";}).finally(function(){if(btn)btn.disabled=false;});});})();</script>'
 
 # 點「諮詢此專案」時把專案編號寫進偏好欄首行，表單欄位順序與 INQUIRY_JS 不動，
 # 後端收到的 preference 自帶專案標記，詢價才知道問的是哪一件。
@@ -824,6 +827,7 @@ def _page(code, t, cards, filterbar):
     steps = "".join(f'<div class="step"><b>STEP {n+1}</b><h3>{s[0]}</h3><p>{s[1]}</p></div>' for n, s in enumerate(t["steps"]))
     faq = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in t["faq"])
     budgets = "".join(f"<option>{b}</option>" for b in t["budgets"])
+    buyer_opts_html = "".join(f"<option>{b}</option>" for b in EXTRA[code]["form"]["buyer_opts"])
     x = EXTRA[code]
     stats_html = f'<div class="stats"><div class="wrap"><div class="stat"><b data-count="{len(PROJECTS)}">0</b><span>{x["stat1"]}</span></div><div class="stat"><b data-count="90">0</b><span>{x["stat2"]}</span></div><div class="stat"><b>{x["stat3b"]}</b><span>{x["stat3"]}</span></div><div class="stat"><b>{x["stat4b"]}</b><span>{x["stat4"]}</span></div><div class="note">{x["stats_note"]}</div></div></div>'
     strip_html = '<div class="photostrip">' + "".join(f'<figure><img loading="lazy" width="900" height="600" alt="{a}" src="{src}"><figcaption>{cap}<small>{x["img_note"]}</small></figcaption></figure>' for src,a,cap in x["strip"]) + '</div>'
@@ -865,10 +869,16 @@ def _page(code, t, cards, filterbar):
 <section id="faq" class="faq"><div class="wrap"><h2>{t['faq_h']}</h2>{faq}</div></section>
 <section id="inquiry"><div class="wrap"><div class="form"><h2>{t['form_h']}</h2><p>{t['form_p']}</p>
 <form onsubmit="return false">
-<label>{t['f_name']}</label><input type="text">
-<label>{t['f_contact']}</label><input type="text">
-<label>{t['f_budget']}</label><select>{budgets}</select>
-<label>{t['f_pref']}</label><textarea rows="3"></textarea>
+<div><label>{x['form']['name']}</label><input type="text" name="name" required></div>
+<div><label>{x['form']['country']}</label><input type="text" name="country"></div>
+<div><label>{x['form']['company']}</label><input type="text" name="company"></div>
+<div><label>{x['form']['email']}</label><input type="email" name="email"></div>
+<div><label>{x['form']['phone']}</label><input type="tel" name="phone"></div>
+<div><label>{x['form']['contact']}</label><input type="text" name="contact"></div>
+<p style="margin:8px 0 0;font-size:13px;color:#c9d4e4">{x['form']['note']}</p>
+<div><label>{x['form']['buyer_type']}</label><select name="buyer_type">{buyer_opts_html}</select></div>
+<div><label>{t['f_budget']}</label><select name="budget">{budgets}</select></div>
+<div><label>{t['f_pref']}</label><textarea rows="3" name="preference"></textarea></div>
 <button type="submit">{t['submit']}</button></form><p style="margin-top:14px;font-size:13px;color:#c9d4e4">{t.get('form_privacy','')}</p></div></div></section>
 <footer><div class="wrap"><p style="margin-bottom:14px"><a href="{home}">{home_label}</a> · <a href="#modes">{t['modes_h']}</a> · <a href="#projects">{t['proj_h']}</a> · <a href="#process">{t['proc_h']}</a> · <a href="#faq">{t['faq_h']}</a> · <a href="#inquiry">{t['cta1']}</a></p>{t['footer']}<br><span style="font-size:12px">{x['credits']}</span></div></footer>
 {FILTER_JS}{EXTRA_JS}{PREFILL_JS}{INQUIRY_JS}

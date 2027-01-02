@@ -93,6 +93,7 @@ h2{font-family:"Songti TC","PMingLiU",serif;color:var(--navy)}
 .searchbar input,.searchbar select{padding:11px 14px;border:1px solid var(--line);border-radius:99px;font-size:15px;background:#fff}
 .searchbar input{flex:1;min-width:220px}
 @media(max-width:640px){.hero{padding:70px 0 60px}.hero h1{font-size:34px}.stats .wrap{grid-template-columns:repeat(2,1fr)}.photostrip{grid-template-columns:1fr}.photostrip img{height:170px}}
+.form form{display:grid;grid-template-columns:1fr 1fr;column-gap:18px}.form label{grid-column:span 1}.form form>div:last-of-type{grid-column:1/-1}.form button{grid-column:1/-1}.form p{grid-column:1/-1}@media(max-width:640px){.form form{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head><body>
 <header><div class="wrap nav"><a class="logo" href="index.html" style="text-decoration:none;color:var(--ink)">扶桑<span>投資併購</span>平台</a>
@@ -578,10 +579,16 @@ h2{font-family:"Songti TC","PMingLiU",serif;color:var(--navy)}
 <section id="faq" class="faq"><div class="wrap"><h2>常見問題</h2><details><summary>外國資本可以投資日本企業嗎？</summary><p>可以。原則上不受限制，涉及安全保障等指定業種時需事前申報，我們在篩選階段先行確認。</p></details><details><summary>合作方式有哪些？</summary><p>股權收購、增資入股、業務合作、合資、代收購代管理等均可，按專案情況靈活設計，不拘一格。</p></details><details><summary>費用如何收取？</summary><p>按合作方式與專案規模在委託前書面確認，無隱藏費用。</p></details><details><summary>為什麼專案不寫公司名？</summary><p>日本企業轉讓重視保密，公開實名會傷害企業價值。確認意向後一對一披露，這是賣方願意拿出好專案的前提。</p></details></div></section>
 <section id="inquiry"><div class="wrap"><div class="form"><h2>登記投資需求</h2><p>填寫後我們按您的預算與偏好推送匹配專案。資訊嚴格保密。</p>
 <form onsubmit="return false">
-<label>稱呼</label><input type="text">
-<label>聯絡方式（電郵或微信）</label><input type="text">
-<label>投資預算</label><select><option>1,000萬日圓以下</option><option>1,000萬–3,000萬日圓</option><option>3,000萬–5,000萬日圓</option><option>5,000萬–1億日圓</option><option>1億–3億日圓</option><option>3億日圓以上</option><option>不限，看專案</option></select>
-<label>偏好行業與地區</label><textarea rows="3"></textarea>
+<div><label>稱呼 *</label><input type="text" name="name" required></div>
+<div><label>所在國家/地區</label><input type="text" name="country"></div>
+<div><label>公司名稱</label><input type="text" name="company"></div>
+<div><label>電郵</label><input type="email" name="email"></div>
+<div><label>電話（含國碼）</label><input type="tel" name="phone"></div>
+<div><label>其他聯絡方式（微信/LINE/WhatsApp）</label><input type="text" name="contact"></div>
+<p style="margin:8px 0 0;font-size:13px;color:#c9d4e4">電郵、電話、其他聯絡方式至少填一種。</p>
+<div><label>買家類型</label><select name="buyer_type"><option>個人投資者</option><option>企業買家</option><option>投資基金</option><option>中介機構</option><option>其他</option></select></div>
+<div><label>投資預算</label><select name="budget"><option>1,000萬日圓以下</option><option>1,000萬–3,000萬日圓</option><option>3,000萬–5,000萬日圓</option><option>5,000萬–1億日圓</option><option>1億–3億日圓</option><option>3億日圓以上</option><option>不限，看專案</option></select></div>
+<div><label>偏好行業與地區</label><textarea rows="3" name="preference"></textarea></div>
 <button type="submit">提交登記</button></form><p style="margin-top:14px;font-size:13px;color:#c9d4e4">您提交的資訊僅用於回覆本次諮詢，不會用於其他目的，也不會提供給第三方。</p></div></div></section>
 <footer><div class="wrap"><p style="margin-bottom:14px"><a href="index.html">首頁</a> · <a href="#modes">合作方式靈活多變</a> · <a href="#projects">精選專案</a> · <a href="#process">對接流程</a> · <a href="#faq">常見問題</a> · <a href="#inquiry">登記投資需求</a></p>扶桑投資併購平台 · 東京 · 營運：<a href="https://ysgi.co.jp/">吉源株式会社</a><br>本平台由吉源株式会社營運，提供專案資訊對接與投資支援服務。專案為匿名概要，財務數據為賣方申報、未經本平台驗證，專案可能已撤下或條件已變更；本站內容不構成投資要約或收益承諾。中文盡職調查結論為資料整理與翻譯，不替代律師、稅理士等專業意見。代收購、代管理等合作以雙方書面合同及適用法規、所需申報/許可為準，費用於委託前書面確認。<br><span style="font-size:12px">照片：Wikimedia Commons（Tokyo Station City by Yoshiyuki Ito, CC BY-SA 3.0；Marunouchi, CC BY；Factory in Minasegawa by Syced, CC0；Tokyo Station Marunouchi Building by Wpcpey, CC BY 3.0），均為イメージ写真。</span></div></footer>
 <script>
@@ -644,5 +651,5 @@ h2{font-family:"Songti TC","PMingLiU",serif;color:var(--navy)}
   });
 })();
 </script>
-<script>(function(){var f=document.querySelector("#inquiry form");if(!f||f.dataset.jpcWired)return;var os=f.getAttribute("onsubmit")||"";if(f.getAttribute("action")||os.indexOf("return false")===-1)return;f.dataset.jpcWired="1";f.addEventListener("submit",function(ev){ev.preventDefault();var inputs=f.querySelectorAll("input,select,textarea");var fd=new FormData();fd.append("name",inputs[0]?inputs[0].value:"");fd.append("contact",inputs[1]?inputs[1].value:"");fd.append("budget",inputs[2]?inputs[2].value:"");fd.append("preference",inputs[3]?inputs[3].value:"");var btn=f.querySelector("button[type=submit]");var msg=f.querySelector(".jpc-msg");if(!msg){msg=document.createElement("p");msg.className="jpc-msg";msg.style.marginTop="12px";f.appendChild(msg);}if(btn)btn.disabled=true;msg.textContent=document.documentElement.lang==="en"?"Submitting…":"提交中…";fetch("/api/inquiry",{method:"POST",body:fd}).then(function(r){return r.json();}).then(function(d){if(d.status==="success"){msg.textContent=document.documentElement.lang==="en"?"Received. We will contact you based on your budget and preferences.":"登記已收到，我們會按您的預算與偏好聯絡您。";f.reset();}else{msg.textContent=d.message||(document.documentElement.lang==="en"?"Submission failed. Please try again later.":"提交失敗，請稍後再試。");}}).catch(function(){msg.textContent=document.documentElement.lang==="en"?"Submission failed. Please try again later.":"提交失敗，請稍後再試。";}).finally(function(){if(btn)btn.disabled=false;});});})();</script>
+<script>(function(){var f=document.querySelector("#inquiry form");if(!f||f.dataset.jpcWired)return;var os=f.getAttribute("onsubmit")||"";if(f.getAttribute("action")||os.indexOf("return false")===-1)return;f.dataset.jpcWired="1";f.addEventListener("submit",function(ev){ev.preventDefault();var fd=new FormData();["name","country","company","email","phone","contact","buyer_type","budget","preference"].forEach(function(k){var el=f.querySelector("[name="+k+"]");fd.append(k,el?el.value:"");});var btn=f.querySelector("button[type=submit]");var msg=f.querySelector(".jpc-msg");if(!msg){msg=document.createElement("p");msg.className="jpc-msg";msg.style.marginTop="12px";f.appendChild(msg);}if(btn)btn.disabled=true;msg.textContent=document.documentElement.lang==="en"?"Submitting…":"提交中…";fetch("/api/inquiry",{method:"POST",body:fd}).then(function(r){return r.json();}).then(function(d){if(d.status==="success"){msg.textContent=document.documentElement.lang==="en"?"Received. We will contact you based on your budget and preferences.":"登記已收到，我們會按您的預算與偏好聯絡您。";f.reset();}else{msg.textContent=d.message||(document.documentElement.lang==="en"?"Submission failed. Please try again later.":"提交失敗，請稍後再試。");}}).catch(function(){msg.textContent=document.documentElement.lang==="en"?"Submission failed. Please try again later.":"提交失敗，請稍後再試。";}).finally(function(){if(btn)btn.disabled=false;});});})();</script>
 </body></html>
