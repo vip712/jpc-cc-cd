@@ -636,6 +636,46 @@ section{padding:64px 0}h2{font-size:30px;margin-bottom:12px}
 footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-size:14px}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px;align-items:center}.fbtn{border:1px solid var(--line);background:#fff;color:var(--ink);padding:7px 16px;border-radius:99px;cursor:pointer;font-size:14px}.fbtn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 @media(max-width:640px){.hero h1{font-size:30px}.nav{height:auto;padding:10px 0;flex-wrap:wrap;gap:6px}.nav a{margin-left:12px;font-size:14px}.logo{font-size:17px}section{padding:44px 0}}
+
+/* 2027-01-03 改版：深藍+金、照片 hero、數字條、把關專節（Tony 批准預覽版後上線） */
+:root{--navy:#12263f;--gold:#c9a45c}
+header{background:rgba(18,38,63,.97);border-bottom:2px solid var(--gold)}
+.logo{color:#fff!important}.nav a{color:#fff}
+.hero{position:relative;padding:110px 0 90px;color:#fff;background:linear-gradient(100deg,rgba(10,24,42,.93) 30%,rgba(10,24,42,.55) 65%,rgba(10,24,42,.25)),url('assets/hero-tokyo.webp') center/cover no-repeat}
+.hero .kicker{color:var(--gold)}
+.hero h1{font-family:"Songti TC","PMingLiU",serif;font-size:52px;letter-spacing:.04em;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+.hero p{color:#e8edf3;font-size:19px}
+.hero .wrap>*{animation:rise .9s ease both}
+.hero .wrap>*:nth-child(2){animation-delay:.12s}.hero .wrap>*:nth-child(3){animation-delay:.24s}.hero .wrap>*:nth-child(4){animation-delay:.36s}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.btn{transition:transform .18s,box-shadow .18s}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,0,0,.25)}
+.btn.ghost{border-color:#fff;color:#fff;background:rgba(255,255,255,.08)}
+.stats{background:var(--navy);color:#fff;border-top:1px solid rgba(201,164,92,.5)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:26px 20px;text-align:center}
+.stat b{display:block;font-size:34px;color:var(--gold);font-family:Georgia,serif}
+.stat span{font-size:14px;color:#cfd9e6}
+.stats .note{grid-column:1/-1;font-size:12px;color:#93a5ba}
+h2{font-family:"Songti TC","PMingLiU",serif;color:var(--navy)}
+.card{transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(18,38,63,.14)}
+.proj .meta{border-top:1px dashed var(--line);padding-top:12px}
+.fresh{display:inline-block;background:#1e7d4f;color:#fff;font-size:12px;font-weight:700;padding:2px 10px;border-radius:99px;margin:0 6px 12px 0}
+.photostrip{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:34px 0 6px}
+.photostrip figure{margin:0;overflow:hidden;border-radius:10px;position:relative}
+.photostrip img{width:100%;height:210px;object-fit:cover;display:block;transition:transform .5s}
+.photostrip figure:hover img{transform:scale(1.04)}
+.photostrip figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 14px 10px;color:#fff;font-weight:700;background:linear-gradient(transparent,rgba(10,24,42,.85))}
+.photostrip figcaption small{display:block;font-weight:400;font-size:12px;color:#d7e0ec}
+.guard{background:var(--navy);color:#e8edf3}
+.guard h2{color:#fff}.guard .sub{color:#b9c7d8}
+.guard .grid .card{background:rgba(255,255,255,.05);border-color:rgba(201,164,92,.45);color:#e8edf3}
+.guard .card h3{color:var(--gold)}.guard .card p{color:#cfd9e6}
+.steps .step{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:8px;padding:20px}
+.searchbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.searchbar input,.searchbar select{padding:11px 14px;border:1px solid var(--line);border-radius:99px;font-size:15px;background:#fff}
+.searchbar input{flex:1;min-width:220px}
+@media(max-width:640px){.hero{padding:70px 0 60px}.hero h1{font-size:34px}.stats .wrap{grid-template-columns:repeat(2,1fr)}.photostrip{grid-template-columns:1fr}.photostrip img{height:170px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 """
 
 
@@ -644,6 +684,63 @@ _TW = str.maketrans({"约":"約","亿":"億","万":"萬","营":"營","业":"業"
  "后":"後","经":"經","报":"報","竞":"競","决":"決","标":"標","参":"參","考":"考","个":"個","为":"為","与":"與","这":"這","国":"國","时":"時","对":"對","开":"開","进":"進","还":"還","过":"過","现":"現","发":"發","点":"點","门":"門","问":"問","买":"買","卖":"賣","读":"讀","说":"說","话":"話","语":"語","谁":"誰","谢":"謝","请":"請","让":"讓","给":"給","从":"從","么":"麼","样":"樣","将":"將","应":"應","该":"該","当":"當","总":"總","机":"機","术":"術","权":"權","证":"證","识":"識","设":"設","许":"許","诉":"訴","论":"論","议":"議","记":"記","讲":"講","课":"課","谈":"談","财":"財","责":"責","败":"敗","账":"賬","货":"貨","质":"質","贩":"販","贪":"貪","贫":"貧","购":"購","贴":"貼","贵":"貴","贷":"貸","贸":"貿","费":"費","贺":"賀","贼":"賊","赁":"賃","赋":"賦","赌":"賭","赎":"贖","赏":"賞","赐":"賜","赖":"賴","赚":"賺","赛":"賽","赞":"讚","赠":"贈","赢":"贏","赶":"趕","趋":"趨","跃":"躍","践":"踐","踪":"蹤","车":"車","轨":"軌","军":"軍","轩":"軒","轮":"輪","软":"軟","轰":"轟","轴":"軸","轻":"輕","载":"載","轿":"轎","较":"較","辅":"輔","辆":"輛","辈":"輩","辉":"輝","辊":"輥","辐":"輻","辑":"輯","输":"輸","辖":"轄","辗":"輾","辘":"轆","辙":"轍","辞":"辭","辟":"闢","办":"辦","辩":"辯","农":"農","边":"邊","辽":"遼","达":"達","迁":"遷","迈":"邁","运":"運","远":"遠","违":"違","连":"連","迟":"遲","迪":"迪","述":"述","迹":"跡","追":"追","适":"適","逃":"逃","选":"選","逊":"遜","递":"遞","途":"途","逗":"逗","这":"這","逻":"邏","逼":"逼","逾":"逾","遁":"遁","遂":"遂","遇":"遇","遗":"遺","遥":"遙","适":"適","迟":"遲","遵":"遵","迁":"遷","选":"選","辽":"遼","避":"避","邀":"邀","迈":"邁","还":"還","边":"邊","邓":"鄧","邮":"郵","邻":"鄰",
  "亏":"虧","损":"損","额":"額","现":"現","纯":"純","负":"負","债":"債","务":"務","员":"員","厂":"廠","场":"場","园":"園","医":"醫","疗":"療","护":"護","药":"藥","剂":"劑","卫":"衛","产":"產","业":"業","农":"農","渔":"漁","矿":"礦","钢":"鋼","铁":"鐵","铝":"鋁","铜":"銅","银":"銀","锌":"鋅","锡":"錫","铅":"鉛","铸":"鑄","锻":"鍛","焊":"焊","涂":"塗","装":"裝","饰":"飾","纺":"紡","织":"織","缝":"縫","纸":"紙","浆":"漿","胶":"膠","塑":"塑","玻":"玻","璃":"璃","窑":"窯","砖":"磚","瓦":"瓦","仓":"倉","储":"儲","运":"運","输":"輸","递":"遞","邮":"郵","电":"電","话":"話","网":"網","络":"絡","软":"軟","硬":"硬","盘":"盤","显":"顯","屏":"屏","键":"鍵","鼠":"鼠","标":"標","签":"籤","册":"冊","页":"頁","码":"碼","编":"編","辑":"輯","译":"譯","释":"釋","录":"錄","摄":"攝","影":"影","视":"視","频":"頻","声":"聲","乐":"樂","剧":"劇","戏":"戲","艺":"藝","术":"術","画":"畫","书":"書","诗":"詩","词":"詞","赋":"賦","颂":"頌","赞":"讚","礼":"禮","仪":"儀","庆":"慶","节":"節","假":"假","休":"休","闲":"閒","娱":"娛","欢":"歡","喜":"喜","忧":"憂","愁":"愁","恼":"惱","怒":"怒","惧":"懼","惊":"驚","讶":"訝","叹":"嘆","咏":"詠"})
 def tw(x): return x.translate(_TW).replace("日元", "日圓")
+
+
+# 2027-01-03 改版區塊（數字條/照片帶/把關專節/搜尋），繁英同步，數字為真實口徑
+EXTRA = {
+ "tw": dict(
+  stats_note="在架專案數為平台即時上架口徑；財務數字為賣方申報、未經本平台驗證。",
+  stat1="在架專案（件）", stat2="天自動下架・確保新鮮", stat3b="中英", stat3="雙語對接・中文盡調結論", stat4b="東京", stat4="吉源株式会社營運",
+  strip=[("assets/factory.webp","日本製造業現場","製造・建設"),("assets/marunouchi.webp","東京丸之內商業區","東京・商業服務"),("assets/tokyo-night.webp","東京站夜景","醫療・福祉・食品")],
+  img_note="イメージ写真，非專案實拍",
+  guard_h="我們的把關", guard_sub="不靠口號，靠規矩。以下每一條都寫在本站的披露裡，也落實在對接流程中。",
+  guard=[("匿名概要","專案不公開公司實名，確認投資意向後一對一披露，保護企業價值與賣方隱私。"),
+         ("賣方申報・未驗證","財務數字為賣方申報口徑、未經本平台驗證；異常低價與債務風險在卡片中明示需核實。"),
+         ("90 天自動下架","僅保留最近 90 天上架的專案，滿期自動下架，避免拿舊案件充數。"),
+         ("費用書面確認","合作方式與費用於委託前書面確認，無隱藏費用；本站內容不構成投資要約或收益承諾。"),
+         ("中文盡調結論","核查財務與風險並出具中文結論；結論為資料整理與翻譯，不替代律師、稅理士等專業意見。"),
+         ("法規與申報先行","涉及安全保障等指定業種的事前申報在篩選階段先行確認；代收購、代管理以書面合同及適用法規為準。")],
+  search_ph="搜尋專案：行業、地區、關鍵字…", sort0="排序：上架先後", sort1="參考價格：低→高", sort2="參考價格：高→低",
+  fresh="近兩週上架", price_label="參考價格",
+  credits="照片：Wikimedia Commons（Tokyo Station City by Yoshiyuki Ito, CC BY-SA 3.0；Marunouchi, CC BY；Factory in Minasegawa by Syced, CC0；Tokyo Station Marunouchi Building by Wpcpey, CC BY 3.0），均為イメージ写真。"),
+ "en": dict(
+  stats_note="Listing count is the live on-platform figure; financials are seller-reported and not verified by the platform.",
+  stat1="live listings", stat2="days, then auto-delisted", stat3b="EN / 中文", stat3="bilingual matching & DD summaries", stat4b="Tokyo", stat4="operated by Yoshigen Co., Ltd.",
+  strip=[("assets/factory.webp","Japanese manufacturing site","Manufacturing & Construction"),("assets/marunouchi.webp","Marunouchi, Tokyo","Tokyo · Business Services"),("assets/tokyo-night.webp","Tokyo Station at night","Medical, Welfare & Food")],
+  img_note="Illustrative photo — not an actual listing",
+  guard_h="How we keep it rigorous", guard_sub="Rules, not slogans. Each point below is stated in this site's disclosures and applied in our process.",
+  guard=[("Anonymized summaries","Company names are not published. They are disclosed one-to-one after interest is confirmed, protecting business value and seller privacy."),
+         ("Seller-reported, unverified","Financials are seller-reported and not verified by the platform; unusually low prices and debt risks are flagged on the card for verification."),
+         ("90-day auto-delisting","Only listings from the last 90 days are kept; expired listings are removed automatically, so stale deals never pad the count."),
+         ("Fees confirmed in writing","Structure and fees are confirmed in writing before engagement, with no hidden fees. Nothing here is an offer to invest or a promise of returns."),
+         ("English DD summaries","We review financials and risks and summarise in English; summaries are compilations and translations and do not replace lawyers or tax accountants."),
+         ("Regulation checked first","Prior notifications for designated sectors are checked at screening; managed structures follow a written agreement and applicable law.")],
+  search_ph="Search listings: sector, region, keyword…", sort0="Sort: most recent", sort1="Reference price: low → high", sort2="Reference price: high → low",
+  fresh="Listed in last 2 weeks", price_label="Reference price",
+  credits="Photos: Wikimedia Commons (Tokyo Station City by Yoshiyuki Ito, CC BY-SA 3.0; Marunouchi, CC BY; Factory in Minasegawa by Syced, CC0; Tokyo Station Marunouchi Building by Wpcpey, CC BY 3.0). Illustrative photos only."),
+}
+EXTRA["zh"] = EXTRA["tw"]
+
+EXTRA_JS = """<script>
+(function(){
+  document.querySelectorAll('[data-count]').forEach(function(el){
+    var target=+el.dataset.count,t0=null;
+    function tick(t){if(!t0)t0=t;var p=Math.min((t-t0)/1100,1);el.textContent=Math.round(target*p);if(p<1)requestAnimationFrame(tick);}
+    requestAnimationFrame(tick);
+  });
+  var en=document.documentElement.lang==='en';
+  var cards=[].slice.call(document.querySelectorAll('.proj')), now=Date.now();
+  cards.forEach(function(c){
+    var d=Date.parse(c.dataset.date+'T00:00:00+09:00');
+    if(!isNaN(d)&&now-d<=14*86400000){var b=document.createElement('span');b.className='fresh';b.textContent=en?'Listed in last 2 weeks':'近兩週上架';c.firstElementChild.appendChild(b);}
+  });
+  var q=document.getElementById('q'),sort=document.getElementById('sort'),grid=document.getElementById('pgrid');
+  function price(c){var lines=c.querySelector('.meta').innerHTML.split('<br>');var t='';lines.forEach(function(L){if(L.indexOf('參考價格')>-1||L.indexOf('Reference price')>-1)t=L;});var n=parseFloat(t.replace(/[^0-9.]/g,''));if(isNaN(n))return 1e18;if(t.indexOf('億')>-1)return n*1e8;if(t.indexOf('萬')>-1)return n*1e4;if(t.indexOf('M')>-1)return n*1e6;if(t.indexOf('K')>-1)return n*1e3;return n;}
+  if(q)q.addEventListener('input',function(){var v=q.value.trim().toLowerCase();cards.forEach(function(c){c.style.display=(!v||c.textContent.toLowerCase().indexOf(v)>-1)?'':'none';});});
+  if(sort)sort.addEventListener('change',function(){var arr=cards.slice();if(sort.value==='price-asc')arr.sort(function(a,b){return price(a)-price(b)});if(sort.value==='price-desc')arr.sort(function(a,b){return price(b)-price(a)});arr.forEach(function(c){grid.appendChild(c)});});
+})();
+</script>
+"""
 
 FILTER_JS = "<script>\n(function(){\n  var DAY=86400000, now=Date.now();\n  var cards=[].slice.call(document.querySelectorAll('.proj'));\n  // 上架滿90天自動下架\n  cards.forEach(function(c){\n    var d=Date.parse(c.dataset.date+'T00:00:00+09:00');\n    if(!isNaN(d) && now-d>90*DAY){ c.remove(); }\n  });\n  cards=[].slice.call(document.querySelectorAll('.proj'));\n  var count=document.getElementById('pcount');\n  function show(cat){\n    var n=0;\n    cards.forEach(function(c){\n      var ok=(cat==='all'||c.dataset.cat===cat);\n      c.style.display=ok?'':'none'; if(ok)n++;\n    });\n    if(count)count.textContent=document.documentElement.lang==='en'?(n+' listings'):('共 '+n+' 個專案');\n  }\n  document.querySelectorAll('.fbtn').forEach(function(b){\n    b.addEventListener('click',function(){\n      document.querySelectorAll('.fbtn').forEach(function(x){x.classList.remove('on')});\n      b.classList.add('on'); show(b.dataset.f);\n    });\n  });\n  show('all');\n})();\n</script>\n"
 
@@ -727,6 +824,11 @@ def _page(code, t, cards, filterbar):
     steps = "".join(f'<div class="step"><b>STEP {n+1}</b><h3>{s[0]}</h3><p>{s[1]}</p></div>' for n, s in enumerate(t["steps"]))
     faq = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in t["faq"])
     budgets = "".join(f"<option>{b}</option>" for b in t["budgets"])
+    x = EXTRA[code]
+    stats_html = f'<div class="stats"><div class="wrap"><div class="stat"><b data-count="{len(PROJECTS)}">0</b><span>{x["stat1"]}</span></div><div class="stat"><b data-count="90">0</b><span>{x["stat2"]}</span></div><div class="stat"><b>{x["stat3b"]}</b><span>{x["stat3"]}</span></div><div class="stat"><b>{x["stat4b"]}</b><span>{x["stat4"]}</span></div><div class="note">{x["stats_note"]}</div></div></div>'
+    strip_html = '<div class="photostrip">' + "".join(f'<figure><img loading="lazy" width="900" height="600" alt="{a}" src="{src}"><figcaption>{cap}<small>{x["img_note"]}</small></figcaption></figure>' for src,a,cap in x["strip"]) + '</div>'
+    guard_html = f'<section class="guard"><div class="wrap"><h2>{x["guard_h"]}</h2><p class="sub">{x["guard_sub"]}</p><div class="grid">' + "".join(f'<div class="card"><h3>{h}</h3><p>{d}</p></div>' for h,d in x["guard"]) + '</div></div></section>'
+    search_html = f'<div class="searchbar"><input id="q" type="search" placeholder="{x["search_ph"]}"><select id="sort"><option value="">{x["sort0"]}</option><option value="price-asc">{x["sort1"]}</option><option value="price-desc">{x["sort2"]}</option></select></div>'
     brand_html = t["brand"].replace("投资并购", "<span>投资并购</span>").replace("投資併購", "<span>投資併購</span>").replace("Japan M&A", "<span>Japan M&A</span>")
     home = "en.html" if code == "en" else "index.html"
     home_label = "Home" if code == "en" else "首頁"
@@ -754,10 +856,12 @@ def _page(code, t, cards, filterbar):
 <h1>{t['h1']}</h1><p>{t['lead']}</p>
 <div class="btns"><a class="btn primary" href="#inquiry">{t['cta1']}</a><a class="btn ghost" href="#projects">{t['cta2']}</a></div>
 </div></div>
+{stats_html}
 <section id="modes"><div class="wrap"><h2>{t['modes_h']}</h2><p class="sub">{t['modes_sub']}</p>
-<div class="grid">{modes}</div></div></section>
+<div class="grid">{modes}</div>{strip_html}</div></section>
 <section id="projects" style="background:#f3ead9"><div class="wrap"><h2>{t['proj_h']}</h2><p class="sub">{t['proj_sub']}</p>
-{filterbar}<div class="grid" id="pgrid">{cards}</div></div></section>
+{search_html}{filterbar}<div class="grid" id="pgrid">{cards}</div></div></section>
+{guard_html}
 <section id="process"><div class="wrap"><h2>{t['proc_h']}</h2><div class="steps">{steps}</div></div></section>
 <section id="faq" class="faq"><div class="wrap"><h2>{t['faq_h']}</h2>{faq}</div></section>
 <section id="inquiry"><div class="wrap"><div class="form"><h2>{t['form_h']}</h2><p>{t['form_p']}</p>
@@ -767,8 +871,8 @@ def _page(code, t, cards, filterbar):
 <label>{t['f_budget']}</label><select>{budgets}</select>
 <label>{t['f_pref']}</label><textarea rows="3"></textarea>
 <button type="submit">{t['submit']}</button></form><p style="margin-top:14px;font-size:13px;color:#c9d4e4">{t.get('form_privacy','')}</p></div></div></section>
-<footer><div class="wrap"><p style="margin-bottom:14px"><a href="{home}">{home_label}</a> · <a href="#modes">{t['modes_h']}</a> · <a href="#projects">{t['proj_h']}</a> · <a href="#process">{t['proc_h']}</a> · <a href="#faq">{t['faq_h']}</a> · <a href="#inquiry">{t['cta1']}</a></p>{t['footer']}</div></footer>
-{FILTER_JS}{PREFILL_JS}{INQUIRY_JS}
+<footer><div class="wrap"><p style="margin-bottom:14px"><a href="{home}">{home_label}</a> · <a href="#modes">{t['modes_h']}</a> · <a href="#projects">{t['proj_h']}</a> · <a href="#process">{t['proc_h']}</a> · <a href="#faq">{t['faq_h']}</a> · <a href="#inquiry">{t['cta1']}</a></p>{t['footer']}<br><span style="font-size:12px">{x['credits']}</span></div></footer>
+{FILTER_JS}{EXTRA_JS}{PREFILL_JS}{INQUIRY_JS}
 </body></html>"""
 
 if __name__ == "__main__":
