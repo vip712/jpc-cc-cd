@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://ma.ysgi.co.jp/</loc><changefreq>daily</changefreq><priority>1.0</priority><xhtml:link rel="alternate" hreflang="zh-TW" href="https://ma.ysgi.co.jp/"/><xhtml:link rel="alternate" hreflang="en" href="https://ma.ysgi.co.jp/en.html"/></url>
-  <url><loc>https://ma.ysgi.co.jp/en.html</loc><changefreq>daily</changefreq><priority>0.9</priority><xhtml:link rel="alternate" hreflang="zh-TW" href="https://ma.ysgi.co.jp/"/><xhtml:link rel="alternate" hreflang="en" href="https://ma.ysgi.co.jp/en.html"/></url>
+  <url><loc>https://ma.jppp.jp/</loc><changefreq>daily</changefreq><priority>1.0</priority><xhtml:link rel="alternate" hreflang="zh-TW" href="https://ma.jppp.jp/"/><xhtml:link rel="alternate" hreflang="en" href="https://ma.jppp.jp/en.html"/></url>
+  <url><loc>https://ma.jppp.jp/en.html</loc><changefreq>daily</changefreq><priority>0.9</priority><xhtml:link rel="alternate" hreflang="zh-TW" href="https://ma.jppp.jp/"/><xhtml:link rel="alternate" hreflang="en" href="https://ma.jppp.jp/en.html"/></url>
 </urlset>

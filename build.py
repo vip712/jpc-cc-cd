@@ -731,16 +731,16 @@ def _page(code, t, cards, filterbar):
     home = "en.html" if code == "en" else "index.html"
     home_label = "Home" if code == "en" else "首頁"
     lang_link = '<a href="index.html">繁體中文</a>' if code == "en" else '<a href="en.html">English</a>'
-    canon = "https://ma.ysgi.co.jp/en.html" if code == "en" else "https://ma.ysgi.co.jp/"
+    canon = "https://ma.jppp.jp/en.html" if code == "en" else "https://ma.jppp.jp/"
     return f"""<!DOCTYPE html>
 <html lang="{t['lang']}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{t['title']}</title>
 <meta name="description" content="{t['lead'][:110]}">
 <link rel="canonical" href="{canon}">
-<link rel="alternate" hreflang="zh-TW" href="https://ma.ysgi.co.jp/">
-<link rel="alternate" hreflang="en" href="https://ma.ysgi.co.jp/en.html">
-<link rel="alternate" hreflang="x-default" href="https://ma.ysgi.co.jp/">
+<link rel="alternate" hreflang="zh-TW" href="https://ma.jppp.jp/">
+<link rel="alternate" hreflang="en" href="https://ma.jppp.jp/en.html">
+<link rel="alternate" hreflang="x-default" href="https://ma.jppp.jp/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{t['brand']}">
 <meta property="og:title" content="{t['title']}">
@@ -783,13 +783,13 @@ if __name__ == "__main__":
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
         'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
-        '  <url><loc>https://ma.ysgi.co.jp/</loc><changefreq>daily</changefreq><priority>1.0</priority>'
-        '<xhtml:link rel="alternate" hreflang="zh-TW" href="https://ma.ysgi.co.jp/"/>'
-        '<xhtml:link rel="alternate" hreflang="en" href="https://ma.ysgi.co.jp/en.html"/></url>\n'
-        '  <url><loc>https://ma.ysgi.co.jp/en.html</loc><changefreq>daily</changefreq><priority>0.9</priority>'
-        '<xhtml:link rel="alternate" hreflang="zh-TW" href="https://ma.ysgi.co.jp/"/>'
-        '<xhtml:link rel="alternate" hreflang="en" href="https://ma.ysgi.co.jp/en.html"/></url>\n'
+        '  <url><loc>https://ma.jppp.jp/</loc><changefreq>daily</changefreq><priority>1.0</priority>'
+        '<xhtml:link rel="alternate" hreflang="zh-TW" href="https://ma.jppp.jp/"/>'
+        '<xhtml:link rel="alternate" hreflang="en" href="https://ma.jppp.jp/en.html"/></url>\n'
+        '  <url><loc>https://ma.jppp.jp/en.html</loc><changefreq>daily</changefreq><priority>0.9</priority>'
+        '<xhtml:link rel="alternate" hreflang="zh-TW" href="https://ma.jppp.jp/"/>'
+        '<xhtml:link rel="alternate" hreflang="en" href="https://ma.jppp.jp/en.html"/></url>\n'
         '</urlset>\n')
     open("robots.txt", "w", encoding="utf-8").write(
-        "User-agent: *\nAllow: /\nDisallow: /p/\nSitemap: https://ma.ysgi.co.jp/sitemap.xml\n")
+        "User-agent: *\nAllow: /\nDisallow: /p/\nSitemap: https://ma.jppp.jp/sitemap.xml\n")
     print("built index.html + en.html + tw.html + sitemap.xml + robots.txt,", len(PROJECTS), "projects")
