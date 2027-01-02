@@ -1448,5 +1448,115 @@
   "profit": "Operating profit not disclosed",
   "price": "¥18M",
   "note": "Capital-region apparel and brand-goods reuse company operating stores and e-commerce, priced low relative to revenue; operating profit and net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P146",
+  "ind": "Residential construction",
+  "region": "Kanto",
+  "title": "Custom homes, real estate & renovation company (experienced architects)",
+  "rev": "¥500M-1B",
+  "profit": "¥10M-20M",
+  "price": "¥40M",
+  "note": "North Kanto custom-home, real estate and renovation company with experienced architects on staff, priced at roughly 2-4x operating profit; net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P147",
+  "ind": "IT services",
+  "region": "Tokyo",
+  "title": "Social-infrastructure SES business (80 hires/year in Tohoku)",
+  "rev": "¥300M-500M",
+  "profit": "¥10M-20M",
+  "price": "¥100M",
+  "note": "Tokyo SES company hiring about 80 people a year in the Tohoku region, focused on social-infrastructure projects; asking multiple is on the high side and net assets are not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P148",
+  "ind": "Logistics & transport",
+  "region": "Osaka",
+  "title": "Heavy-vehicle & trailer trucking company (10+ drivers)",
+  "rev": "¥200M-300M",
+  "profit": "¥0-3M",
+  "price": "¥11M",
+  "note": "Osaka trucking company centred on large vehicles and trailers with more than ten drivers; low asking price but thin profit, vehicle ownership structure to be verified. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P149",
+  "ind": "Health equipment manufacturing",
+  "region": "Kansai",
+  "title": "Health-appliance brand (niche leader in its category)",
+  "rev": "¥100M-200M",
+  "profit": "¥20M-50M",
+  "price": "¥115M",
+  "note": "Kansai health-appliance brand holding a niche-top position in its category with high margins; net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P150",
+  "ind": "Auto services",
+  "region": "Osaka",
+  "title": "Auto sales, bodywork, painting & maintenance factory",
+  "rev": "¥200M-300M",
+  "profit": "¥5M-10M",
+  "price": "¥50M",
+  "note": "Osaka vehicle body factory providing auto sales, panel beating, painting and maintenance in one place; asking multiple is on the high side and net assets are not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P151",
+  "ind": "Welfare services",
+  "region": "Hokkaido",
+  "title": "EC & welfare business, corporate transfer (3 years of growth, manualised)",
+  "rev": "¥1B-2B",
+  "profit": "¥20M-50M",
+  "price": "¥200M",
+  "note": "Hokkaido e-commerce and welfare business offered as a corporate transfer, with three consecutive years of revenue and profit growth and manualised operations; net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P152",
+  "ind": "IT services",
+  "region": "Kanto",
+  "title": "Systems development company (broad client base, stable revenue)",
+  "rev": "¥300M-500M",
+  "profit": "¥50M-100M",
+  "price": "¥300M",
+  "note": "Kanto systems development company with a broad client base and stable revenue, priced at roughly 3-6x operating profit; net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P153",
+  "ind": "E-commerce retail",
+  "region": "Tokyo",
+  "title": "Web operations, subscription EC & overseas sales support (15+ years)",
+  "rev": "¥100M-200M",
+  "profit": "¥50M-100M",
+  "price": "¥110M",
+  "note": "Tokyo company running web operations, subscription e-commerce and overseas sales support for over 15 years, revenue about ¥160M; margin looks high and net assets are not disclosed, to be verified closely. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P154",
+  "ind": "Civil engineering",
+  "region": "Kyushu & Okinawa",
+  "title": "Civil engineering company (debt-free, sound finances)",
+  "rev": "¥300M-500M",
+  "profit": "¥20M-50M",
+  "price": "¥120M",
+  "note": "Kyushu civil engineering company run debt-free with sound finances, priced at roughly 2.4-6x operating profit; net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P155",
+  "ind": "Care services",
+  "region": "Kanto",
+  "title": "Home-visit & in-home care business (high margin)",
+  "rev": "¥100M-200M",
+  "profit": "¥20M-50M",
+  "price": "¥130M",
+  "note": "High-margin home-visit and in-home care business in Kanto, a licensed operation; net assets not disclosed. Financials are seller-reported and unverified."
+ },
+ {
+  "id": "P156",
+  "ind": "Medical & healthcare",
+  "region": "Hyogo",
+  "title": "Dental clinics, 2 sites (many home visits, high earnings)",
+  "rev": "¥100M-200M",
+  "profit": "¥20M-50M",
+  "price": "¥95M",
+  "note": "Two dental clinic sites in Hyogo with extensive home-visit dentistry and high earnings, with room to add chairs in a growing-demand area; net assets not disclosed. Financials are seller-reported and unverified."
  }
 ]
